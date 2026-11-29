@@ -1,6 +1,6 @@
 # Enel
 
-Source: https://onepiece.fandom.com/wiki/Enel (fetched 2026-11-28). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Enel (fetched 2026-11-29). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 :The subject of this article is sometimes called "Eneru" or "Ener".
 Enel is the former tyrannical "God" of Skypiea who established a theocracy around himself.
@@ -129,13 +129,13 @@ After studying the paintings, Enel realized that he had an abundance of land and
 
 ### Major Battles
 *Enel and the other Birkans vs. Gan Fall and his enforcers (unseen)
-*Enel vs. Sanji and Usopp
+*Enel vs. Sanji and Usopp [Ch. 259, Ep. 170]
 *Enel vs. Kamakiri
 *Enel vs. Raki
 *Enel vs. Gan Fall, Nico Robin, Roronoa Zoro, and Wyper
-*Enel vs. Monkey D. Luffy
-*Enel vs. Nami, Usopp, and Sanji (Ark Maxim)
 *Enel vs. Monkey D. Luffy (Ark Maxim)
+*Enel vs. Nami, Usopp, and Sanji (Ark Maxim)
+*Enel vs. Monkey D. Luffy
 *Enel vs. Seamars
 *Enel vs. Space Pirates
 

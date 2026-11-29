@@ -62,7 +62,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Egghead_Arc.md` | 60k | 48 |
 | onepiece | `data/wiki/onepiece/Elbaph.md` | 32k | 105 |
 | onepiece | `data/wiki/onepiece/Elbaph_Arc.md` | 60k | 77 |
-| onepiece | `data/wiki/onepiece/Enel.md` | 39k | 108 |
+| onepiece | `data/wiki/onepiece/Enel.md` | 39k | 110 |
 | onepiece | `data/wiki/onepiece/Enies_Lobby_Arc.md` | 44k | 128 |
 | onepiece | `data/wiki/onepiece/Eustass_Kid.md` | 60k | 178 |
 | onepiece | `data/wiki/onepiece/Figarland_Garling.md` | 21k | 34 |
