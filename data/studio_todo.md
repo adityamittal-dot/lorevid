@@ -173,3 +173,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Koby Heard Every Voice At Marineford (https://youtu.be/AcsXGWw2QHI) -> related video: Haki Explained: A Promise, Not A Power (https://youtu.be/KuUL6GtzOM4)
 - [ ] Why Rayleigh Left Luffy Alone On Rusukaina (https://youtu.be/x5WXH6BMVD8) -> thumbnail B saved at output/2026-11-30-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Why Rayleigh Left Luffy Alone On Rusukaina (https://youtu.be/x5WXH6BMVD8) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
+- [ ] Rayleigh's Question Predicted Luffy vs Katakuri (https://youtu.be/iuxhwtOzjDg) -> related video: Why Rayleigh Left Luffy Alone On Rusukaina (https://youtu.be/x5WXH6BMVD8)
