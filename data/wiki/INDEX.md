@@ -60,7 +60,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Dressrosa_Arc.md` | 60k | 124 |
 | onepiece | `data/wiki/onepiece/Edward_Newgate.md` | 55k | 270 |
 | onepiece | `data/wiki/onepiece/Egghead_Arc.md` | 60k | 48 |
-| onepiece | `data/wiki/onepiece/Elbaph.md` | 32k | 105 |
+| onepiece | `data/wiki/onepiece/Elbaph.md` | 33k | 106 |
 | onepiece | `data/wiki/onepiece/Elbaph_Arc.md` | 60k | 77 |
 | onepiece | `data/wiki/onepiece/Enel.md` | 39k | 110 |
 | onepiece | `data/wiki/onepiece/Enies_Lobby_Arc.md` | 44k | 128 |
@@ -77,7 +77,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Hyougoro.md` | 24k | 126 |
 | onepiece | `data/wiki/onepiece/Impel_Down_Arc.md` | 60k | 40 |
 | onepiece | `data/wiki/onepiece/Jinbe.md` | 6k | 10 |
-| onepiece | `data/wiki/onepiece/Joy_Boy.md` | 10k | 56 |
+| onepiece | `data/wiki/onepiece/Joy_Boy.md` | 11k | 57 |
 | onepiece | `data/wiki/onepiece/Kaidou.md` | 60k | 161 |
 | onepiece | `data/wiki/onepiece/Knights_of_God.md` | 17k | 41 |
 | onepiece | `data/wiki/onepiece/Koby.md` | 43k | 80 |
@@ -91,12 +91,12 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Monkey_D._Garp.md` | 55k | 97 |
 | onepiece | `data/wiki/onepiece/Monkey_D._Luffy.md` | 25k | 92 |
 | onepiece | `data/wiki/onepiece/Nami.md` | 26k | 5 |
-| onepiece | `data/wiki/onepiece/Nefertari_D._Lili.md` | 3k | 3 |
+| onepiece | `data/wiki/onepiece/Nefertari_D._Lili.md` | 7k | 3 |
 | onepiece | `data/wiki/onepiece/Nerona_Imu.md` | 60k | 83 |
 | onepiece | `data/wiki/onepiece/Nico_Robin.md` | 12k | 10 |
 | onepiece | `data/wiki/onepiece/Poneglyph.md` | 20k | 78 |
-| onepiece | `data/wiki/onepiece/Portgas_D._Ace.md` | 51k | 76 |
-| onepiece | `data/wiki/onepiece/Rocks_D._Xebec.md` | 43k | 69 |
+| onepiece | `data/wiki/onepiece/Portgas_D._Ace.md` | 51k | 82 |
+| onepiece | `data/wiki/onepiece/Rocks_D._Xebec.md` | 42k | 69 |
 | onepiece | `data/wiki/onepiece/Roronoa_Zoro.md` | 13k | 18 |
 | onepiece | `data/wiki/onepiece/Sabaody_Archipelago_Arc.md` | 60k | 60 |
 | onepiece | `data/wiki/onepiece/Sabo.md` | 60k | 118 |

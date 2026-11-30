@@ -1,8 +1,8 @@
 # Void Century
 
-Source: https://onepiece.fandom.com/wiki/Void_Century (fetched 2026-11-29). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Void_Century (fetched 2026-11-30). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
-The Void Century, also known as the Void in History, is a century-long time period from 900 to 800 years prior to the current storyline with no recorded archaeological history. [Ch. 392, Ep. 275] [Ch. 395, Ep. 277] For unknown reasons, research into this era is considered to be the worst crime possible by the World Government. [Ch. 392, Ep. 275] The events of this period are so important and relevant that by learning them, one is said to become aware of the "true history" of the Blue Planet.
+The Void Century, also known as the Void in History, is a century-long time period from 900 to 800 years prior to the current storyline with almost no recorded archaeological history. [Ch. 392, Ep. 275] [Ch. 395, Ep. 277] For unknown reasons, research into this era is considered to be the worst crime possible by the World Government. [Ch. 392, Ep. 275] The events of this period are so important and relevant that by learning them, one is said to become aware of the "true history" of the Blue Planet.
 It is Nico Robin's dream to uncover the truth of the Void Century by discovering the "Rio Poneglyph." [Ch. 218, Ep. 130] Following his death, the scientist Dr. Vegapunk revealed to the world via a pre-planned broadcast what he knew about the Void Century, [Ch. 1114, Ep. 1148] although part of it was temporarily interrupted by the Five Elders' desperate attempt to stop the broadcast at all costs. [Ch. 1117, Ep. 1150]
 
 ### Background
@@ -51,7 +51,7 @@ During his visit to Laugh Tale, Kouzuki Oden learned that the country was once c
 However, the people of Wano seem to be oblivious of why their country is isolated and what happened during the Void Century, despite the fact that the World Government cannot enforce the prohibition of research in the country. Most people in Wano do not know of what lies in the outside world in the first place due to it being a crime to leave the country.
 
 #### Lili
-Nefertari Lili was the queen of Arabasta during the Void Century and one of the twenty royals to ally together against the Great Kingdom. After the collapse of the Great Kingdom, most of the twenty rulers decided to relocate to Mary Geoise, with their descendants becoming known as World Nobles, leaving their kingdoms to establish new royal families. Lili, however, opted to return home instead. As such, she also did not leave the symbolic weapon at the Empty Throne.
+Nefertari Lili was the queen of Arabasta during the Void Century and one of the twenty royals to ally together against the Great Kingdom. She was a good friend of both Nerona Imu and Joy Boy, but lamented when they had a falling out. Although she publicly supported the twenty, she secretly aided the Great Kingdom and Joy Boy. After the collapse of the Great Kingdom, most of the twenty rulers decided to relocate to Mary Geoise, with their descendants becoming known as World Nobles, leaving their kingdoms to establish new royal families. Lili, however, opted to return home instead. As such, she also did not leave the symbolic weapon at the Empty Throne.
 However, she disappeared before she went back to Arabasta, and records of her were wiped out. Afterwards, her younger brother took the throne in her stead. The only proof of her existence is the letter that she left behind.  [Ch. 1084, Ep. 1118]
 She is a subject of interest for Nerona Imu due to her mistake that led to the Poneglyphs spreading across the world. [Ch. 1085, Ep. 1119] Imu also has particular interest in Lili's descendant, Vivi. [Ch. 908, Ep. 889]
 

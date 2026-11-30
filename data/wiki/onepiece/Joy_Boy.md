@@ -1,6 +1,6 @@
 # Joy Boy
 
-Source: https://onepiece.fandom.com/wiki/Joy_Boy (fetched 2026-11-29). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Joy_Boy (fetched 2026-11-30). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Joy Boy was a man from the Great Kingdom born 900 years ago at the start of the Void Century, as well as the first pirate in history. An extremely relevant figure in the Void Century, Joy Boy was a chief opponent of the alliance that would eventually become the World Government in the Great War. He played an important role in the history of Fish-Man Island and left behind a vast treasure on the last island of the Grand Line, thus becoming a legendary figure in the world.
 Joy Boy's Devil Fruit allowed him to transform into the legendary "Sun God" Nika, causing him to become a key part of the figure's mythos. Following his death, this Devil Fruit eluded capture for eight centuries until being consumed by Monkey D. Luffy. When Luffy awakened the fruit 12 years later, Zunesha proclaimed that Joy Boy had returned. [Ch. 1044, Ep. 1071] In this form, Luffy has been given the "Joy Boy" moniker by Emet and Nerona Imu, who both personally knew the original man. [Ch. 1122, Ep. 1153] [Ch. 1125, Ep. 1155]
@@ -11,6 +11,7 @@ Joy Boy has been noted to strike a strong resemblance to Monkey D. Luffy by Emet
 
 ### Personality
 Although his personality as a whole is unknown, Joy Boy had foresight and cared about his friends, as he left a concentration of his Supreme King Haki to Emet in order to help him in the future after his own death.
+Joy Boy had a strong desire for freedom, a wish that put him in opposition to the First Twenty. He was also willing to ally himself with many different races to accomplish his goals. [Ch. 1200] His charisma was such that he was able to rally an army of his innumerable allies in order to defeat his enemies.
 
 ### Abilities and Powers
 Although the full extent of his powers and abilities are largely unknown, Joy Boy and his allies were considered so powerful that their might was the sole reason the First Twenty could be convinced to band together to defeat them. According to Rocks D. Xebec, Joy Boy is one of the two beings that Nerona Imu genuinely fears, the other being the pirate of myth who lived at the same time as them, Davy D. Jones. [Ch. 1164] Imu called Monkey D. Luffy, one of the Four Emperors in the current age, as being weak compared to Joy Boy. [Ch. 1188]
@@ -28,8 +29,8 @@ Most notably, he was capable of using the advanced application of this type of H
 ### History
 
 #### Biography
-Joy Boy was born in the Great Kingdom 900 years ago at the beginning of the Void Century. At some point, he set out to the seas and became the first person ever to be called a pirate.
-During his life, he became a comrade of Zunesha. [Ch. 1040, Ep. 1067] At some point, he would meet with Emet, informing the Iron Giant that the time for something was at hand. He informed the machine that he intended to seal some of his Haki within it for use at a later point if it were ever in mortal danger. It was during this time where he also met Nerona Imu. Although the two appeared to be on good terms, for unknown reasons, Imu developed a serious contempt and fear for Joy Boy by the modern day. [Ch. 1181]
+Joy Boy was born in the Great Kingdom 900 years ago at the beginning of the Void Century. At some point, he set out to the seas and became the first person ever to be called a pirate. By the time of his final defeat, Joy Boy had become both the most loved and the most hated man in the entire world.
+During his life, he became a comrade of Zunesha. [Ch. 1040, Ep. 1067] At some point, he would meet with Emet, informing the Iron Giant that the time for something was at hand. He informed the machine that he intended to seal some of his Haki within it for use at a later point if it were ever in mortal danger. It was during this time where he also met Nerona Imu and Nefertari D. Lili, whom he would form a friendship with. Imu and Joy Boy had opposing desires, with the former wishing to become a god and the latter wanting freedom above all else. This lead the three to split, with Joy Boy standing against his two friends on opposite sides of the Great War. Although massively outnumbered, the First Twenty were able to win by exploiting their enemies' fear of losing their children, and Joy Boy would ultimately lose, dying not long after. Because of his desire for freedom and his reputation, Imu has developed a serious contempt and fear for Joy Boy by the modern day. [Ch. 1181]
 More than 800 years ago, during the Void Century, the residents of Fish-Man Island made a promise with Joy Boy. He attempted to raise Noah with Poseidon's aid but broke his promise to Fish-Man Island due to an unknown reason. [Ch. 649, Ep. 569]
 Joy Boy was eventually defeated by the Twenty Kingdoms, which marked the end of the Great Kingdom and thus the Void Century. At some point, Joy Boy attempted to preserve the three Ancient Weapons for future generations to inherit, for unknown reasons. [Ch. 1116, Ep. 1149]
 At a different point, Joy Boy came across an island, which would later be named Laugh Tale by Gol D. Roger, and left behind a treasure that would become known to the world as the One Piece. [Ch. 967, Ep. 968]

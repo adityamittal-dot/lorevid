@@ -1,6 +1,6 @@
 # Portgas D. Ace
 
-Source: https://onepiece.fandom.com/wiki/Portgas_D._Ace (fetched 2026-11-29). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Portgas_D._Ace (fetched 2026-11-30). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Portgas D. Ace, [Ch. 590, Ep. 505] born as Gol D. Ace and nicknamed "Fire Fist" Ace, was the captain of the Spade Pirates before being recruited into the Whitebeard Pirates and becoming its 2nd division commander. The biological son of the late Pirate King Gol D. Roger and Portgas D. Rouge, [Ch. 550, Ep. 459] Ace was put in the care of Monkey D. Garp and Curly Dadan after Roger's death, which is where he became the sworn brother of Monkey D. Luffy and Sabo. [Ch. 585, Ep. 496] Due to Roger's absence from his life, Ace disowned his father and took his mother's surname, ultimately declaring that his captain Whitebeard was his true father. [Ch. 551, Ep. 460]
 Ace's pursuit of his former subordinate Blackbeard for the murder of their crewmate Thatch led to him being captured after their duel on Banaro Island, and he was turned in to the Marines, who held a public execution for him on Marineford due to his heritage; this triggered the Summit War of Marineford. While freed from bondage, Ace would ultimately die at the hands of Admiral Akainu while protecting Luffy. [Ch. 573, Ep. 482]
@@ -173,13 +173,13 @@ In One Piece: Burning Blood, Ace wields two twin double-barreled firearms (which
 ### Major Battles
 
 #### Filler Battles
-*Ace vs. Naguri
+*Ace, Sabo, Luffy, and Naguri vs. a giant bear [Ep. 498]
+*Ace vs. Naguri [Ep. 499]
 *Ace, Luffy, and Sabo vs. a giant tiger
-*Ace, Luffy, and Sabo vs. Bluejam's men
-*Ace and Thatch vs. Decalvan Brothers (offscreen)
-*Ace and Luffy vs. Geronimo and other Billions (Nanohana)
-*Ace vs. Scorpion
-*Ace vs. Impel Down guards (Impel Down)
+*Ace, Luffy, and Sabo vs. Bluejam's men [Ep. 500]
+*Ace and Thatch vs. Decalvan Brothers [Ep. 461] (offscreen)
+*Ace and Luffy vs. Geronimo and other Billions [Ep. 95] (Nanohana)
+*Ace vs. Scorpion [Ep. 101]
 
 #### General
 In the manga, Whitebeard's Jolly Roger originally used a Swastika design, as seen in the Arabasta Arc, the Jaya Arc, and Ace's Great Blackbeard Search. This symbol's conflations with the Swastika#Nazism in wider culture, coupled with its prominence on Ace's back, caused Toei Animation to alter the Jolly Roger to a crossbones design from its very first anime appearance. [Ep. 94]
