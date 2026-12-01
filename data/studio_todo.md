@@ -174,3 +174,5 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Why Rayleigh Left Luffy Alone On Rusukaina (https://youtu.be/x5WXH6BMVD8) -> thumbnail B saved at output/2026-11-30-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Why Rayleigh Left Luffy Alone On Rusukaina (https://youtu.be/x5WXH6BMVD8) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Rayleigh's Question Predicted Luffy vs Katakuri (https://youtu.be/iuxhwtOzjDg) -> related video: Why Rayleigh Left Luffy Alone On Rusukaina (https://youtu.be/x5WXH6BMVD8)
+- [ ] Boa Hancock Kept Her Vow To Luffy For Years (https://youtu.be/IP2qcOP8zHM) -> thumbnail B saved at output/2026-12-02-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
+- [ ] Boa Hancock Kept Her Vow To Luffy For Years (https://youtu.be/IP2qcOP8zHM) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab

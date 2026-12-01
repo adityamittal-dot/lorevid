@@ -761,3 +761,6 @@ Add each to pronounce.json (see WRITER.md, Pronunciation), then delete its line 
 - Jozu (2026-11-29-L)
 - Moby (2026-11-29-L)
 - Promises (2026-11-29-L)
+- Kuja (2026-12-02-L)
+- Pacifistas (2026-12-02-L)
+- Vasco (2026-12-02-L)

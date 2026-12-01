@@ -1150,5 +1150,12 @@
     "loop": "Ends with a pointer to a related video; verdict line pays the title.",
     "facts_verified": true
   },
-  "style": "analysis"
+  "style": "analysis",
+  "published": {
+    "video_id": "IP2qcOP8zHM",
+    "publish_at": "2026-12-02T13:00:00Z",
+    "url": "https://youtu.be/IP2qcOP8zHM",
+    "comment": "Is Hancock's loyalty to Luffy a real vow she has kept for years, or a crush Oda plays for laughs? Pick one.",
+    "comment_posted": false
+  }
 }
