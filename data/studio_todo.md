@@ -177,3 +177,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Boa Hancock Kept Her Vow To Luffy For Years (https://youtu.be/IP2qcOP8zHM) -> thumbnail B saved at output/2026-12-02-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Boa Hancock Kept Her Vow To Luffy For Years (https://youtu.be/IP2qcOP8zHM) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Hancock Bet Her Warlord Seat On One Kick (https://youtu.be/niOLT0uYixE) -> related video: Boa Hancock Kept Her Vow To Luffy For Years (https://youtu.be/IP2qcOP8zHM)
+- [ ] Hancock Bluffed Blackbeard While He Choked Her (https://youtu.be/5JB8E1wM3_s) -> related video: Boa Hancock Kept Her Vow To Luffy For Years (https://youtu.be/IP2qcOP8zHM)
