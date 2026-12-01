@@ -37,7 +37,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | naruto | `data/wiki/naruto/Nagato.md` | 44k | 47 |
 | naruto | `data/wiki/naruto/Naruto_Uzumaki.md` | 60k | 119 |
 | naruto | `data/wiki/naruto/Obito_Uchiha.md` | 60k | 98 |
-| naruto | `data/wiki/naruto/Rinnegan.md` | 10k | 49 |
+| naruto | `data/wiki/naruto/Rinnegan.md` | 11k | 56 |
 | naruto | `data/wiki/naruto/Sarada_Uchiha.md` | 60k | 57 |
 | naruto | `data/wiki/naruto/Sasuke_Uchiha.md` | 60k | 77 |
 | naruto | `data/wiki/naruto/Sharingan.md` | 9k | 38 |
@@ -77,7 +77,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Hyougoro.md` | 24k | 126 |
 | onepiece | `data/wiki/onepiece/Impel_Down_Arc.md` | 60k | 40 |
 | onepiece | `data/wiki/onepiece/Jinbe.md` | 6k | 10 |
-| onepiece | `data/wiki/onepiece/Joy_Boy.md` | 11k | 57 |
+| onepiece | `data/wiki/onepiece/Joy_Boy.md` | 12k | 57 |
 | onepiece | `data/wiki/onepiece/Kaidou.md` | 60k | 161 |
 | onepiece | `data/wiki/onepiece/Knights_of_God.md` | 17k | 41 |
 | onepiece | `data/wiki/onepiece/Koby.md` | 43k | 80 |
@@ -89,7 +89,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Marshall_D._Teach.md` | 59k | 118 |
 | onepiece | `data/wiki/onepiece/Monkey_D._Dragon.md` | 44k | 103 |
 | onepiece | `data/wiki/onepiece/Monkey_D._Garp.md` | 55k | 97 |
-| onepiece | `data/wiki/onepiece/Monkey_D._Luffy.md` | 25k | 92 |
+| onepiece | `data/wiki/onepiece/Monkey_D._Luffy.md` | 26k | 92 |
 | onepiece | `data/wiki/onepiece/Nami.md` | 26k | 5 |
 | onepiece | `data/wiki/onepiece/Nefertari_D._Lili.md` | 7k | 3 |
 | onepiece | `data/wiki/onepiece/Nerona_Imu.md` | 60k | 83 |
@@ -113,7 +113,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Trafalgar_D._Water_Law.md` | 7k | 26 |
 | onepiece | `data/wiki/onepiece/Usopp.md` | 6k | 2 |
 | onepiece | `data/wiki/onepiece/Vegapunk.md` | 60k | 158 |
-| onepiece | `data/wiki/onepiece/Void_Century.md` | 23k | 68 |
+| onepiece | `data/wiki/onepiece/Void_Century.md` | 25k | 70 |
 | onepiece | `data/wiki/onepiece/Wano_Country_Arc.md` | 60k | 102 |
 | onepiece | `data/wiki/onepiece/Water_7_Arc.md` | 39k | 118 |
 | onepiece | `data/wiki/onepiece/Whole_Cake_Island_Arc.md` | 60k | 156 |
