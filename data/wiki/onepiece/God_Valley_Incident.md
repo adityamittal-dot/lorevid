@@ -1,10 +1,12 @@
 # God Valley Incident
 
-Source: https://onepiece.fandom.com/wiki/God_Valley_Incident (fetched 2026-12-02). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/God_Valley_Incident (fetched 2026-12-04). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 The God Valley Incident was a large-scale genocide and battle that took place on the island of God Valley 38 years ago. Initially, it was a standard Native Hunting Competition where the World Nobles slaughtered innocent civilians living on the island that also doubled as a purge against the Davy Family, a personal nemesis of the World Government.
 However, the event devolved into chaos due to the arrival of the Rocks Pirates and Roger Pirates, who came to the island to rescue their loved ones from being killed and/or enslaved. The shadowy King of the World and creator of the World Government, Nerona Imu, intervened in the conflict by possessing Jaygarcia Saturn of the Five Elders, and with the efforts of the Rocks Pirates, Roger Pirates, and Vice Admiral Monkey D. Garp, they simultaneously attacked this figure. However, Imu then transformed Rocks into a demon, forcing Roger and Garp to team up to stop him. This ultimately led to the death of Rocks and disbandment of his crew.
 Although a great number of current and future global powers were involved in this event, its recording was severely censored, causing its recollection in history to be diminished. Imu's involvement in the event has been kept secret, and those who do know of it only know of Garp and Roger battling Rocks. God Valley itself has since been removed from all maps, having been sunk into the ocean, with the World Government treating it as a non-entity that never existed.
+
+### Participants
 
 ### Prelude
 40 years ago, following an assignment, Figarland Garling and his fellow Knights of God stopped at God Valley. After seeing its vast natural resources and discovering that the Davy Family was in hiding there, they offered God Valley membership status with the World Government, but the people declined. [Ch. 1158] While there, Garling also met a local woman, who would eventually bear his children, Shamrock and Shanks, a year later. Due to his discoveries and the island's people refusing to join the World Government, Garling proposed that the World Nobles host the next Native Hunting Competition on the island. The pretense for the island being chosen as the "host" for the event was attributed to its name, thought to be blasphemous by the Celestial Dragon community. [Ch. 1095, Ep. 1129]

@@ -87,8 +87,8 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Loki.md` | 56k | 80 |
 | onepiece | `data/wiki/onepiece/Marineford_Arc.md` | 60k | 42 |
 | onepiece | `data/wiki/onepiece/Marshall_D._Teach.md` | 59k | 118 |
-| onepiece | `data/wiki/onepiece/Monkey_D._Dragon.md` | 44k | 103 |
-| onepiece | `data/wiki/onepiece/Monkey_D._Garp.md` | 55k | 97 |
+| onepiece | `data/wiki/onepiece/Monkey_D._Dragon.md` | 45k | 103 |
+| onepiece | `data/wiki/onepiece/Monkey_D._Garp.md` | 56k | 97 |
 | onepiece | `data/wiki/onepiece/Monkey_D._Luffy.md` | 26k | 92 |
 | onepiece | `data/wiki/onepiece/Nami.md` | 26k | 5 |
 | onepiece | `data/wiki/onepiece/Nefertari_D._Lili.md` | 7k | 3 |
@@ -102,7 +102,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Sabo.md` | 60k | 118 |
 | onepiece | `data/wiki/onepiece/Sakazuki.md` | 60k | 184 |
 | onepiece | `data/wiki/onepiece/Sanji.md` | 11k | 31 |
-| onepiece | `data/wiki/onepiece/Scopper_Gaban.md` | 44k | 88 |
+| onepiece | `data/wiki/onepiece/Scopper_Gaban.md` | 42k | 88 |
 | onepiece | `data/wiki/onepiece/Shanks.md` | 53k | 214 |
 | onepiece | `data/wiki/onepiece/Shepherd_Sommers.md` | 24k | 50 |
 | onepiece | `data/wiki/onepiece/Shirahoshi.md` | 37k | 131 |
