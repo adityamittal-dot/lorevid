@@ -1,6 +1,6 @@
 # Nefertari D. Lili
 
-Source: https://onepiece.fandom.com/wiki/Nefertari_D._Lili (fetched 2026-12-04). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Nefertari_D._Lili (fetched 2026-12-05). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Nefertari D. Lili was the queen of the Arabasta Kingdom during the time of the Void Century, being one of the twenty monarchs credited with the founding of the World Government.
 A close friend of Joy Boy and Nerona Imu, who would each lead opposing sides in the Great War, Lili ultimately turned against Imu and her fellow Creators, forsaking the Nefertari Family's place among the World Nobles. As a D. carrier, she covertly aided the World Government's enemies, with her actions including facilitating the distribution of the Poneglyphs across the world. [Ch. 1085, Ep. 1119]
