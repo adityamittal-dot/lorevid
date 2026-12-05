@@ -764,3 +764,4 @@ Add each to pronounce.json (see WRITER.md, Pronunciation), then delete its line 
 - Kuja (2026-12-02-L)
 - Pacifistas (2026-12-02-L)
 - Vasco (2026-12-02-L)
+- Ro (2026-12-06-L)
