@@ -180,3 +180,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Hancock Bluffed Blackbeard While He Choked Her (https://youtu.be/5JB8E1wM3_s) -> related video: Boa Hancock Kept Her Vow To Luffy For Years (https://youtu.be/IP2qcOP8zHM)
 - [ ] Danzo Explained: The Reason Hiruzen Let Him Live (https://youtu.be/P1ewSZSJ8VA) -> thumbnail B saved at output/2026-12-06-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Danzo Explained: The Reason Hiruzen Let Him Live (https://youtu.be/P1ewSZSJ8VA) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
+- [ ] Hiruzen Walked Into Root And Asked For One Man (https://youtu.be/yom89cXauD8) -> related video: Danzo Explained: The Reason Hiruzen Let Him Live (https://youtu.be/P1ewSZSJ8VA)
