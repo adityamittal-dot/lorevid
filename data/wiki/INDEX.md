@@ -92,7 +92,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Monkey_D._Luffy.md` | 26k | 92 |
 | onepiece | `data/wiki/onepiece/Nami.md` | 26k | 5 |
 | onepiece | `data/wiki/onepiece/Nefertari_D._Lili.md` | 7k | 3 |
-| onepiece | `data/wiki/onepiece/Nerona_Imu.md` | 60k | 83 |
+| onepiece | `data/wiki/onepiece/Nerona_Imu.md` | 60k | 85 |
 | onepiece | `data/wiki/onepiece/Nico_Robin.md` | 12k | 10 |
 | onepiece | `data/wiki/onepiece/Poneglyph.md` | 20k | 78 |
 | onepiece | `data/wiki/onepiece/Portgas_D._Ace.md` | 51k | 82 |
@@ -103,7 +103,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Sakazuki.md` | 60k | 184 |
 | onepiece | `data/wiki/onepiece/Sanji.md` | 11k | 31 |
 | onepiece | `data/wiki/onepiece/Scopper_Gaban.md` | 42k | 88 |
-| onepiece | `data/wiki/onepiece/Shanks.md` | 53k | 214 |
+| onepiece | `data/wiki/onepiece/Shanks.md` | 54k | 215 |
 | onepiece | `data/wiki/onepiece/Shepherd_Sommers.md` | 24k | 50 |
 | onepiece | `data/wiki/onepiece/Shirahoshi.md` | 37k | 131 |
 | onepiece | `data/wiki/onepiece/Skypiea_Arc.md` | 30k | 147 |
