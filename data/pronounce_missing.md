@@ -765,3 +765,6 @@ Add each to pronounce.json (see WRITER.md, Pronunciation), then delete its line 
 - Pacifistas (2026-12-02-L)
 - Vasco (2026-12-02-L)
 - Ro (2026-12-06-L)
+- Covenants (2026-12-07-L)
+- Doldo (2026-12-07-L)
+- Donquixotes (2026-12-07-L)

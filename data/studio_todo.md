@@ -182,3 +182,5 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Danzo Explained: The Reason Hiruzen Let Him Live (https://youtu.be/P1ewSZSJ8VA) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Hiruzen Walked Into Root And Asked For One Man (https://youtu.be/yom89cXauD8) -> related video: Danzo Explained: The Reason Hiruzen Let Him Live (https://youtu.be/P1ewSZSJ8VA)
 - [ ] Danzo Used Shisui's Eye For The Opposite Job (https://youtu.be/70hJw12kyvY) -> related video: Danzo Explained: The Reason Hiruzen Let Him Live (https://youtu.be/P1ewSZSJ8VA)
+- [ ] Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap (https://youtu.be/XFVwkpED5Uo) -> thumbnail B saved at output/2026-12-07-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
+- [ ] Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap (https://youtu.be/XFVwkpED5Uo) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
