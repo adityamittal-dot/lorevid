@@ -185,3 +185,5 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap (https://youtu.be/XFVwkpED5Uo) -> thumbnail B saved at output/2026-12-07-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap (https://youtu.be/XFVwkpED5Uo) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Shanks Walked Out And Harald Paid The Price (https://youtu.be/sBY2_LSaONs) -> related video: Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap (https://youtu.be/XFVwkpED5Uo)
+- [ ] The Void Century's Real Villain Was Its Silence (https://youtu.be/xD2Gjxz6NVY) -> thumbnail B saved at output/2026-12-09-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
+- [ ] The Void Century's Real Villain Was Its Silence (https://youtu.be/xD2Gjxz6NVY) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab

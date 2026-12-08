@@ -768,3 +768,4 @@ Add each to pronounce.json (see WRITER.md, Pronunciation), then delete its line 
 - Covenants (2026-12-07-L)
 - Doldo (2026-12-07-L)
 - Donquixotes (2026-12-07-L)
+- Descendants (2026-12-09-L)
