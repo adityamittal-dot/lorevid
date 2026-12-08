@@ -1,4 +1,4 @@
-Updated 2026-12-07 10:16:34 UTC
+Updated 2026-12-08 12:08:23 UTC
 
 ## Niche Trends (Last 14 Days)
 
@@ -6,265 +6,266 @@ Updated 2026-12-07 10:16:34 UTC
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| We Finally Know Blackbeard's Third Devil Fruit 😱 | Pirate Pulse | 429,890 | 369269.2 | 1.2 | 1:16 |
-| Usopp's Insane Attack On Gunko ☠️🔥 #onepiece #usopp #godusopp #gunko #strawhatpirates | Rofu Editz | 509,871 | 168977.9 | 3.0 | 0:25 |
-| What If Ace Never Actually Died?😱 | Pirate Pulse | 960,505 | 114927.7 | 8.4 | 1:03 |
-| We Finally Know What the Ringed Eyes Mean 😱 | Pirate Pulse | 1,236,795 | 91544.5 | 13.5 | 1:16 |
-| Kuina Might Still Be Alive 😱 | Mahito Senpai | 821,966 | 76207.2 | 10.8 | 1:28 |
-| Luffy Isn't Nika or Joy Boy Yet 🤯 | Pirate Pulse | 301,125 | 71602.2 | 4.2 | 1:19 |
-| La Pertubadora teoría sobre la verdadera identidad de imu #onepiece #imu #joyboy #anime #animefyp | Warren | 508,902 | 60974.6 | 8.3 | 0:50 |
-| Nika Declares Luffy Is DEAD?! The God of Destruction! - One Piece Chapter 1200 Spoilers | TalksWithOtaku | 639,741 | 53602.0 | 11.9 | 1:33 |
-| SANJI WENT TOO FAR THAT DAY! #onepiece #shorts | Besheck | 368,950 | 51092.6 | 7.2 | 1:03 |
-| Nika Tells Luffy That He Is Already Dead ☠️🥶 - #onepiece #luffy #joyboy #nika #shorts | RELATABLE OTAKU | 496,866 | 50284.0 | 9.9 | 0:15 |
+| We Finally Know Blackbeard's Third Devil Fruit 😱 | Pirate Pulse | 821,152 | 366290.3 | 2.2 | 1:16 |
+| Usopp's Insane Attack On Gunko ☠️🔥 #onepiece #usopp #godusopp #gunko #strawhatpirates | Rofu Editz | 590,398 | 144174.5 | 4.1 | 0:25 |
+| What If Ace Never Actually Died?😱 | Pirate Pulse | 966,993 | 102488.7 | 9.4 | 1:03 |
+| Kuina Might Still Be Alive 😱 | Mahito Senpai | 840,029 | 70807.4 | 11.9 | 1:28 |
+| Luffy Isn't Nika or Joy Boy Yet 🤯 | Pirate Pulse | 305,925 | 57905.6 | 5.3 | 1:19 |
+| La Pertubadora teoría sobre la verdadera identidad de imu #onepiece #imu #joyboy #anime #animefyp | Warren | 520,682 | 55252.0 | 9.4 | 0:50 |
+| Nika Declares Luffy Is DEAD?! The God of Destruction! - One Piece Chapter 1200 Spoilers | TalksWithOtaku | 641,230 | 49277.4 | 13.0 | 1:33 |
+| Nika Tells Luffy That He Is Already Dead ☠️🥶 - #onepiece #luffy #joyboy #nika #shorts | RELATABLE OTAKU | 499,201 | 45552.4 | 11.0 | 0:15 |
+| Shanks Will Protect Imu From Blackbeard 😭🤯 | Pirate Pulse | 378,304 | 39097.2 | 9.7 | 1:11 |
+| Did Luffy Actually Cut Shanks' Arm? #onepiece #animeshorts #shanks #luffy #nika #imu #OnePieceTheory | Akagami Decode | 311,081 | 26125.5 | 11.9 | 1:07 |
 
 ### "one piece theory" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| NIKA HAS KILLED LUFFY! The 5000+ Year Devil Fruit Secret Revealed! | Anime Balls Deep | 324,758 | 136911.8 | 2.4 | 16:52 |
-| NIKA AURA FARMING IN ELBAF💀- Imu - Luffy - One Piece Chapter 1201 Explained in Hindi | BBF LIVE | 236,506 | 83685.7 | 2.8 | 11:30 |
-| We Were Wrong About Joy Boy... (1200) | GrandLineReview | 844,227 | 82339.4 | 10.3 | 19:32 |
-| ODA: "Luffy Is ALREADY Dead!" | GrandLineReview | 381,560 | 54602.1 | 7.0 | 19:19 |
-| NIKA DOMINATES THE SERAPHIM!! IMU VS NIKA SOON!! - ONE PIECE CHAPTER 1201 SPOILERS (OP 1201) | KaiyoBreeze | 195,658 | 46366.3 | 4.2 | 9:21 |
-| NIKA VS LUFFY & SANJI!! JOYBOY'S DEATH FLASHBACK!!! - ONE PIECE CHAPTER 1200 SPOILERS (OP 1200) | KaiyoBreeze | 392,368 | 35923.5 | 10.9 | 13:57 |
-| JOYBOY VS IMU VOID CENTURY WAR REVEALS!🫨 - One Piece Chapter 1200 Explained in Hindi | BBF LIVE | 329,667 | 31094.0 | 10.6 | 13:47 |
-| YOU WON'T BELIEVE WHAT JUST HAPPENED / One Piece Chapter 1201 Spoilers | Zhoniin | 157,007 | 27472.7 | 5.7 | 8:06 |
-| One piece manga is absolutely WILD right now (no spoilers) | Anime Cloud | 268,957 | 27377.6 | 9.8 | 8:48 |
-| Se Revela el Siglo Vacio: JOYBOY, IMU y LILI eran... - EL Origen del DEMONIO NIKA - Teoría One Piece | The Last Zoan | 232,859 | 24206.9 | 9.6 | 19:20 |
+| NIKA HAS KILLED LUFFY! The 5000+ Year Devil Fruit Secret Revealed! | Anime Balls Deep | 356,069 | 103218.4 | 3.4 | 16:52 |
+| We Were Wrong About Joy Boy... (1200) | GrandLineReview | 846,096 | 74673.1 | 11.3 | 19:32 |
+| NIKA AURA FARMING IN ELBAF💀- Imu - Luffy - One Piece Chapter 1201 Explained in Hindi | BBF LIVE | 252,035 | 64562.1 | 3.9 | 11:30 |
+| ODA: "Luffy Is ALREADY Dead!" | GrandLineReview | 382,811 | 47461.9 | 8.1 | 19:19 |
+| NIKA DOMINATES THE SERAPHIM!! IMU VS NIKA SOON!! - ONE PIECE CHAPTER 1201 SPOILERS (OP 1201) | KaiyoBreeze | 196,846 | 37158.4 | 5.3 | 9:21 |
+| Imu's Attempt To Steal Joy Boy's Nika Fruit | Black Leg VinSmoke | 202,147 | 35765.2 | 5.7 | 19:05 |
+| NIKA VS LUFFY & SANJI!! JOYBOY'S DEATH FLASHBACK!!! - ONE PIECE CHAPTER 1200 SPOILERS (OP 1200) | KaiyoBreeze | 392,789 | 32732.5 | 12.0 | 13:57 |
+| The Real Reason Imu Can't Survive Outside Mariejois | Mr Morj | 167,146 | 28831.8 | 5.8 | 18:36 |
+| JOYBOY VS IMU VOID CENTURY WAR REVEALS!🫨 - One Piece Chapter 1200 Explained in Hindi | BBF LIVE | 331,556 | 28386.8 | 11.7 | 13:47 |
+| HALIMAW TALAGA ANG EVIL NIKA! - One Piece Tagalog Analysis | EneruReview PH | 133,125 | 27155.1 | 4.9 | 8:38 |
 
 ### "one piece chapter" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| THE ONE PIECE - Official Trailer - Netflix | Netflix | 3,903,572 | 812711.5 | 4.8 | 1:43 |
-| Chapter 1200😳 #luffy #nika #joyboy #imu #onepiece | Sarotsi X | 2,998,504 | 238836.8 | 12.6 | 0:15 |
-| I LOVE this art #onepiece #onepieceanime #strawhats #luffy #oda #anime #manga #art #explore #fyp | Kalil Diaz | 1,200,129 | 113381.8 | 10.6 | 1:56 |
-| 『 Nika is Taking over him 😈 💀』#onepiece Manga Chapter 1200 Edit - #sanji #luffy #manga #mangaedit | HAYA 君 | 348,327 | 88300.3 | 3.9 | 0:23 |
-| LILI REVEALS THE SHOCKING TRUTH ABOUT JOY BOY & IMU! - One Piece Elbaf Arc Chapter 1200 Explained 🔥 | Anime Overlord 🔥 | 765,819 | 86994.7 | 8.8 | 1:41 |
-| Nika Declares Luffy Is DEAD?! The God of Destruction! - One Piece Chapter 1200 Spoilers | TalksWithOtaku | 639,741 | 53602.0 | 11.9 | 1:33 |
-| Luffy's War Against His Own Power! (Ch1200) #onepiece #manga | Galvanium TV | 475,132 | 49955.3 | 9.5 | 1:07 |
-| The Great War - Ch. 1200 | StojDoes | 443,709 | 46262.1 | 9.6 | 0:53 |
-| GOODBYE CHAPTER 7 SEASON 5 😔 | MACMACS | 360,442 | 41700.9 | 8.6 | 0:34 |
-| SANJI AND ZORO FIND LUFFY NEW TRANSFORMATION - ONE PIECE CHAPTER 1200 | FOTACHU | 446,935 | 38051.5 | 11.7 | 0:46 |
+| THE ONE PIECE - Official Trailer - Netflix | Netflix | 3,953,302 | 672240.2 | 5.9 | 1:43 |
+| The One Piece Remake Clears the Original😭 | Crizz Live | 827,964 | 228844.4 | 3.6 | 0:34 |
+| Chapter 1200😳 #luffy #nika #joyboy #imu #onepiece | Sarotsi X | 3,011,358 | 220899.4 | 13.6 | 0:15 |
+| I LOVE this art #onepiece #onepieceanime #strawhats #luffy #oda #anime #manga #art #explore #fyp | Kalil Diaz | 1,212,131 | 103934.2 | 11.7 | 1:56 |
+| 『 Nika is Taking over him 😈 💀』#onepiece Manga Chapter 1200 Edit - #sanji #luffy #manga #mangaedit | HAYA 君 | 432,162 | 86046.2 | 5.0 | 0:23 |
+| LILI REVEALS THE SHOCKING TRUTH ABOUT JOY BOY & IMU! - One Piece Elbaf Arc Chapter 1200 Explained 🔥 | Anime Overlord 🔥 | 772,992 | 78232.6 | 9.9 | 1:41 |
+| SOSOK NENEK LUFFY AKHIRNYA TERUNGKAP! TERNYATA SEKUAT GARP?! #onepiece #luffy #anime | The Nerona Shorts | 319,514 | 76045.4 | 4.2 | 1:29 |
+| LUFFY e NIKA se DIVIDIRAM no CAPITULO 1200 | FALA LOC | 657,782 | 57796.5 | 11.4 | 2:56 |
+| Nika Declares Luffy Is DEAD?! The God of Destruction! - One Piece Chapter 1200 Spoilers | TalksWithOtaku | 641,230 | 49277.4 | 13.0 | 1:33 |
+| Luffy's War Against His Own Power! (Ch1200) #onepiece #manga | Galvanium TV | 476,085 | 44961.2 | 10.6 | 1:07 |
 
 ### "one piece chapter" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| We Have A Problem... (1201+) | GrandLineReview | 210,388 | 216409.9 | 1.0 | 17:34 |
-| NIKA AURA FARMING IN ELBAF💀- Imu - Luffy - One Piece Chapter 1201 Explained in Hindi | BBF LIVE | 236,506 | 83685.7 | 2.8 | 11:30 |
-| We Were Wrong About Joy Boy... (1200) | GrandLineReview | 844,227 | 82339.4 | 10.3 | 19:32 |
-| ODA: "Luffy Is ALREADY Dead!" | GrandLineReview | 381,560 | 54602.1 | 7.0 | 19:19 |
-| NIKA DOMINATES THE SERAPHIM!! IMU VS NIKA SOON!! - ONE PIECE CHAPTER 1201 SPOILERS (OP 1201) | KaiyoBreeze | 195,658 | 46366.3 | 4.2 | 9:21 |
-| 海賊王1200話完整版："海軍"來了！空白100年完全公開！“黑白路飛"登場！ | 最強動漫 | 394,026 | 39275.7 | 10.0 | 8:25 |
-| Oda Just Dropped a MASSIVE Clue! (1200+) | GrandLineReview | 301,933 | 37799.5 | 8.0 | 16:02 |
-| NIKA DESTROYING WARSHIPS IN ELBAF!🫨 - Imu - Luffy - One Piece Chapter 1201 Spoilers | BBF LIVE | 207,609 | 36637.5 | 5.7 | 9:25 |
-| NIKA VS LUFFY & SANJI!! JOYBOY'S DEATH FLASHBACK!!! - ONE PIECE CHAPTER 1200 SPOILERS (OP 1200) | KaiyoBreeze | 392,368 | 35923.5 | 10.9 | 13:57 |
-| JOYBOY VS IMU VOID CENTURY WAR REVEALS!🫨 - One Piece Chapter 1200 Explained in Hindi | BBF LIVE | 329,667 | 31094.0 | 10.6 | 13:47 |
+| The Situation Has Escalated... (1201) | GrandLineReview | 478,998 | 117651.4 | 4.1 | 19:51 |
+| We Were Wrong About Joy Boy... (1200) | GrandLineReview | 846,096 | 74673.1 | 11.3 | 19:32 |
+| NIKA AURA FARMING IN ELBAF💀- Imu - Luffy - One Piece Chapter 1201 Explained in Hindi | BBF LIVE | 252,035 | 64562.1 | 3.9 | 11:30 |
+| NIKA DOMINATES THE SERAPHIM!! IMU VS NIKA SOON!! - ONE PIECE CHAPTER 1201 SPOILERS (OP 1201) | KaiyoBreeze | 196,846 | 37158.4 | 5.3 | 9:21 |
+| 海賊王1200話完整版："海軍"來了！空白100年完全公開！“黑白路飛"登場！ | 最強動漫 | 401,795 | 36165.4 | 11.1 | 8:25 |
+| Oda Just Dropped a MASSIVE Clue! (1200+) | GrandLineReview | 302,643 | 33384.5 | 9.1 | 16:02 |
+| NIKA VS LUFFY & SANJI!! JOYBOY'S DEATH FLASHBACK!!! - ONE PIECE CHAPTER 1200 SPOILERS (OP 1200) | KaiyoBreeze | 392,788 | 32732.4 | 12.0 | 13:57 |
+| NIKA DESTROYING WARSHIPS IN ELBAF!🫨 - Imu - Luffy - One Piece Chapter 1201 Spoilers | BBF LIVE | 208,643 | 30936.6 | 6.7 | 9:25 |
+| JOYBOY VS IMU VOID CENTURY WAR REVEALS!🫨 - One Piece Chapter 1200 Explained in Hindi | BBF LIVE | 331,556 | 28386.8 | 11.7 | 13:47 |
+| 【ONE PIECE 1200話】衝撃...イムとジョイボーイは親友だった！800年前の"リリィの手紙"で明かされた人質の真実...※考察&ネタバレ注意 | やまちゃん。 | 220,169 | 26669.0 | 8.3 | 11:06 |
 
 ### "what if luffy" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| LUFFY VIROU GAROTA! - #shorts #memes #dublagem #anime #comics #onepiece #zoro #nicorobin #luffy | Hanny Comics | 2,122,964 | 281473.0 | 7.5 | 0:58 |
-| Luffy Recieves a Watergun and Defeats All Villains Until Shanks #usa | Luffacy | 3,558,092 | 267108.3 | 13.3 | 0:24 |
-| IShowSpeed Races Luffy, Naruto and Goku | MrPossible | 1,767,633 | 203775.4 | 8.7 | 1:01 |
-| The Straw Hats Meet Their Future Children | ToonHaki | 1,457,097 | 167200.2 | 8.7 | 0:27 |
-| E SE O SAITAMA FOSSE PARAR EM ONE PIECE? 😱🏴‍☠️ | LeiFrag | 1,182,588 | 160170.5 | 7.4 | 2:23 |
-| Asta Cancels Gojo's, Luffy's, Naruto's powers, but Brook💀 | Narutacy | 1,829,699 | 137333.0 | 13.3 | 0:21 |
-| What If Ace Never Actually Died?😱 | Pirate Pulse | 960,505 | 114927.7 | 8.4 | 1:03 |
-| Luffy's Son Steals all the Strawhats | Luffacy | 1,429,625 | 107633.6 | 13.3 | 0:25 |
-| Luffy Wants To Rematch Naruto In Death Battle After One Piece Ended | TRILE Rezero | 1,027,394 | 107520.0 | 9.6 | 0:22 |
-| Luffy Asks Naruto For A Fair Fight | TRILE Rezero | 847,192 | 106763.2 | 7.9 | 0:25 |
+| LUFFY VIROU GAROTA! - #shorts #memes #dublagem #anime #comics #onepiece #zoro #nicorobin #luffy | Hanny Comics | 2,247,766 | 260762.4 | 8.6 | 0:58 |
+| IShowSpeed Races Luffy, Naruto and Goku | MrPossible | 1,821,763 | 186808.0 | 9.8 | 1:01 |
+| The Straw Hats Meet Their Future Children | ToonHaki | 1,513,128 | 154521.8 | 9.8 | 0:27 |
+| Luffy Explains The Reason For His Loss Against Naruto In Death Battle | TRILE Rezero | 2,058,589 | 151694.1 | 13.6 | 0:19 |
+| E SE O SAITAMA FOSSE PARAR EM ONE PIECE? 😱🏴‍☠️ | LeiFrag | 1,256,455 | 148500.5 | 8.5 | 2:23 |
+| Luffy's Daughter Is Dating Shanks's Son | ToonHaki | 712,743 | 106987.0 | 6.7 | 0:25 |
+| What If Ace Never Actually Died?😱 | Pirate Pulse | 966,993 | 102488.7 | 9.4 | 1:03 |
+| Luffy Wants To Rematch Naruto In Death Battle After One Piece Ended | TRILE Rezero | 1,033,385 | 97186.4 | 10.6 | 0:22 |
+| Luffy Asks Naruto For A Fair Fight | TRILE Rezero | 856,120 | 94988.5 | 9.0 | 0:25 |
+| Luffy thinking he can beat Naruto… #anime #naruto #onepiece | KingChris | 1,006,552 | 85042.8 | 11.8 | 0:15 |
 
 ### "what if luffy" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| What If Luffy, Zoro and Sanji Were Reborn With All Their Memories? | OtakuPirate | 90,326 | 50099.0 | 1.8 | 12:15 |
-| E Se os CHAPÉUS DE PALHA de HOJE Lutassem na Guerra de MARINEFORD? | Nerdopolis | 317,857 | 42318.3 | 7.5 | 15:41 |
-| What If Luffy Actually Married Boa Hancock? (Wife & Mom) | Amnolion | 105,607 | 30077.7 | 3.5 | 12:58 |
-| What If Luffy, Ace and Sabo Were Reborn With Their Powers and Memories? | I'm Yeseuri | 351,686 | 27740.0 | 12.7 | 12:42 |
-| What If Luffy Grew Up In Gol D. Roger's Crew? | Hey Pirate | 174,318 | 21901.8 | 8.0 | 19:18 |
-| What If Luffy Tamed Nika From Episode 1? | Deep Anime Waters | 52,564 | 19334.1 | 2.7 | 19:02 |
-| [👒] What if Luffy didn't exist (AU) react Marineford rap (OP) // M4rkim - 60K - PT2 - GL2  🇧🇷/🇺🇸[👒] | ᴅᴜᴅᴀʜ ᴅᴜᴀʀᴛᴇ ; | 146,010 | 18711.8 | 7.8 | 13:56 |
-| 🇺🇸/🇧🇷 [NTR] MHA THE MELTDOWN react Izuku as Luffy - Gacha React | Snacha GC | 119,437 | 9578.4 | 12.5 | 8:33 |
-| What If Current Luffy Trained Kid Luffy? | Deep Anime Waters | 99,713 | 9265.9 | 10.8 | 18:40 |
-| Team 7 Naruto And One Peice characters React To Luffy VS Naruto Death Battle - Gacha React - | Kojusu | 68,827 | 8037.3 | 8.6 | 6:17 |
+| What If Luffy, Zoro and Sanji Were Reborn With All Their Memories? | OtakuPirate | 125,595 | 43600.4 | 2.9 | 12:15 |
+| E Se os CHAPÉUS DE PALHA de HOJE Lutassem na Guerra de MARINEFORD? | Nerdopolis | 333,691 | 38852.2 | 8.6 | 15:41 |
+| What If Luffy, Ace and Sabo Were Reborn With Their Powers and Memories? | I'm Yeseuri | 362,764 | 26372.1 | 13.8 | 12:42 |
+| What If Luffy Actually Married Boa Hancock? (Wife & Mom) | Amnolion | 110,696 | 24123.2 | 4.6 | 12:58 |
+| What If Modulo Yuji Was at Marineford? | ArcBend | 38,748 | 23764.7 | 1.6 | 14:39 |
+| What If Luffy Grew Up In Gol D. Roger's Crew? | Hey Pirate | 181,770 | 20114.6 | 9.0 | 19:18 |
+| [👒] What if Luffy didn't exist (AU) react Marineford rap (OP) // M4rkim - 60K - PT2 - GL2  🇧🇷/🇺🇸[👒] | ᴅᴜᴅᴀʜ ᴅᴜᴀʀᴛᴇ ; | 148,721 | 16746.5 | 8.9 | 13:56 |
+| What If Luffy Tamed Nika From Episode 1? | Deep Anime Waters | 57,262 | 15083.4 | 3.8 | 19:02 |
+| 🇺🇸/🇧🇷 [NTR] MHA THE MELTDOWN react Izuku as Luffy - Gacha React | Snacha GC | 120,392 | 8887.0 | 13.5 | 8:33 |
+| What If Current Luffy Trained Kid Luffy? | Deep Anime Waters | 101,736 | 8593.4 | 11.8 | 18:40 |
 
 ### "one piece foreshadowing" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| 【ワンピース】「56」にニカの伏線が隠されていた？考察勢の発見がネットで話題になり、賛否が分かれる読者の反応集#shorts #ワンピース | ワンピース好きだった読者たちの限界反応集 | 231,395 | 100470.1 | 2.3 | 0:53 |
-| One Piece and AOT level of foreshadowing😭🙏🏻- (p.s. I know Doom and Tony are different characters) | RegularGuy | 676,674 | 99719.0 | 6.8 | 0:30 |
-| 最新1200話で判明したことと過去伏線とのつながりまとめ #ワンピース最新　#ガレイラ　#ドウザン | 海賊王の伏線帳【ワンピース】 | 471,208 | 67207.0 | 7.0 | 2:59 |
-| Nika Declares Luffy Is DEAD?! The God of Destruction! - One Piece Chapter 1200 Spoilers | TalksWithOtaku | 639,741 | 53602.0 | 11.9 | 1:33 |
-| Ferry Irwandi Kritik Oda: Stop the Nika! | Haris Firmansyah | 83,874 | 14050.2 | 6.0 | 0:58 |
-| 【ワンピース】サンジが王族だった伏線3選 #ONEPIECE | とーやチャンネル【ワンピース大好きチャンネル】 | 104,018 | 12281.1 | 8.5 | 0:55 |
-| 【ワンピース】カン十郎が内通者だった伏線3選 #ONEPIECE | とーやチャンネル【ワンピース大好きチャンネル】 | 88,864 | 9384.2 | 9.5 | 0:54 |
-| Les foreshadowing dans One Piece ! #foreshadowing #nika #onepiece | meyzo | 42,056 | 8990.3 | 4.7 | 0:30 |
-| NARUTO TRAINED TO BEAT LUFFY⁉️ #anime #shorts | Emmanuel LKD | 101,596 | 8728.2 | 11.6 | 0:07 |
-| THERE'A REASON ODA'S NAME APPEARS WHEN YOU GOOGLE "GOD OF FORESHADOWING"💀 #anime #onepiece #comedy | Anime Memes9 | 81,039 | 8041.1 | 10.1 | 0:16 |
+| One Piece and AOT level of foreshadowing😭🙏🏻- (p.s. I know Doom and Tony are different characters) | RegularGuy | 831,944 | 105798.9 | 7.9 | 0:30 |
+| 【ワンピース】「56」にニカの伏線が隠されていた？考察勢の発見がネットで話題になり、賛否が分かれる読者の反応集#shorts #ワンピース | ワンピース好きだった読者たちの限界反応集 | 307,819 | 91050.1 | 3.4 | 0:53 |
+| 最新1200話で判明したことと過去伏線とのつながりまとめ #ワンピース最新　#ガレイラ　#ドウザン | 海賊王の伏線帳【ワンピース】 | 471,942 | 58344.1 | 8.1 | 2:59 |
+| Nika Declares Luffy Is DEAD?! The God of Destruction! - One Piece Chapter 1200 Spoilers | TalksWithOtaku | 641,230 | 49277.4 | 13.0 | 1:33 |
+| Ferry Irwandi Kritik Oda: Stop the Nika! | Haris Firmansyah | 106,529 | 15116.4 | 7.0 | 0:58 |
+| 【ワンピース】サンジが王族だった伏線3選 #ONEPIECE | とーやチャンネル【ワンピース大好きチャンネル】 | 105,915 | 11093.6 | 9.5 | 0:55 |
+| 【ワンピース】カン十郎が内通者だった伏線3選 #ONEPIECE | とーやチャンネル【ワンピース大好きチャンネル】 | 90,566 | 8586.7 | 10.5 | 0:54 |
+| NARUTO TRAINED TO BEAT LUFFY⁉️ #anime #shorts | Emmanuel LKD | 101,628 | 7991.1 | 12.7 | 0:07 |
+| Les foreshadowing dans One Piece ! #foreshadowing #nika #onepiece | meyzo | 42,719 | 7422.2 | 5.8 | 0:30 |
+| THERE'A REASON ODA'S NAME APPEARS WHEN YOU GOOGLE "GOD OF FORESHADOWING"💀 #anime #onepiece #comedy | Anime Memes9 | 81,279 | 7285.8 | 11.2 | 0:16 |
 
 ### "one piece foreshadowing" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| 【伏線凄すぎ】「56」にニカを仕込み続けた尾田先生、読者の考察力で猿もバナナも伏線になるｗ | ニカを許せないワンピース速報 | 141,104 | 46858.6 | 3.0 | 5:29 |
-| 【ONE PIECE】考察勢の神伏線、公式によって次々と破壊されてしまうww | 元ワンピ信者の独り言 | 93,581 | 7219.1 | 13.0 | 9:08 |
-| LUFFY’S FINAL TRANSFORMATION & LAUGH TALE MYSTERY SOLVED! Biggest One Piece Theory That Blew My Mind | Anime Balls Deep Clips | 51,811 | 5218.8 | 9.9 | 10:01 |
-| How Oda Fakes Foreshadowing | PuckLQ | 28,103 | 4229.0 | 6.6 | 11:46 |
-| 【絶対忘れてる】ワンピースの「10年以上放置されている謎」まとめ。”全伏線回収開始”とは何だったのか… | ドミリバ御免　昔のワンピースを取り戻したい | 50,888 | 3921.6 | 13.0 | 15:06 |
-| 25 Hidden SECRETS You Definitely MISSED In One Piece! - Is Nami Prettier Than Hancock? | Supreme Sensei | 31,233 | 3476.9 | 9.0 | 13:18 |
-| The DARK Truth Behind Imu's Devil Fruit !! | Canon Breaker | 4,701 | 1671.0 | 2.8 | 14:43 |
-| How Marineford Foreshadowed Luffy’s True Power | Red Yonko | 4,353 | 898.5 | 4.8 | 11:50 |
-| 漫画の「伏線か、後付けか」は、なぜ揉めるのか | マンガ読解ゼミ | 10,138 | 771.8 | 13.1 | 13:09 |
-| 空白の歴史に関わる新たな伏線 | WellCreate | 4,143 | 688.6 | 6.0 | 12:42 |
+| 【伏線凄すぎ】「56」にニカを仕込み続けた尾田先生、読者の考察力で猿もバナナも伏線になるｗ | ニカを許せないワンピース速報 | 142,566 | 34866.5 | 4.1 | 5:29 |
+| LUFFY’S FINAL TRANSFORMATION & LAUGH TALE MYSTERY SOLVED! Biggest One Piece Theory That Blew My Mind | Anime Balls Deep Clips | 52,010 | 4725.9 | 11.0 | 10:01 |
+| How Oda Fakes Foreshadowing | PuckLQ | 36,130 | 4678.3 | 7.7 | 11:46 |
+| 25 Hidden SECRETS You Definitely MISSED In One Piece! - Is Nami Prettier Than Hancock? | Supreme Sensei | 32,141 | 3194.7 | 10.1 | 13:18 |
+| The DARK Truth Behind Imu's Devil Fruit !! | Canon Breaker | 5,427 | 1394.8 | 3.9 | 14:43 |
+| How Marineford Foreshadowed Luffy’s True Power | Red Yonko | 4,371 | 738.0 | 5.9 | 11:50 |
+| Oda Hid Gear 5 in Plain Sight for 25 Years | Arc Theory | 3,792 | 688.7 | 5.5 | 16:37 |
+| 空白の歴史に関わる新たな伏線 | WellCreate | 4,146 | 584.4 | 7.1 | 12:42 |
+| One Piece Manga Breakdown & Theories - മലയാളം - Hidden Details You Might Have Missed! | AnimExcite | 1,161 | 359.6 | 3.2 | 12:22 |
+| Why One Piece Is The Greatest Story Ever Told | Weeb departure | 832 | 92.6 | 9.0 | 9:22 |
 
 ### "what if zoro" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| ¿Y si los PUÑETAZOS de LUFFY sonasen REALISTAS? 👊🏻‼️ | Fisicomic | 212,539 | 333929.2 | 0.6 | 1:45 |
-| What if Zoro lost an arm while throwing Sandai Kitetsu? #anime #onepiece #onepiece | PetchKing | 217,136 | 300993.3 | 0.7 | 0:19 |
-| Sanji's Daughter Chooses Zoro as Her Favorite Uncle | ToonHaki | 1,566,174 | 200550.6 | 7.8 | 0:24 |
-| What If Ace Never Actually Died?😱 | Pirate Pulse | 960,505 | 114927.7 | 8.4 | 1:03 |
-| If Luffy and Zoro Switched Places #usa | Luffacy | 360,407 | 70692.8 | 5.1 | 0:25 |
-| Zoro And Doflamingo Clash??🔥🔥🔥 | İtsaubergine | 703,922 | 60258.9 | 11.7 | 0:16 |
-| Comment "Zoro" if you want them 🔥⚔️ #onepiece #zoro #sneakers #fyp #kingofhell | Santoryu Laces | 537,833 | 45727.2 | 11.8 | 0:13 |
-| Luffy Teaches Zoro's Son How to Fight | ToonHaki | 373,474 | 43183.2 | 8.6 | 0:28 |
-| 원피스X블리치! 조로가 완전 호로화 이치고와 싸운다면? #애니 | 애니쏙 | 173,928 | 35719.4 | 4.9 | 0:55 |
-| Can the Wings of the Pirate King overcome this?🤔​ #onepiece #luffy #zoro #sanji | BarsofD | 175,498 | 35315.3 | 5.0 | 0:16 |
+| ¿Y si los PUÑETAZOS de LUFFY sonasen REALISTAS? 👊🏻‼️ | Fisicomic | 563,332 | 328641.8 | 1.7 | 1:45 |
+| 원피스X귀멸의칼날! 조로가 츠기쿠니 요리이치를 만난다면? #애니 | 애니쏙 | 224,266 | 233295.2 | 1.0 | 0:59 |
+| ¿Y si Nami se comiera la Gomu Gomu？🤣 | Parque Sur | 163,950 | 195385.6 | 0.8 | 0:33 |
+| What If Zoro Accidentally Ate Luffy's Devil Fruit #short | Think Slyy | 217,683 | 185724.8 | 1.2 | 0:20 |
+| Sanji's Daughter Chooses Zoro as Her Favorite Uncle | ToonHaki | 1,593,877 | 179349.0 | 8.9 | 0:24 |
+| What If Ace Never Actually Died?😱 | Pirate Pulse | 966,993 | 102488.7 | 9.4 | 1:03 |
+| If Luffy and Zoro Switched Places #usa | Luffacy | 368,631 | 59689.0 | 6.2 | 0:25 |
+| Zoro And Doflamingo Clash??🔥🔥🔥 | İtsaubergine | 720,561 | 56473.6 | 12.8 | 0:16 |
+| Comment "Zoro" if you want them 🔥⚔️ #onepiece #zoro #sneakers #fyp #kingofhell | Santoryu Laces | 538,122 | 41911.7 | 12.8 | 0:13 |
+| Luffy Teaches Zoro's Son How to Fight | ToonHaki | 376,513 | 38711.1 | 9.7 | 0:28 |
 
 ### "what if zoro" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| What If Luffy, Zoro and Sanji Were Reborn With All Their Memories? | OtakuPirate | 90,326 | 50099.0 | 1.8 | 12:15 |
-| What If Luffy Grew Up In Gol D. Roger's Crew? | Hey Pirate | 174,318 | 21901.8 | 8.0 | 19:18 |
-| If Zoro Sleeps in Robin`s Room?! 😳 - One Piece Text Story | Nakamas Inbox | 19,329 | 6937.2 | 2.8 | 8:11 |
-| If Zoro and Robin Had A Baby?! - One Piece Text Story | OPtaku | 5,640 | 6678.7 | 0.8 | 8:12 |
-| If Robin Got Flirty to Zoro?! (PART 2) - One Piece Text Story | OPtaku | 15,551 | 5467.0 | 2.8 | 8:39 |
-| If Zoro and Robin Swapped Bodies?! - One Piece Text Story | OPtaku | 27,926 | 3157.3 | 8.8 | 8:47 |
-| If Luffy got Sick - One Piece | Mr Zargon | 5,075 | 2740.8 | 1.9 | 10:44 |
-| If Robin Accidentally Saw Zoro’s Search History?! - One Piece Text Story | OPtaku | 23,320 | 1815.5 | 12.8 | 8:02 |
-| What If the School's Laziest Genius Zoro Fell for the New Girl at First Look? #onepiece | eramizu_sec | 7,385 | 1498.6 | 4.9 | 4:43 |
-| Who Stole Zoro's Swords? | IfKyle | 4,902 | 1224.7 | 4.0 | 10:41 |
+| What If Luffy, Zoro and Sanji Were Reborn With All Their Memories? | OtakuPirate | 125,595 | 43600.4 | 2.9 | 12:15 |
+| What If Luffy Grew Up In Gol D. Roger's Crew? | Hey Pirate | 181,770 | 20114.6 | 9.0 | 19:18 |
+| If Zoro Sleeps in Robin`s Room?! 😳 - One Piece Text Story | Nakamas Inbox | 24,426 | 6321.5 | 3.9 | 8:11 |
+| If Robin Got Flirty to Zoro?! (PART 2) - One Piece Text Story | OPtaku | 17,190 | 4382.8 | 3.9 | 8:39 |
+| If Zoro and Robin Had A Baby?! - One Piece Text Story | OPtaku | 7,360 | 3829.1 | 1.9 | 8:12 |
+| What If NBA Legends Were in One Piece??? | Match Up Media | 5,702 | 3639.2 | 1.6 | 9:15 |
+| If Zoro and Robin Swapped Bodies?! - One Piece Text Story | OPtaku | 28,239 | 2846.0 | 9.9 | 8:47 |
+| If Luffy got Sick - One Piece | Mr Zargon | 6,153 | 2100.5 | 2.9 | 10:44 |
+| If Robin Accidentally Saw Zoro’s Search History?! - One Piece Text Story | OPtaku | 23,889 | 1715.9 | 13.9 | 8:02 |
+| What If the School's Laziest Genius Zoro Fell for the New Girl at First Look? #onepiece | eramizu_sec | 7,787 | 1296.6 | 6.0 | 4:43 |
 
 ### "what if naruto" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| Why Minato Was the Fastest Hokage 😂⚡ #anime #naruto #shorts #narutoshippuden | SHESUI - Naruto mobile global | 1,840,178 | 232988.3 | 7.9 | 0:13 |
-| IShowSpeed Races Luffy, Naruto and Goku | MrPossible | 1,767,633 | 203775.4 | 8.7 | 1:01 |
-| How Neji's Byakugan Actually Works | Yasseruto | 828,190 | 163072.7 | 5.1 | 0:57 |
-| Asta Cancels Gojo's, Luffy's, Naruto's powers, but Brook💀 | Narutacy | 1,829,699 | 137333.0 | 13.3 | 0:21 |
-| Luffy Wants To Rematch Naruto In Death Battle After One Piece Ended | TRILE Rezero | 1,027,394 | 107520.0 | 9.6 | 0:22 |
-| Luffy Asks Naruto For A Fair Fight | TRILE Rezero | 847,192 | 106763.2 | 7.9 | 0:25 |
-| Baryon Mode Naruto vs All Titans - Anime Crossover Battle Explained | Titan Talkies | 1,374,477 | 105833.9 | 13.0 | 0:35 |
-| EVERY NARUTO FAN BROKE HERE 😭💔 | ANIBOY | 1,095,217 | 93062.1 | 11.8 | 2:58 |
-| When Death Battle Pisses Off Both Naruto And Luffy💀 | Frans | 1,131,132 | 88573.7 | 12.8 | 3:00 |
-| Nobody is surviving this team up bro 🫩✌️Animation by: @Katsu2000 #minato  #todo #jjk #naruto | WovenVoid | 932,304 | 87003.3 | 10.7 | 1:10 |
+| Why Minato Was the Fastest Hokage 😂⚡ #anime #naruto #shorts #narutoshippuden | SHESUI - Naruto mobile global | 1,892,785 | 210876.5 | 9.0 | 0:13 |
+| IShowSpeed Races Luffy, Naruto and Goku | MrPossible | 1,821,763 | 186808.0 | 9.8 | 1:01 |
+| Luffy Explains The Reason For His Loss Against Naruto In Death Battle | TRILE Rezero | 2,058,589 | 151694.1 | 13.6 | 0:19 |
+| How Neji's Byakugan Actually Works | Yasseruto | 856,312 | 139095.3 | 6.2 | 0:57 |
+| Luffy Wants To Rematch Naruto In Death Battle After One Piece Ended | TRILE Rezero | 1,033,385 | 97186.4 | 10.6 | 0:22 |
+| Luffy Asks Naruto For A Fair Fight | TRILE Rezero | 856,120 | 94988.5 | 9.0 | 0:25 |
+| EVERY NARUTO FAN BROKE HERE 😭💔 | ANIBOY | 1,115,828 | 86859.8 | 12.8 | 2:58 |
+| Luffy thinking he can beat Naruto… #anime #naruto #onepiece | KingChris | 1,006,552 | 85042.8 | 11.8 | 0:15 |
+| When Death Battle Pisses Off Both Naruto And Luffy💀 | Frans | 1,148,429 | 82930.1 | 13.8 | 3:00 |
+| Nobody is surviving this team up bro 🫩✌️Animation by: @Katsu2000 #minato  #todo #jjk #naruto | WovenVoid | 969,720 | 82225.9 | 11.8 | 1:10 |
 
 ### "what if naruto" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| (Full STORY) WHAT IF NARUTO WAS THE OTSUTSUKI KING? | ŌTSUTSUKI UNIVERSE! | 118,537 | 30231.3 | 3.9 | 16:22 |
-| What If You Were Born With the Sharingan, Rinnegan AND Byakugan in Real Life? | Just Someone | 285,805 | 22734.6 | 12.6 | 11:51 |
-| Naruto VS Kages - FULL FIGHT! - Naruto meets Sora and Gets Ashura Mode - Boruto Fan Animation (2026) | James Nerdus | 122,349 | 13768.1 | 8.9 | 14:00 |
-| The Hokage In The Naruto Afterlife Part 9!!!!!!!!! | Huncho619 | 70,931 | 11185.1 | 6.3 | 6:50 |
-| 🇺🇸/🇧🇷/🇪🇸- ONE PIECE (Pre-Timeskip) react to NARUTO 🍜 vs LUFFY 💥-Death Battle- gacha reaction | Reth white | 138,369 | 10966.9 | 12.6 | 5:21 |
-| What If Kushina Saw How Sakura Treated Naruto? | Revive Lab | 124,982 | 9989.7 | 12.5 | 11:30 |
-| What If Naruto Was Born With All 6 Great Clan Powers? (FULL STORY) | NARUTO VERSE | 64,749 | 9374.4 | 6.9 | 14:37 |
-| What If Naruto Awakened The Legendary Red Dragon Beast? (FULL STORY) - | Anime Uchiha | 87,231 | 6588.3 | 13.2 | 18:34 |
-| What If Naruto Awakened The Blue Thunder Kurama? [FULL STORY] - | God anime | 80,504 | 6577.0 | 12.2 | 17:25 |
-| ¿Y si NARUTO dominara TODOS los MODOS SABIO de niño? | Entero Animes | 74,149 | 5437.6 | 13.6 | 18:49 |
+| (Full STORY) WHAT IF NARUTO WAS THE OTSUTSUKI KING? | ŌTSUTSUKI UNIVERSE! | 123,792 | 24765.1 | 5.0 | 16:22 |
+| What If You Were Born With the Sharingan, Rinnegan AND Byakugan in Real Life? | Just Someone | 289,287 | 21194.7 | 13.6 | 11:51 |
+| ( ALL PART ) Attack On Titan React To Naruto And Sasuke | Zero V2 | 65,323 | 16308.0 | 4.0 | 18:59 |
+| Naruto VS Kages - FULL FIGHT! - Naruto meets Sora and Gets Ashura Mode - Boruto Fan Animation (2026) | James Nerdus | 125,479 | 12593.2 | 10.0 | 14:00 |
+| Luffy Fans COPE After Naruto Won the Death Battle Is Getting SAD | SanguMage | 119,434 | 12498.6 | 9.6 | 14:33 |
+| (FULL STORY) What If Naruto Became The Smartest Scientist In Konoha? | ÑARUTO SOUL | 44,899 | 11955.4 | 3.8 | 18:26 |
+| 🇺🇸/🇧🇷/🇪🇸- ONE PIECE (Pre-Timeskip) react to NARUTO 🍜 vs LUFFY 💥-Death Battle- gacha reaction | Reth white | 139,268 | 10169.5 | 13.7 | 5:21 |
+| The Hokage In The Naruto Afterlife Part 9!!!!!!!!! | Huncho619 | 72,838 | 9817.5 | 7.4 | 6:50 |
+| What If Kushina Saw How Sakura Treated Naruto? | Revive Lab | 125,635 | 9245.5 | 13.6 | 11:30 |
+| What If Naruto Was Born With All 6 Great Clan Powers? (FULL STORY) | NARUTO VERSE | 71,086 | 8902.8 | 8.0 | 14:37 |
 
 ### "boruto two blue vortex theory" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| Top 3 Most Strongest Character in Naruto and Boruto #naruto #narutoshippuden #boruto | 106 Talks | 81,349 | 28404.9 | 2.9 | 1:20 |
-| Why Kurama Chose Himawari Over Boruto? #Boruto #Naruto #Anime | Ex revolutionary | 32,927 | 6233.5 | 5.3 | 0:32 |
-| Why Boruto NEVER Got Kurama Like Himawari 🦊 | Kanzen Studio DBS | 4,803 | 1896.8 | 2.5 | 0:40 |
-| 🔥 Boruto 🆚 Kawaki - Boruto: Two Blue Vortex ⚡ | KAGE. | 5,708 | 1877.2 | 3.0 | 0:41 |
-| Hidari Was NEVER Trying to Eat Sarada — Boruto: Two Blue Vortex Ch 39 Theory | PowerVerse | 1,164 | 306.6 | 3.8 | 0:31 |
-| Sasuke Became a Divine Tree?! 😱 Hidari Explained #shorts | UNLOCKSKULL | 1,230 | 179.2 | 6.9 | 1:03 |
-| Kurama Didn't Pick Boruto... He Picked HER?! - Boruto TBV | MrNighty | 1,674 | 148.2 | 11.3 | 0:23 |
-| Kawaki's Protection Has a Remote Control #shorts | Peak Observation | 436 | 83.5 | 5.2 | 1:01 |
-| Did Kishimoto RUIN Naruto's Look On Purpose?! - Boruto Two Blue Vortex Theory | UI Abhi | 835 | 70.4 | 11.9 | 3:22 |
-| Amado Got Prescience! | ANBU EU | 201 | 52.8 | 3.8 | 1:10 |
+| Top 3 Most Strongest Character in Naruto and Boruto #naruto #narutoshippuden #boruto | 106 Talks | 89,320 | 22661.1 | 3.9 | 1:20 |
+| Why Kurama Chose Himawari Over Boruto? #Boruto #Naruto #Anime | Ex revolutionary | 33,126 | 5208.6 | 6.4 | 0:32 |
+| 🔥 Boruto 🆚 Kawaki - Boruto: Two Blue Vortex ⚡ | KAGE. | 6,113 | 1484.3 | 4.1 | 0:41 |
+| Why Boruto NEVER Got Kurama Like Himawari 🦊 | Kanzen Studio DBS | 5,219 | 1445.8 | 3.6 | 0:40 |
+| What happened to Naruto's Truth-Seeking Orbs in Boruto? #shorts #naruto #boruto | GeekHeroes Official | 3,293 | 1095.6 | 3.0 | 1:16 |
+| Hidari Was NEVER Trying to Eat Sarada — Boruto: Two Blue Vortex Ch 39 Theory | PowerVerse | 1,184 | 242.9 | 4.9 | 0:31 |
+| Sarada Sets Up Boruto’s Uzuhiko Against Code - Two Blue Vortex Ch. 39 | The Manga Drop | 356 | 237.1 | 1.5 | 1:04 |
+| Sasuke Became a Divine Tree?! 😱 Hidari Explained #shorts | UNLOCKSKULL | 1,230 | 154.9 | 7.9 | 1:03 |
+| Kurama Didn't Pick Boruto... He Picked HER?! - Boruto TBV | MrNighty | 1,676 | 135.4 | 12.4 | 0:23 |
+| Kawaki's Protection Has a Remote Control #shorts | Peak Observation | 438 | 69.6 | 6.3 | 1:01 |
 
 ### "boruto two blue vortex theory" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| Et si Izanami et Izanagi étaient des Ōtsutsuki ? | Mams Edo | 1,454 | 2069.5 | 0.7 | 14:50 |
-| 🚨Sarada Just Got Her REVENGE In Boruto Two Blue Vortex! | Naruto Explained | 9,913 | 928.4 | 10.7 | 13:40 |
-| 🚨 Boruto Is About To Get EVERYONE KILLED In Boruto Two Blue Vortex! | Naruto Explained | 11,093 | 881.5 | 12.6 | 13:26 |
-| KELUARNYA KARMA IBLIS BORUTO - BORUTO : TWO BLUE VORTEX TERBARU Eps. 161 | Uwak Anime - Two Blue Vortex | 933 | 794.2 | 1.2 | 19:25 |
-| ¡NARUTO CONOCE A SORUTO! El Hijo de Boruto y Sarada Despierta un Poder | JOFFRE-ROSADO | 580 | 761.8 | 0.8 | 9:15 |
-| BORUTO TERBARU – AMADO AKAN MENGENDALIKAN JURA, CODE ,MOMOSHIKI HINGGA MENEKAN DOUJUTSU DEWA BORUTO. | Drtvmediative | 2,320 | 603.4 | 3.8 | 13:02 |
-| 🚨 The ALTERNATIVE ENDING You Never Saw Coming!” - The PLOT TWIST BEHIND The Lie About NARUTO! | Sharknime | 2,788 | 286.8 | 9.7 | 9:27 |
-| Codeova pomsta ve 40. kapitole ! - Boruto Two Blue Vortex Teorie 39 | Theory No Jutsu | 2,073 | 268.5 | 7.7 | 18:26 |
-| FULL BORUTO TBV- SASUKE MASIH HIDUP?! HIDARI MENJADI SEKUTU BORUTO SARADA MELAWAN JURA SHINJU & CODE | Drtvmediative | 2,859 | 261.4 | 10.9 | 14:57 |
-| 4 UNKNOWN OTSUTSUKIS WHO COULD SURPASS BORUTO?! 😱🔥 - Naruto & Boruto Theory - Anime Man Tamil | Anime man | 2,115 | 237.5 | 8.9 | 12:01 |
+| L'HISTOIRE COMPLÈTE D'HIMAWARI ET DU CLAN UZUMAKI ENFIN RÉVÉLÉE ! BORUTO TWO BLUE VORTEX EPISODE 39 | Abdou;Kun | 21,834 | 2868.1 | 7.6 | 19:26 |
+| Et si Izanami et Izanagi étaient des Ōtsutsuki ? | Mams Edo | 2,535 | 1424.0 | 1.8 | 14:50 |
+| 🚨Sarada Just Got Her REVENGE In Boruto Two Blue Vortex! | Naruto Explained | 9,956 | 846.9 | 11.8 | 13:40 |
+| 🚨 Boruto Is About To Get EVERYONE KILLED In Boruto Two Blue Vortex! | Naruto Explained | 11,121 | 814.0 | 13.7 | 13:26 |
+| KELUARNYA KARMA IBLIS BORUTO - BORUTO : TWO BLUE VORTEX TERBARU Eps. 161 | Uwak Anime - Two Blue Vortex | 1,328 | 589.6 | 2.3 | 19:25 |
+| ¡NARUTO CONOCE A SORUTO! El Hijo de Boruto y Sarada Despierta un Poder | JOFFRE-ROSADO | 1,081 | 587.8 | 1.8 | 9:15 |
+| BORUTO TERBARU – AMADO AKAN MENGENDALIKAN JURA, CODE ,MOMOSHIKI HINGGA MENEKAN DOUJUTSU DEWA BORUTO. | Drtvmediative | 2,369 | 481.2 | 4.9 | 13:02 |
+| 🚨 The ALTERNATIVE ENDING You Never Saw Coming!” - The PLOT TWIST BEHIND The Lie About NARUTO! | Sharknime | 2,793 | 258.7 | 10.8 | 9:27 |
+| FULL BORUTO TBV- SASUKE MASIH HIDUP?! HIDARI MENJADI SEKUTU BORUTO SARADA MELAWAN JURA SHINJU & CODE | Drtvmediative | 2,876 | 239.4 | 12.0 | 14:57 |
+| Codeova pomsta ve 40. kapitole ! - Boruto Two Blue Vortex Teorie 39 | Theory No Jutsu | 2,089 | 237.5 | 8.8 | 18:26 |
 
 ### "what if gojo" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| What If Sukuna LIVED Inside Yuji Forever? 💀 -- jujutsu kaisen #yuji #sukuna | GoatJO | 992,180 | 347839.8 | 2.9 | 0:57 |
-| JUST BUY A HOUSE??😅 Ft. Gojo x Utahime #viral #jjk #jujutsukaisen #relatable | ArvoAnimatics | 3,152,595 | 317218.7 | 9.9 | 0:24 |
-| What If You Became Satoru Gojo? | Kyreblx | 1,829,781 | 235113.1 | 7.8 | 2:46 |
-| Gojo satoru saved everyones day in a busy Sity 🤗- #jjk #anime #jujutsukaisen #sukuna #gojo | NAESFX | 2,284,179 | 232513.0 | 9.8 | 0:34 |
-| Could Gojo's Infinity Stop Golden Experience Requiem? | Polystick | 1,015,612 | 180191.1 | 5.6 | 1:03 |
-| Goku Trains Gojo To Unlock Ultra Instinct! Gojo की सबसे खतरनाक Training!#shorts #goku | 𝗦𝗛𝗜𝗙𝗨 𝗘𝗫𝗣𝗟𝗔𝗜𝗡 | 1,304,901 | 131493.4 | 9.9 | 2:20 |
-| Madara Takes Luffy's, Naruto's, Gojo's Powers, But Saitama | Narutacy | 634,006 | 124342.6 | 5.1 | 0:22 |
-| Geto Selling Hamburgers to Gojo 😂🍔 - Jujutsu Kaisen Edit #gojo #geto #jjk #animeedit #shorts | Rookismm | 679,066 | 120025.0 | 5.7 | 0:09 |
-| Can Dabura Actually DEFEAT Satoru Gojo?🔥 #jujutsukaisen #shorts #gojo #jjk | Ablaze.c7 | 342,402 | 109485.2 | 3.1 | 1:01 |
-| WHAT IF YUTA JOINS THE GOJO VS SUKUNA #jujutsushenanigans #roblox #jjs | MrKinjal | 523,144 | 88092.5 | 5.9 | 0:27 |
+| What If Sukuna LIVED Inside Yuji Forever? 💀 -- jujutsu kaisen #yuji #sukuna | GoatJO | 1,223,838 | 311405.4 | 3.9 | 0:57 |
+| JUST BUY A HOUSE??😅 Ft. Gojo x Utahime #viral #jjk #jujutsukaisen #relatable | ArvoAnimatics | 3,316,111 | 301030.0 | 11.0 | 0:24 |
+| Gojo satoru saved everyones day in a busy Sity 🤗- #jjk #anime #jujutsukaisen #sukuna #gojo | NAESFX | 2,300,413 | 211017.7 | 10.9 | 0:34 |
+| What If You Became Satoru Gojo? | Kyreblx | 1,863,057 | 210272.6 | 8.9 | 2:46 |
+| Could Gojo's Infinity Stop Golden Experience Requiem? | Polystick | 1,068,456 | 159139.8 | 6.7 | 1:03 |
+| What if Nobara took black flash from yuji #jujutsukaisen #gojo #sukuna #anime #animeshorts | REALITY_FX | 477,645 | 156596.0 | 3.1 | 0:21 |
+| Goku Trains Gojo To Unlock Ultra Instinct! Gojo की सबसे खतरनाक Training!#shorts #goku | 𝗦𝗛𝗜𝗙𝗨 𝗘𝗫𝗣𝗟𝗔𝗜𝗡 | 1,328,801 | 120785.3 | 11.0 | 2:20 |
+| Madara Takes Luffy's, Naruto's, Gojo's Powers, But Saitama | Narutacy | 686,509 | 111148.4 | 6.2 | 0:22 |
+| Geto Selling Hamburgers to Gojo 😂🍔 - Jujutsu Kaisen Edit #gojo #geto #jjk #animeedit #shorts | Rookismm | 710,321 | 105461.7 | 6.7 | 0:09 |
+| Can Dabura Actually DEFEAT Satoru Gojo?🔥 #jujutsukaisen #shorts #gojo #jjk | Ablaze.c7 | 368,355 | 87598.8 | 4.2 | 1:01 |
 
 ### "what if gojo" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| E se o Yuji de Módulo tivesse nascido na ERA do Gojo? | Kakashistas | 210,869 | 31118.2 | 6.8 | 18:21 |
-| What If Modulo Yuji Was Born In Gojo's Era? | Itadorists | 359,251 | 25988.2 | 13.8 | 19:05 |
-| What If Modulo Yuji Was Reborn With All His Memories And Powers | Anifavored | 144,631 | 23792.6 | 6.1 | 16:02 |
-| What If Sukuna Raised You? - Jujutsu Kaisen | LORE LIFE | 29,835 | 15138.3 | 2.0 | 9:29 |
-| What If You Had INFINITE IQ Against Anime Villains? | Miko | 94,063 | 11123.6 | 8.5 | 13:30 |
-| What If You Had Gojo and Sukuna's Powers at the Same Time? | Curious Dude | 41,198 | 9380.5 | 4.4 | 9:19 |
-| E Se Você Tivesse os PODERES DO GOJO na Vida Real? | Mundo Curioso S2 | 76,565 | 8526.5 | 9.0 | 10:50 |
-| What If Gojo and Sukuna Were Reborn With Their Memories? | Itadorists | 55,761 | 8171.5 | 6.8 | 16:55 |
-| 🇧🇷/🇺🇸/🇪🇸 Star vs The Forces of Evil React to Marco As Gojo - Gacha React | GOJO GC | 71,740 | 6788.3 | 10.6 | 8:01 |
-| What if you became Ryomen Sukuna? | YuVsReality | 56,180 | 6518.2 | 8.6 | 17:46 |
+| E se o Yuji de Módulo tivesse nascido na ERA do Gojo? | Kakashistas | 229,824 | 29261.9 | 7.9 | 18:21 |
+| What If Modulo Yuji Was Reborn With All His Memories And Powers | Anifavored | 160,094 | 22370.6 | 7.2 | 16:02 |
+| What If You Had INFINITE IQ Against Anime Villains? | Miko | 104,858 | 10998.5 | 9.5 | 13:30 |
+| What If Sukuna Raised You? - Jujutsu Kaisen | LORE LIFE | 33,305 | 10925.1 | 3.0 | 9:29 |
+| E Se Você Tivesse os PODERES DO GOJO na Vida Real? | Mundo Curioso S2 | 81,088 | 8062.6 | 10.1 | 10:50 |
+| What If You Had Gojo and Sukuna's Powers at the Same Time? | Curious Dude | 43,713 | 7992.1 | 5.5 | 9:19 |
+| What If Gojo and Sukuna Were Reborn With Their Memories? | Itadorists | 58,612 | 7417.8 | 7.9 | 16:55 |
+| 🇧🇷/🇺🇸/🇪🇸 Star vs The Forces of Evil React to Marco As Gojo - Gacha React | GOJO GC | 72,273 | 6205.9 | 11.6 | 8:01 |
+| What if you became Ryomen Sukuna? | YuVsReality | 57,704 | 5951.0 | 9.7 | 17:46 |
+| E se o Yuji nascesse 400 anos ANTES do Gojo? | Kakashistas | 59,687 | 4328.7 | 13.8 | 14:13 |
 
 ### "jujutsu kaisen theory" - Shorts / under 4 min
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| just a theory... -- cozy_kyleplayz | Cozy Kyle | 850,476 | 77554.6 | 11.0 | 0:09 |
-| Mahoraga’s Real Name Revealed (Yamata no Orochi)   #jujutsukaisen #jjk #sukuna #gojo #manga | Library Spider | 744,964 | 67462.2 | 11.0 | 1:15 |
-| yay color theory #art #drawing #digitalart #ibispaintx #weezer | yezi ໒꒱ | 141,379 | 62005.2 | 2.3 | 0:21 |
-| 色彩理論、もはや呪術じゃん😂🎨【呪術廻戦】 | 日常スナック | 295,112 | 59886.9 | 4.9 | 0:56 |
-| The Divine General Mahoraga Theory | manganimist | 158,235 | 58966.3 | 2.7 | 2:34 |
-| How Shoko's Cigarretes K*LLED Gojo | Anime Dojo | 38,601 | 56432.1 | 0.7 | 0:52 |
-| What if Ryomen Sukuna from Jujutsu Kaisen actually existed 1,700 years ago? 👹 | Samir Quest | 141,191 | 17563.9 | 8.0 | 0:59 |
-| The Real Reason Toji’s Leg Looks So Skinny in Shibuya | ZN Anime | 112,801 | 17344.3 | 6.5 | 0:49 |
-| Yuji can Steal Cursed Techniques? 💀 #jjk #jujutsukaisen #shorts | Ablaze.c7 | 190,626 | 14557.1 | 13.1 | 1:01 |
-| Drawing SUKUNA 👀 but with color theory ✨🎨🧡 #artchallenge #colortheory #shorts #arttutorial | Guensby Art | 42,967 | 13341.9 | 3.2 | 0:29 |
+| What If Sukuna LIVED Inside Yuji Forever? 💀 -- jujutsu kaisen #yuji #sukuna | GoatJO | 1,223,838 | 311405.4 | 3.9 | 0:57 |
+| just a theory... -- cozy_kyleplayz | Cozy Kyle | 851,123 | 70669.0 | 12.0 | 0:09 |
+| Mahoraga’s Real Name Revealed (Yamata no Orochi)   #jujutsukaisen #jjk #sukuna #gojo #manga | Library Spider | 762,847 | 62939.5 | 12.1 | 1:15 |
+| 色彩理論、もはや呪術じゃん😂🎨【呪術廻戦】 | 日常スナック | 338,112 | 56300.7 | 6.0 | 0:56 |
+| The Divine General Mahoraga Theory | manganimist | 194,640 | 51750.5 | 3.8 | 2:34 |
+| yay color theory #art #drawing #digitalart #ibispaintx #weezer | yezi ໒꒱ | 160,553 | 47815.6 | 3.4 | 0:21 |
+| 《一拳超人》最離譜的劇情想像，King竟然能把神明嚇住?#動漫#咒術迴戰#一拳超人 | 動漫回億說 | 40,150 | 33647.5 | 1.2 | 1:37 |
+| How Shoko's Cigarretes K*LLED Gojo | Anime Dojo | 53,802 | 30540.4 | 1.8 | 0:52 |
+| Would Gojo SAVE a Child During His Fight Against Sukuna? #shorts | heroesinnit | 26,503 | 18210.9 | 1.5 | 0:51 |
+| What if Ryomen Sukuna from Jujutsu Kaisen actually existed 1,700 years ago? 👹 | Samir Quest | 149,025 | 16347.0 | 9.1 | 0:59 |
 
 ### "jujutsu kaisen theory" - long videos (4-20 min)
 
 | Title | Channel | Views | Views/Day | Age (days) | Duration |
 |---|---|---|---|---|---|
-| grown man crashes out on Asriel Knight theory for 5 minutes and 35 seconds | renehh shorts | 5,098 | 438.1 | 11.6 | 5:36 |
-| What If Sukuna Took Over Gojo's Body? (JJK) | Panelwarp | 429 | 37.4 | 11.5 | 6:47 |
-| One piece void century x Ramayan connection  [ One piece theory @Ohara-the-Fox ] | BreathM | 65 | 9.4 | 6.9 | 4:18 |
-| What If Modulo Yuji Woke Up in His Younger Body? - JJK | Panelwarp | 22 | 2.3 | 9.5 | 12:05 |
-| Theory Vault Ep 50 — Teen Titans: Slade Is a Future Robin — The Apprentice Theory, Graded | REX DAILY | 5 | 0.5 | 10.6 | 4:41 |
-| Yuji's Kindness Is Sukuna's Cage | Anime Shadow Files | 1 | 0.3 | 3.5 | 8:29 |
-| Gojo's Blindfold Was a Warning, Not a Style | Anime Shadow Files | 1 | 0.1 | 7.5 | 8:02 |
+| grown man crashes out on Asriel Knight theory for 5 minutes and 35 seconds | renehh shorts | 5,134 | 403.8 | 12.7 | 5:36 |
+| Jujutsu Kaisen reacts to modulo Yuji - #jjk #moduloyuji #gacha | NIGHTEYE9 | 2,522 | 306.1 | 8.2 | 6:00 |
+| What If Sukuna Took Over Gojo's Body? (JJK) | Panelwarp | 436 | 34.7 | 12.6 | 6:47 |
+| One piece void century x Ramayan connection  [ One piece theory @Ohara-the-Fox ] | BreathM | 67 | 8.4 | 8.0 | 4:18 |
+| What If Modulo Yuji Woke Up in His Younger Body? - JJK | Panelwarp | 35 | 3.3 | 10.6 | 12:05 |
+| Theory Vault Ep 50 — Teen Titans: Slade Is a Future Robin — The Apprentice Theory, Graded | REX DAILY | 5 | 0.4 | 11.7 | 4:41 |
+| Yuji's Kindness Is Sukuna's Cage | Anime Shadow Files | 1 | 0.2 | 4.6 | 8:29 |
+| Gojo's Blindfold Was a Warning, Not a Style | Anime Shadow Files | 1 | 0.1 | 8.6 | 8:02 |
