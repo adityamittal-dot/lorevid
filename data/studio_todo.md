@@ -188,3 +188,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] The Void Century's Real Villain Was Its Silence (https://youtu.be/xD2Gjxz6NVY) -> thumbnail B saved at output/2026-12-09-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] The Void Century's Real Villain Was Its Silence (https://youtu.be/xD2Gjxz6NVY) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Ohara's Scholars Hid Their Books In A Lake (https://youtu.be/gXNyaHNQYls) -> related video: The Void Century's Real Villain Was Its Silence (https://youtu.be/xD2Gjxz6NVY)
+- [ ] Nefertari Lili Vanished From Every Record But One (https://youtu.be/ZK98uLGOIIQ) -> related video: The Void Century's Real Villain Was Its Silence (https://youtu.be/xD2Gjxz6NVY)
