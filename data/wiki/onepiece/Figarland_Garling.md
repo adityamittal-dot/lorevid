@@ -1,6 +1,6 @@
 # Figarland Garling
 
-Source: https://onepiece.fandom.com/wiki/Figarland_Garling (fetched 2026-12-08). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Figarland_Garling (fetched 2026-12-09). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Saint Figarland Garling [Ch. 1125, Ep. 1155] is one of the Five Elders who publicly head the World Government, holding the title Warrior God of Science and Defense; prior to this, he held the position of Supreme Commander of the Knights of God. A World Noble who hails from the Figarland Family, Garling is the biological father of Knights commander Shamrock, [Ch. 1137] as well as the pirate Shanks of the Four Emperors. [Ch. 1138]
 Garling became the "champion" of God Valley during the battle that took place there 38 years ago. After the Egghead Incident, Garling was named an Elder to succeed Jaygarcia Saturn.
@@ -70,6 +70,7 @@ Later, Garling calmly listened to Vegapunk's pre-recorded worldwide message as t
 
 ##### Elbaph Arc
 During the events of the World Government's assault on Elbaph, Imu was forced to return by Loki and Luffy's actions. Deciding that he could no longer rely on possession or the Knights of God to complete the takeover, Imu informed the Elders that he would personally be attending to the matter. While the other Elders were horrified, Garling concurred, declaring that they could no longer stand idly by while the government was assaulted from all sides. He was interrupted by his new employee, York, who demanded food, despite the shortage in Mary Geoise. Garling scolded her for dragging her feet, reminding her that their current problems could be resolved if she would simply produce energy with the Mother Flame. When York reminded him of the deal she made, Garling shut her down by mentioning that the original Vegapunk was partly responsible for the situation and that her hunger would serve as punishment. Garling continued the meeting by mentioning his belief that Nika's resurgence in the form of Luffy was the catalyst for all the recent disasters in the world. Having heard enough, Imu decided that the Holy Land would be left in their hands during his absence, to which Garling reminded his fellow Elders that they had no authority to stop their ruler.
+Garling ordered three Marine battleships, under the command of Vice Admiral Gorilla and bearing the Seraphim S-Flamingo and S-Wani, to go to Elbaph and collect the giant children that Imu and the Knights of God were working to capture. [Ch. 1201]
 
 ### Early Concepts
 Garling's original appearance varied a bit from his finished one. He was always envisioned as an elderly man upon introduction, but his hair and beard frequently changed. At one time, both were much softer in appearance, making him look like a regular World Noble. A design closer to his final one featured a similar hairstyle, but much less curved and significantly more pointed.
