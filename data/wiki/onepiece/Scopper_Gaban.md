@@ -1,6 +1,6 @@
 # Scopper Gaban
 
-Source: https://onepiece.fandom.com/wiki/Scopper_Gaban (fetched 2026-12-10). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Scopper_Gaban (fetched 2026-12-11). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Scopper Gaban, also known as the "Mountain-Eater", is a legendary retired pirate and navigator of the former Roger Pirates. His fame is said to rival that of his crewmates Gol D. Roger and Silvers Rayleigh, being known as the "Left Hand of the Pirate King". After the disbandment of the Roger Pirates and the execution of Roger, Gaban has come to live out his retirement on Elbaph, alongside his partner Ripley and their son Colon, being known to the giant locals as Ya-san.
 First introduced in Buggy's flashback sequence in the Orange Town Arc and later seen in Kouzuki Oden's flashbacks during his time with the Roger Pirates, Gaban made his present-day debut in the series through the "From the Decks of the World" cover story, before eventually playing an active role in the main storyline during the Elbaph Arc where he acts as an ally of the Straw Hat Pirates.
@@ -83,7 +83,7 @@ By infusing Supreme King Haki into his attacks, Gaban is capable of inhibiting t
 Gaban is able to use Armament Haki. He can imbue Haki into pre-existing weapons like his axes, or ordinary objects, allowing him to use them as an improvised weapon.
 
 ##### Observation Haki
-Gaban is a master of Observation Haki. He was able to sense, from a great distance, the abnormal Haki that accompanied the arrival of the Knights of God on Elbaph, with many other giants and pirates on the island still being unaware of it. [Ch. 1139, Ep. 1169] He could later tell there are three of them on Elbaph, despite their effort to hide their presence. [Ch. 1145, Ep. 1175] He is also one of the very few individuals capable of using its advanced form of "Future Vision", which showed his son Colon getting killed by Gunko and him not making it in time to save him. [Ch. 1149, Ep. 1179] Years before, he could also sense Imu's possessing Harald from a far distance.
+Gaban is a master of Observation Haki. He was able to sense, from a great distance, the abnormal Haki that accompanied the arrival of the Knights of God on Elbaph, with many other giants and pirates on the island still being unaware of it. [Ch. 1139, Ep. 1169] He could later tell there are three of them on Elbaph, despite their effort to hide their presence. [Ch. 1145, Ep. 1175] He is also one of the very few individuals capable of using its advanced form of "Future Vision", which showed his son Colon getting killed by Gunko and him not making it in time to save him. [Ch. 1149, Ep. 1179]
 
 ### History
 

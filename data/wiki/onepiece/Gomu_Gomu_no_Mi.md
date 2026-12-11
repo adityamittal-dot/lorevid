@@ -1,6 +1,6 @@
 # Gomu Gomu no Mi
 
-Source: https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi (fetched 2026-12-10). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Gomu_Gomu_no_Mi (fetched 2026-12-11). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 The Gomu Gomu no Mi is a Paramecia-type Devil Fruit that grants the user's body the properties of rubber, effectively making them a Rubber Human.
 Originally, the fruit was called the Hito Hito no Mi, Model: Nika and classified as a Mythical Zoan-type fruit that allows one to transform into the legendary "Sun God" Nika (and gain his rubbery attributes), before being renamed and reclassified by the World Government to hide the truth. [Ch. 1044, Ep. 1071] In the present, only a few are aware of the fruit's true nature, and its existence was never known to be recorded anywhere. [Ch. 1069, Ep. 1100]
@@ -64,7 +64,7 @@ After Luffy got exhausted from his first usage of Gear 4 against Donquixote Dofl
 After his third defeat against Kaidou, caused by the interference of Guernika, Luffy awakened the fruit's powers, becoming the "Warrior of Liberation." [Ch. 1044, Ep. 1071] This was the first time the fruit had been awakened in centuries, something of great worry to the Five Elders.
 
 #### Elbaph Arc
-During the Knights of God's seige of Elbaph, Luffy undertook an animalistic transformation against Nerona Imu, leading to him publicly being viewed as a Zoan user. [Ch. 1198]
+During Luffy's fight with Nerona Imu, after sustaining grievous bodily wounds and trying desperately to cling to life, Luffy's body was taken over by the awakened fruit's will and transformed into a chaotic, monkey-like being. Nika headed to the Western Village to confront a Zaza MMA, and used his mouth to rupture her before laughing maniacally like a monkey. [Ch. 1198] Nika clapped in amusement from the destruction he caused from the flooding. Nika then flung a house at Dorry and Brogy before moving to attack the pair with a bolt of lightning he had grabbed. [Ch. 1199] When Sanji came to defend the giants, Luffy fought for control from within, reappearing to inform Sanji that he was being controlled by his own Devil Fruit's will. Nika decried Luffy for fighting back, revealing that he was as good as dead anyway, but Luffy refused to give in, leaving the two struggling for control. The resulting battle of wills left Luffy falling into the Underworld. [Ch. 1200] Upon landing, Nika punched Luffy in the face in order to reassert control. [Ch. 1201]
 
 ### Early Concepts
 According to Eiichiro Oda, Luffy was conceptualized with stretching powers specifically to allow for a "silly" fighting style that could make battles amusing as well as dramatic. As such, the Gomu Gomu no Mi is one of the few elements apart from Luffy himself to appear in both of the series' Romance Dawn prototypes:

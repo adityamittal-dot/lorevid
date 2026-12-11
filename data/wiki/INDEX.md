@@ -71,7 +71,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Franky.md` | 10k | 15 |
 | onepiece | `data/wiki/onepiece/God_Valley_Incident.md` | 17k | 33 |
 | onepiece | `data/wiki/onepiece/Gol_D._Roger.md` | 54k | 160 |
-| onepiece | `data/wiki/onepiece/Gomu_Gomu_no_Mi.md` | 21k | 59 |
+| onepiece | `data/wiki/onepiece/Gomu_Gomu_no_Mi.md` | 22k | 62 |
 | onepiece | `data/wiki/onepiece/Goro_Goro_no_Mi.md` | 26k | 84 |
 | onepiece | `data/wiki/onepiece/Haki.md` | 9k | 67 |
 | onepiece | `data/wiki/onepiece/Hyougoro.md` | 24k | 126 |
