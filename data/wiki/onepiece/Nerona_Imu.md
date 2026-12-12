@@ -1,6 +1,6 @@
 # Nerona Imu
 
-Source: https://onepiece.fandom.com/wiki/Nerona_Imu (fetched 2026-12-11). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Nerona_Imu (fetched 2026-12-12). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Saint Nerona Imu [Ch. 1187] is the King of the World who occupies the Empty Throne, giving him sole authority over the entirety of the World Government. [Ch. 908, Ep. 889] One of the First Twenty responsible for the creation of the World Government and the only one alive today, his status has been kept an absolute secret from the world at large for over 800 years since the Void Century. [Ch. 1085, Ep. 1119]
 He carries a centuries-old vendetta for his former friend and legendary pirate Joy Boy, having clashed over differing ideologies during the Great War over 900 years ago. With his current goal to secure his godlike sovereignty by erasing all traces of their history and finally bringing their longstanding conflict to a decisive conclusion, Imu directed his subordinates the Five Elders to procure Dr. Vegapunk's invention, the Mother Flame, [Ch. 1086, Ep. 1120] and ordered the Knights of God to annex Elbaph in an invasion that he eventually personally participated in. [Ch. 1137]
