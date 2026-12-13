@@ -36,7 +36,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | naruto | `data/wiki/naruto/Minato_Namikaze.md` | 39k | 82 |
 | naruto | `data/wiki/naruto/Nagato.md` | 44k | 47 |
 | naruto | `data/wiki/naruto/Naruto_Uzumaki.md` | 60k | 119 |
-| naruto | `data/wiki/naruto/Obito_Uchiha.md` | 60k | 98 |
+| naruto | `data/wiki/naruto/Obito_Uchiha.md` | 60k | 100 |
 | naruto | `data/wiki/naruto/Rinnegan.md` | 11k | 56 |
 | naruto | `data/wiki/naruto/Sarada_Uchiha.md` | 60k | 57 |
 | naruto | `data/wiki/naruto/Sasuke_Uchiha.md` | 60k | 77 |
