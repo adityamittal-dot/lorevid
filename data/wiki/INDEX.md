@@ -32,7 +32,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | naruto | `data/wiki/naruto/Kaguya_Ōtsutsuki.md` | 31k | 37 |
 | naruto | `data/wiki/naruto/Kakashi_Hatake.md` | 60k | 74 |
 | naruto | `data/wiki/naruto/Kawaki.md` | 60k | 38 |
-| naruto | `data/wiki/naruto/Madara_Uchiha.md` | 50k | 139 |
+| naruto | `data/wiki/naruto/Madara_Uchiha.md` | 50k | 137 |
 | naruto | `data/wiki/naruto/Minato_Namikaze.md` | 39k | 82 |
 | naruto | `data/wiki/naruto/Nagato.md` | 44k | 47 |
 | naruto | `data/wiki/naruto/Naruto_Uzumaki.md` | 60k | 119 |
@@ -95,7 +95,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Nerona_Imu.md` | 60k | 85 |
 | onepiece | `data/wiki/onepiece/Nico_Robin.md` | 12k | 10 |
 | onepiece | `data/wiki/onepiece/Poneglyph.md` | 20k | 78 |
-| onepiece | `data/wiki/onepiece/Portgas_D._Ace.md` | 51k | 82 |
+| onepiece | `data/wiki/onepiece/Portgas_D._Ace.md` | 50k | 80 |
 | onepiece | `data/wiki/onepiece/Rocks_D._Xebec.md` | 42k | 69 |
 | onepiece | `data/wiki/onepiece/Roronoa_Zoro.md` | 13k | 18 |
 | onepiece | `data/wiki/onepiece/Sabaody_Archipelago_Arc.md` | 60k | 60 |
