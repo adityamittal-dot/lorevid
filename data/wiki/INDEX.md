@@ -87,7 +87,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Loki.md` | 56k | 80 |
 | onepiece | `data/wiki/onepiece/Marineford_Arc.md` | 60k | 42 |
 | onepiece | `data/wiki/onepiece/Marshall_D._Teach.md` | 59k | 118 |
-| onepiece | `data/wiki/onepiece/Monkey_D._Dragon.md` | 45k | 103 |
+| onepiece | `data/wiki/onepiece/Monkey_D._Dragon.md` | 44k | 103 |
 | onepiece | `data/wiki/onepiece/Monkey_D._Garp.md` | 56k | 97 |
 | onepiece | `data/wiki/onepiece/Monkey_D._Luffy.md` | 26k | 92 |
 | onepiece | `data/wiki/onepiece/Nami.md` | 26k | 5 |
