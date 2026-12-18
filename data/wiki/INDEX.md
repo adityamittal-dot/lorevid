@@ -31,7 +31,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | naruto | `data/wiki/naruto/Jiraiya.md` | 60k | 42 |
 | naruto | `data/wiki/naruto/Kaguya_Ōtsutsuki.md` | 31k | 37 |
 | naruto | `data/wiki/naruto/Kakashi_Hatake.md` | 60k | 74 |
-| naruto | `data/wiki/naruto/Kawaki.md` | 60k | 38 |
+| naruto | `data/wiki/naruto/Kawaki.md` | 60k | 40 |
 | naruto | `data/wiki/naruto/Madara_Uchiha.md` | 50k | 137 |
 | naruto | `data/wiki/naruto/Minato_Namikaze.md` | 39k | 82 |
 | naruto | `data/wiki/naruto/Nagato.md` | 44k | 47 |
@@ -73,7 +73,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Gol_D._Roger.md` | 54k | 160 |
 | onepiece | `data/wiki/onepiece/Gomu_Gomu_no_Mi.md` | 22k | 62 |
 | onepiece | `data/wiki/onepiece/Goro_Goro_no_Mi.md` | 26k | 84 |
-| onepiece | `data/wiki/onepiece/Haki.md` | 9k | 67 |
+| onepiece | `data/wiki/onepiece/Haki.md` | 9k | 69 |
 | onepiece | `data/wiki/onepiece/Hyougoro.md` | 24k | 126 |
 | onepiece | `data/wiki/onepiece/Impel_Down_Arc.md` | 60k | 40 |
 | onepiece | `data/wiki/onepiece/Jinbe.md` | 6k | 10 |
