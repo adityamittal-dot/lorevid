@@ -1,6 +1,6 @@
 # Five Elders
 
-Source: https://onepiece.fandom.com/wiki/Five_Elders (fetched 2026-12-18). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Five_Elders (fetched 2026-12-19). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 The Five Elders [Ch. 907, Ep. 887] are a council of the five highest-ranking Celestial Dragons [Ch. 1086, Ep. 1120] collectively titled the "Highest Authorities of the World Government". Publicly claimed to oversee and wield the greatest authority over the entire world at large, they are secretly subordinate to the government's shadow ruler Nerona Imu, the true King of the World and occupant of the Empty Throne. [Ch. 908, Ep. 889] [Ch. 1084, Ep. 1118] [Ch. 1085, Ep. 1119] They are almost always found residing in the Room of Authority in Pangaea Castle.
 The Five Elders (in particular Jaygarcia Saturn) are the main antagonists of the Egghead Arc. Due to their status, longstanding actions both indirect and direct, and their profound plot involvement, they can be considered among the main antagonists of the Final Saga as well as the One Piece series as a whole.
@@ -114,7 +114,7 @@ Over 24 years ago, the Five Elders met with Imu, who was displeased at the fact 
 That same year, Imu forcibly activated Harald's Covenant in an attempt to convert Elbaph into the World Government's new army. Unfortunately, the presence of Scopper Gaban, Shanks, and Loki complicated matters, ultimately ending with the death of his newfound pawn. Imu was livid upon being informed by the Elders of Harald's death, remarking that it should have been impossible. Although Mars suggested sending reinforcements, Imu rejected the idea, deciding that it would be too risky to send any Knights at that time. Imu expressed his disappointment with the loss of such an opportunity, but reminded the Elders that it was a lesson on the inherent incompatability of the D. with the World Government. [Ch. 1171]
 
 ##### Pluton and the Pacifista Project
-Less than 14 years ago, Spandam manipulated them to give him the authority to seek out the blueprints for Pluton. [Ch. 355, Ep. 249]
+Less than 14 years ago, Spandam requested the Elders have the World Government acquire the Pluton blueprints from Water 7 and rebuild the Ancient Weapon to counteract the age of pirates. Skeptical of Spandam's ability to follow through on this idea, the Elders tasked him with leading the mission to acquire the blueprints, saying they would decide what to do with them afterward. [Ch. 355, Ep. 249]
 4 years ago, Kuma agreed to become the template for Dr. Vegapunk's clone soldier project. To ensure this unprecedented development of human weapons would proceed as he saw best, Saturn inserted himself into the project and forced Kuma to agree to become a cyborg weapon himself and surrender his free will. Kuma agreed in order to save his daughter Jewelry Bonney from a deadly disease; [Ch. 1100, Ep. 1134] unbeknownst to him, Bonney had been born in Mary Geoise and her condition came from experiments that Saturn had performed. [Ch. 1103, Ep. 1137]
 
 #### Sky Island Saga

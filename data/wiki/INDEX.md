@@ -67,13 +67,13 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Eustass_Kid.md` | 60k | 178 |
 | onepiece | `data/wiki/onepiece/Figarland_Garling.md` | 22k | 35 |
 | onepiece | `data/wiki/onepiece/Fish-Man_Island_Arc.md` | 60k | 36 |
-| onepiece | `data/wiki/onepiece/Five_Elders.md` | 45k | 147 |
+| onepiece | `data/wiki/onepiece/Five_Elders.md` | 46k | 147 |
 | onepiece | `data/wiki/onepiece/Franky.md` | 10k | 15 |
 | onepiece | `data/wiki/onepiece/God_Valley_Incident.md` | 17k | 33 |
 | onepiece | `data/wiki/onepiece/Gol_D._Roger.md` | 54k | 160 |
 | onepiece | `data/wiki/onepiece/Gomu_Gomu_no_Mi.md` | 22k | 62 |
 | onepiece | `data/wiki/onepiece/Goro_Goro_no_Mi.md` | 26k | 84 |
-| onepiece | `data/wiki/onepiece/Haki.md` | 9k | 69 |
+| onepiece | `data/wiki/onepiece/Haki.md` | 9k | 67 |
 | onepiece | `data/wiki/onepiece/Hyougoro.md` | 24k | 126 |
 | onepiece | `data/wiki/onepiece/Impel_Down_Arc.md` | 60k | 40 |
 | onepiece | `data/wiki/onepiece/Jinbe.md` | 6k | 10 |
