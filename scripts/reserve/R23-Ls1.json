@@ -1,0 +1,156 @@
+{
+ "id": "R23-Ls1",
+ "format": "short",
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "topic": "Hatchan's cover serial (chapters 182-228) introduced Camie and Pappag more than 250 chapters before Sabaody, and Camie's auction is why Luffy punched a World Noble in chapter 502",
+ "title": "Hatchan's Side Story Set Up Luffy's Sabaody Punch",
+ "description": "Hatchan's Sea-Floor Stroll looked like a cute One Piece cover detour, but it introduced Camie and Pappag more than 250 chapters before the Sabaody auction where Luffy punched a World Noble in chapter 502. Did Oda plan that far ahead?",
+ "hashtags": [
+  "#hatchan",
+  "#onepiece",
+  "#camie",
+  "#anime"
+ ],
+ "tags": [
+  "hatchan cover story",
+  "one piece cover story",
+  "camie sabaody",
+  "luffy punches celestial dragon",
+  "one piece sabaody",
+  "hatchan sea floor stroll",
+  "one piece theory",
+  "one piece 502"
+ ],
+ "hook_text": "A TAKOYAKI STAND DID THIS",
+ "music_mood": "emotional",
+ "comment": "Did Oda plan Camie for Sabaody from the start, or did he reuse a cover character when the plot needed one?",
+ "related_long": "R23-L",
+ "end_text": "WHICH COVERS REALLY PAY OFF",
+ "pages": [
+  "Hatchan's Sea-Floor Stroll",
+  "Camie",
+  "Sabaody Archipelago Arc"
+ ],
+ "lines": [
+  {
+   "text": "Hatchan's side story set up the most expensive punch Luffy ever threw.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "Hatchan Sea-Floor Stroll cover",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "On the manga's cover pages, chapters 182 to 228, Hatchan escapes prison and heads home.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Hatchan cover story escape",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "Along the way he picks up two friends: Camie, a mermaid, and Pappag, a talking starfish.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Hatchan Camie Pappag cover story",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "They form the Takoyaki 8. It reads like a cute detour.",
+   "delivery": "aside",
+   "fx": "none",
+   "shot": {
+    "search": "Takoyaki 8 Hatchan Camie",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "Chapter 490: the Straw Hats save a mermaid who tries to sell them takoyaki.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Camie Pappag Sabaody first meeting",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "It's Camie. She's kidnapped and auctioned, and Charlos, a Celestial Dragon, bids 500 million.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Camie auction Charlos bid",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "In chapter 502, Charlos attacks Hatchan, and Luffy decks a World Noble.",
+   "delivery": "punch",
+   "fx": "shake",
+   "shot": {
+    "search": "Luffy punches Charlos Human Auctioning House",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "By chapter 513, Bartholomew Kuma has sent every Straw Hat flying.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Kuma Sabaody Straw Hats scattered",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "Most people miss this: Camie was in the covers over 250 chapters before Sabaody needed her.",
+   "delivery": "reveal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Camie Hatchan cover story",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "No cover, no Camie. No Camie, no auction, and no punch that day.",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Camie fishbowl auction",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  },
+  {
+   "text": "A takoyaki stand did that. Now Boa Hancock has her own cover serial.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Boa Hancock waitress cover",
+    "fallback": "elegant long-haired empress in a cafe apron, anime style"
+   }
+  },
+  {
+   "text": "Which is why, in One Piece, a cover page is never just a cover page...",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Hatchan Camie Pappag takoyaki stand",
+    "fallback": "mermaid and octopus chef at a takoyaki stand by the sea, anime style"
+   }
+  }
+ ],
+ "chapters": [],
+ "thumbnail": null,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Short-Term_Focused_Cover_Page_Serials",
+  "https://onepiece.fandom.com/wiki/Sabaody_Archipelago_Arc"
+ ],
+ "self_check": {
+  "hook": "character named in line 1 with the claim",
+  "loop": "last line leads into line 1 (a cover page is never just a cover page -> Hatchan's side story set up the punch)",
+  "facts_verified": true
+ }
+}

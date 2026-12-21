@@ -1,0 +1,158 @@
+{
+ "id": "R22-Ls2",
+ "format": "short",
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "topic": "Chapter 1194: Zoro couldn't call Supreme King Haki at will because he believed it belonged to captains; Gaban's words and Mihawk's sense-of-self lesson broke that, and Sommers' hand stopped reattaching",
+ "title": "Zoro Thought Supreme King Haki Was Only For Captains",
+ "description": "Zoro believed Supreme King Haki belonged to captains like Luffy, and One Piece chapter 1194 shows that belief, not strength, was what held him back against Sommers. What finally broke it?",
+ "hashtags": [
+  "#zoro",
+  "#onepiece",
+  "#haki",
+  "#anime"
+ ],
+ "tags": [
+  "zoro supreme king haki",
+  "zoro conqueror's haki",
+  "one piece 1194",
+  "zoro vs sommers",
+  "zoro mihawk lesson",
+  "one piece theory",
+  "roronoa zoro",
+  "one piece elbaph"
+ ],
+ "hook_text": "NOT HIS TO USE?",
+ "music_mood": "hype",
+ "comment": "Was Zoro held back by belief or by skill before chapter 1194? Pick one.",
+ "related_long": "R22-L",
+ "end_text": "WAS ZORO REALLY SIDELINED?",
+ "pages": [
+  "Shepherd Sommers",
+  "Roronoa Zoro",
+  "Chapter 1194"
+ ],
+ "lines": [
+  {
+   "text": "Zoro thought Supreme King Haki was only for captains.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "Zoro Supreme King Haki Sommers",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "In chapter 1194, Zoro keeps reaching the steel heart of Shepherd Sommers, a Knight of God, without that Haki.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro Sommers steel heart",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "He used that power on King in chapter 1035. So why can't he call it now?",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro King Onigashima",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "Because Zoro always believed that power belonged to captains and leaders.",
+   "delivery": "punch",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro thinking Luffy",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "Then Scopper Gaban told him he'd had it all along, and that belief cracked.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Gaban Zoro Elbaph",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "And Sommers sneers that Zoro has nothing of a king in him.",
+   "delivery": "punch",
+   "fx": "none",
+   "shot": {
+    "search": "Sommers taunting Zoro",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "Zoro recalls Mihawk: everyone with that Haki has a strong sense of self.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Mihawk Zoro training",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "Bandana on, and this time the black lightning answers when he calls.",
+   "delivery": "normal",
+   "fx": "shake",
+   "shot": {
+    "search": "Zoro bandana black lightning",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "Sommers' right hand comes off, and this time it won't go back on.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Sommers hand Zoro",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "Zoro's wall was never strength. It was believing a king's Haki wasn't his to use.",
+   "delivery": "reveal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Zoro Supreme King Haki control",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "So why did Sanji's version of this same wall get three whole chapters?",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Sanji Ivankov memory",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  },
+  {
+   "text": "Since chapter 52, the man sworn to the future Pirate King had one belief locked in.",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro oath Baratie",
+    "fallback": "green-haired swordsman tying a black bandana, black lightning around three katanas, anime style, dramatic lighting"
+   }
+  }
+ ],
+ "chapters": [],
+ "thumbnail": null,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Chapter_1194",
+  "https://onepiece.fandom.com/wiki/Chapter_1035",
+  "https://onepiece.fandom.com/wiki/Chapter_52",
+  "https://onepiece.fandom.com/wiki/Shepherd_Sommers"
+ ],
+ "self_check": {
+  "hook": "line 1 names Zoro and a contrarian fact about his Haki",
+  "loop": "last line ends on 'one belief locked in', which line 1 states",
+  "facts_verified": true
+ }
+}

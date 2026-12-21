@@ -1,0 +1,149 @@
+{
+ "id": "R21-Ls2",
+ "format": "short",
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "topic": "S-Hawk, Mihawk's clone, fights with Daz Bonez's Supa Supa no Mi; Daz is the man Zoro cut through in Alabasta and the man who stepped in to block Mihawk at Marineford in chapter 570",
+ "title": "S-Hawk Uses The Power Of The Man Who Blocked Mihawk",
+ "description": "S-Hawk, the Mihawk Seraphim from One Piece's Egghead arc, fights with Mr. 1's Supa Supa no Mi. Daz Bonez is the man Zoro cut through in Alabasta, and the man who blocked Mihawk at Marineford.",
+ "hashtags": [
+  "#shawk",
+  "#onepiece",
+  "#mihawk",
+  "#anime"
+ ],
+ "tags": [
+  "s-hawk one piece",
+  "s-hawk supa supa no mi",
+  "mihawk seraphim",
+  "daz bonez mr 1",
+  "zoro vs s-hawk",
+  "seraphim one piece",
+  "mihawk marineford",
+  "one piece theory"
+ ],
+ "hook_text": "MIHAWK'S CLONE BORROWED THIS",
+ "music_mood": "suspense",
+ "comment": "Could Zoro beat S-Hawk today, Mihawk's skill plus Mr. 1's steel body, or is that still too much? Pick one.",
+ "related_long": "R21-L",
+ "end_text": "WHERE EVERY POWER CAME FROM",
+ "pages": [
+  "S-Hawk",
+  "Daz Bonez",
+  "Dracule Mihawk"
+ ],
+ "lines": [
+  {
+   "text": "S-Hawk fights with the power of the man who blocked Mihawk.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "S-Hawk Seraphim sword",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "Mihawk never ate a Devil Fruit, so his Seraphim had to borrow one.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Dracule Mihawk Yoru",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "Chapter 1076, on Egghead, Zoro spots it mid-fight: it's Mr. 1's Supa Supa no Mi.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "S-Hawk Supa Supa Zoro",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "That's Daz Bonez, the blade body Zoro cut through back in Alabasta.",
+   "delivery": "normal",
+   "fx": "shake",
+   "shot": {
+    "search": "Zoro defeats Mr. 1 Alabasta",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "In chapter 196, Daz even asks if Zoro plans to cut diamond next.",
+   "delivery": "aside",
+   "fx": "none",
+   "shot": {
+    "search": "Daz Bonez Zoro diamond",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "But here's the part most fans missed. Chapter 570, Marineford.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Mihawk Marineford Luffy",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "Mihawk swings at Luffy, and Daz Bonez steps in to block it.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Daz Bonez blocks Mihawk",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "He's beaten by the very next swing, but he stood in Mihawk's way.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Mihawk Daz Bonez Marineford",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "So S-Hawk is Mihawk's own sword skill, running on the body of the man who got in his way.",
+   "delivery": "reveal",
+   "fx": "zoom",
+   "shot": {
+    "search": "S-Hawk Mihawk clone",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "And S-Hawk isn't the only Seraphim whose borrowed power has a strange history.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Daz Bonez Impel Down",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  },
+  {
+   "text": "So could Zoro cut through Mihawk's skill and Mr. 1's steel at the same time?",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro S-Hawk Egghead fight",
+    "fallback": "a young winged cyborg swordsman with blade arms facing a green-haired swordsman, anime style"
+   }
+  }
+ ],
+ "chapters": [],
+ "thumbnail": null,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Seraphim",
+  "https://onepiece.fandom.com/wiki/Daz_Bonez",
+  "https://onepiece.fandom.com/wiki/Egghead_Arc",
+  "https://onepiece.fandom.com/wiki/Dracule_Mihawk"
+ ],
+ "self_check": {
+  "hook": "line 1 names S-Hawk and the twist (borrowed power from the man who blocked Mihawk)",
+  "loop": "ends on a genuine open question to the viewer",
+  "facts_verified": true
+ }
+}

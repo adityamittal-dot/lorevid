@@ -1,0 +1,167 @@
+{
+ "id": "R23-Ls2",
+ "format": "short",
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "topic": "Garp's first appearance was the Diary of Koby-Meppo cover serial (chapters 83-119), over 300 chapters before chapter 431 revealed him as Luffy's grandfather; chapter 1126 then cashed in that cover and Bartolomeo's Grand Fleet cover at once",
+ "title": "Garp Showed Up 300 Chapters Before His Big Reveal",
+ "description": "Monkey D. Garp's first One Piece appearance was on the Diary of Koby-Meppo cover pages, over 300 chapters before chapter 431 revealed him as Luffy's grandfather. And chapter 1126 paid off two old cover stories at once.",
+ "hashtags": [
+  "#garp",
+  "#onepiece",
+  "#koby",
+  "#anime"
+ ],
+ "tags": [
+  "garp first appearance",
+  "one piece cover story",
+  "diary of koby meppo",
+  "garp koby helmeppo",
+  "garp hachinosu",
+  "one piece 1126",
+  "bartolomeo shanks flag",
+  "one piece theory"
+ ],
+ "hook_text": "HE DEBUTED ON A COVER",
+ "music_mood": "suspense",
+ "comment": "Which old cover story is Oda still sitting on: Enel's moon or something nobody's watching?",
+ "related_long": "R23-L",
+ "end_text": "WHICH COVERS REALLY PAY OFF",
+ "pages": [
+  "Diary of Koby-Meppo",
+  "Monkey D. Garp",
+  "Koby"
+ ],
+ "lines": [
+  {
+   "text": "Monkey D. Garp's first appearance came over 300 chapters before his reveal.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "Garp Diary of Koby-Meppo cover",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "Not in the main story. On the manga's cover pages, chapters 83 to 119.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Diary of Koby-Meppo cover Koby Helmeppo",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "The Diary of Koby-Meppo turns Koby and Helmeppo from chore boys into a Vice Admiral's students.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Koby Helmeppo chore boys cover",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "That Vice Admiral is the man himself, Garp.",
+   "delivery": "aside",
+   "fx": "none",
+   "shot": {
+    "search": "Garp Koby Helmeppo training",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "Chapter 431 reveals he's Luffy's grandfather, and 432, Dragon's father.",
+   "delivery": "punch",
+   "fx": "shake",
+   "shot": {
+    "search": "Garp reveals Luffy grandfather Water 7",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "So the covers were showing Luffy's family long before anyone knew it.",
+   "delivery": "reveal",
+   "fx": "none",
+   "shot": {
+    "search": "Garp Water 7 Straw Hats",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "It's still paying out. In chapter 1080, Blackbeard holds Koby on Hachinosu.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Blackbeard Koby Hachinosu captive",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "In chapter 1081, Garp takes on his old student Kuzan to get Koby back.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Garp vs Kuzan Hachinosu",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "Most fans missed this: chapter 1126 confirms Garp was taken prisoner on Hachinosu.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Garp Hachinosu captured",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "The same chapter, the Elbaph Arc's first, pays off Bartolomeo's cover arc, where he burned Shanks' flag.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Bartolomeo Shanks flag Gartel",
+    "fallback": "a burning pirate flag over a harbor town at night, anime style"
+   }
+  },
+  {
+   "text": "One chapter, two old cover stories cashed in, hundreds of chapters late.",
+   "delivery": "reveal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Garp Bartolomeo chapter 1126",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "Two in one chapter. How many more is Oda still holding?",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "One Piece cover pages collage",
+    "fallback": "stern old navy officer training two young recruits on a dock, anime style"
+   }
+  },
+  {
+   "text": "Which old cover story do you think he still hasn't cashed in?",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Enel moon cover story",
+    "fallback": "god-like man in gold standing on the moon, anime style"
+   }
+  }
+ ],
+ "chapters": [],
+ "thumbnail": null,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Monkey_D._Garp",
+  "https://onepiece.fandom.com/wiki/Koby",
+  "https://onepiece.fandom.com/wiki/Short-Term_Focused_Cover_Page_Serials",
+  "https://onepiece.fandom.com/wiki/Chapter_1126"
+ ],
+ "self_check": {
+  "hook": "character named in line 1 with the claim",
+  "loop": "ends on a genuine open question to the viewer (Ls2 uses the question, Ls1 the loop)",
+  "facts_verified": true
+ }
+}

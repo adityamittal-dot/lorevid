@@ -1,0 +1,150 @@
+{
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "format": "short",
+  "related_long": "R24-L",
+  "chapters": [],
+  "thumbnail": null,
+  "id": "R24-Ls1",
+  "topic": "Saul hid Ohara's books in the Owl Library (Ch. 1066, 1134-1135), whose owl Biblo turned out to hold its grandfather's centuries-old chest tied to Nefertari D. Lili (Ch. 1193-1195); the books survived the Ch. 1149 fire in Biblo's hidden room (Ch. 1182)",
+  "title": "Saul's Librarian Owl Kept Lili's Secret For Centuries",
+  "description": "Jaguar D. Saul brought Ohara's books to Elbaph's Owl Library, and for two decades they sat in the care of Biblo, the owl whose family kept a centuries-old chest tied to Nefertari D. Lili. Chapters 1066, 1135, 1149, 1182 and 1193 put it together. Was the owl waiting for Ohara's scholars, or for Robin?",
+  "hashtags": [
+    "#saul",
+    "#onepiece",
+    "#robin",
+    "#anime"
+  ],
+  "tags": [
+    "jaguar d saul",
+    "owl library",
+    "biblo one piece",
+    "ohara books",
+    "lili's letter",
+    "one piece 1200",
+    "one piece theory",
+    "elbaph arc",
+    "nico robin"
+  ],
+  "hook_text": "THE OWL GOT THERE FIRST",
+  "music_mood": "suspense",
+  "comment": "Was Biblo's family keeping that chest for Ohara's scholars, or for Robin specifically? Pick one.",
+  "end_text": "WHY IS THIS HISTORY FORBIDDEN?",
+  "pages": [
+    "Biblo",
+    "Jaguar D. Saul",
+    "Owl Library",
+    "Nefertari D. Lili"
+  ],
+  "lines": [
+    {
+      "text": "Jaguar D. Saul hid Ohara's books with an owl keeping older secrets.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Saul Owl Library books",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "After the Buster Call, Saul brings Ohara's surviving books to Elbaph in chapter 1066.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Saul giants Ohara lake books",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "He shelves them in the Owl Library, under an old owl named Biblo.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Biblo Owl Library",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "In chapter 1135, Saul says the owl's been there for centuries. He knows little else about it.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Biblo Saul library",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "The library burns in chapter 1149. By chapter 1182, Biblo turns up with every book, safe underground.",
+      "delivery": "punch",
+      "fx": "shake",
+      "shot": {
+        "search": "Owl Library fire Ange",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "Here's what most fans missed. In chapter 1193, Biblo shows Saul and Robin its grandfather's chest.",
+      "delivery": "normal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Biblo shows chest",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "Inside are a tool and a letter. Saul says nobody's used them in centuries.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Biblo Robin Lili chest",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "And Biblo says they have something to do with Nefertari D. Lili.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Biblo Robin Lili chest",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "So the owl guarding Ohara's books was also keeping a Void Century witness.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Robin reading Lili letter",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "The hiding place was the easy part. What that page told Saul is the hard part.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Saul shocked Lili letter",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    },
+    {
+      "text": "So was Biblo's family waiting for Ohara's scholars, or for Robin? Tell me which.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Biblo Robin Owl Library",
+        "fallback": "a giant owl wearing glasses guarding an old wooden chest in a hidden library room, anime style"
+      }
+    }
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Biblo",
+    "https://onepiece.fandom.com/wiki/Jaguar_D._Saul",
+    "https://onepiece.fandom.com/wiki/Chapter_1200"
+  ],
+  "self_check": {
+    "hook": "hidden-detail hook naming Saul in line 1",
+    "loop": "ends on a genuine open question to the viewer",
+    "facts_verified": true
+  }
+}

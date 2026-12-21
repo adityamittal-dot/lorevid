@@ -1,0 +1,169 @@
+{
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "format": "short",
+ "related_long": "R24-L",
+ "chapters": [],
+ "thumbnail": null,
+ "id": "R24-Ls2",
+ "topic": "Clover denied his brother when the brother was hunted for bearing the D (Ch. 1120); Lili's letters (Ch. 1084-1085, 1200) and Rosinante's 'natural enemy of god' (Ch. 763) give the answer he chased: the D is the side that refused Imu's godhood",
+ "title": "Professor Clover Denied His Brother's D And Never Forgot",
+ "description": "Professor Clover's older brother was hunted for bearing the D in chapter 1120, and Clover denied knowing him. Lili's letters in chapters 1084, 1085 and 1200 hold the answer he spent his life chasing. Was the D ever about family at all?",
+ "hashtags": [
+  "#clover",
+  "#onepiece",
+  "#willofd",
+  "#anime"
+ ],
+ "tags": [
+  "professor clover",
+  "clou d clover",
+  "will of d",
+  "one piece 1120",
+  "lili's letter",
+  "natural enemy of god",
+  "one piece 1200",
+  "ohara one piece",
+  "one piece theory"
+ ],
+ "hook_text": "THE LIE THAT BUILT OHARA",
+ "music_mood": "emotional",
+ "comment": "Is the D a bloodline, or a side people choose, like Lili did? Pick one.",
+ "end_text": "WHY IS THIS HISTORY FORBIDDEN?",
+ "pages": [
+  "Clou D. Clover",
+  "Will of D.",
+  "Nefertari D. Lili",
+  "Ohara"
+ ],
+ "lines": [
+  {
+   "text": "Professor Clover once denied his own brother to survive.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "Clover young brother",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "Chapter 1120. Clou D. Clover's older brother is hunted for bearing the D.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Clover brother young",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "When the hunters confront Clover, he says he's just a friend, not family.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Clover young lie",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "He carries that shame for life, and one question with it.",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Clover Ohara professor",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "Why would anyone be hunted over a single initial?",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Clover Tree of Knowledge",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "In chapter 1066, we learn the Marines arrested him ten times for it.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Clover adventurer young",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "Most fans never connect this. His answer was in Nefertari D. Lili's letters.",
+   "delivery": "punch",
+   "fx": "none",
+   "shot": {
+    "search": "Nefertari Lili letter",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "In chapters 1084 and 1085, she took the D on purpose, against the Government.",
+   "delivery": "normal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Lili D Arabasta letter",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "Back in chapter 763, Rosinante recalls a land calling the D god's natural enemy.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Rosinante Law D natural enemy",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "And chapter 1200 names who wanted to be god. Imu.",
+   "delivery": "reveal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Imu Lili letter god",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "My read: Clover's brother wasn't hunted for his family tree, but for the side that refused a god.",
+   "delivery": "reveal",
+   "fx": "none",
+   "shot": {
+    "search": "Clover Imu Clan of D",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "Clover's question was the D. Saul's was bigger, and Robin read him the answer.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Saul Robin Owl Library",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  },
+  {
+   "text": "And it all goes back to the day, long before Ohara, when",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Clover young brother",
+    "fallback": "a young scholar standing alone before an ancient stone carved with a single letter D, anime style"
+   }
+  }
+ ],
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Clou_D._Clover",
+  "https://onepiece.fandom.com/wiki/Nefertari_D._Lili",
+  "https://onepiece.fandom.com/wiki/Void_Century",
+  "https://onepiece.fandom.com/wiki/Chapter_1200"
+ ],
+ "self_check": {
+  "hook": "contrarian hidden-detail hook naming Clover in line 1",
+  "loop": "last line runs straight into line 1",
+  "facts_verified": true
+ }
+}

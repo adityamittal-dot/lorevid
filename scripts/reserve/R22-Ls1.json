@@ -1,0 +1,147 @@
+{
+  "id": "R22-Ls1",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "The 1197 cover: a fan asked for Zoro laughing at kid Sanji; Oda added a Be Thou My Vision line to Zoro's shirt, putting shield and sword on one man in the chapter where Sanji splits the jobs",
+  "title": "Zoro's Shirt Quotes An Irish Hymn About A Shield",
+  "description": "Zoro's shirt on the One Piece chapter 1197 cover quotes the Irish hymn Be Thou My Vision, in the same chapter where Sanji calls himself Luffy's shield. Coincidence, or Oda's comment on the sword and shield line?",
+  "hashtags": [
+    "#zoro",
+    "#onepiece",
+    "#sanji",
+    "#anime"
+  ],
+  "tags": [
+    "zoro shirt 1197",
+    "one piece 1197 cover",
+    "be thou my vision one piece",
+    "zoro sword sanji shield",
+    "one piece theory",
+    "sanji shield",
+    "one piece elbaph",
+    "roronoa zoro"
+  ],
+  "hook_text": "NOBODY ASKED FOR THIS",
+  "music_mood": "suspense",
+  "comment": "Who is Luffy's real shield: Sanji, who said it, or Zoro, who wore it? Pick one.",
+  "related_long": "R22-L",
+  "end_text": "WAS ZORO REALLY SIDELINED?",
+  "pages": [
+    "Chapter 1197",
+    "Roronoa Zoro",
+    "Sanji"
+  ],
+  "lines": [
+    {
+      "text": "Zoro's shirt in chapter 1197 quotes a hymn nobody asked for.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Zoro laughing cover shirt",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "A fan requested Zoro laughing at Sanji, shrunk into a kid by Jewelry Bonney.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro Sanji kid cover Chapter 1197",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "That request never mentions a shirt. The words on it are Oda's choice.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Bonney age powers Sanji kid",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "It's an Irish hymn, Be Thou My Vision: be thou my battle-shield, be thou my sword.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro grin cover",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "Here's what most people missed. Inside that same chapter, Sanji splits those two jobs.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Sanji Killingham Supreme King Haki",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "He names Zoro as Luffy's sword, then kicks through the helmet of the Knight Killingham as Luffy's shield.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Sanji shield declaration",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "So the story hands the two words to two different men.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro Sanji Elbaph",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "The cover hands both of them to one man, and the shield is written first.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Zoro laughing cover shirt",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "Oda printed the cook's brand new job on the swordsman's chest, while the cook was a little kid.",
+      "delivery": "reveal",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro Sanji kid cover",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "Hold onto that order, because Elbaph's page count tells a very different story.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro Sommers Elbaph",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    },
+    {
+      "text": "So tell me: who is Luffy's real shield, the man who said it or the man wearing it?",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro Sanji Luffy",
+        "fallback": "green-haired swordsman laughing in a printed shirt beside a tiny blond child in a suit, anime style, warm colors"
+      }
+    }
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Chapter_1197",
+    "https://en.wikipedia.org/wiki/Be_Thou_My_Vision"
+  ],
+  "self_check": {
+    "hook": "line 1 names Zoro and the hidden detail (a hymn nobody requested)",
+    "loop": "ends on a genuine open question to the viewer about who the shield is",
+    "facts_verified": true
+  }
+}

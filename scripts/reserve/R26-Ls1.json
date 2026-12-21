@@ -1,0 +1,149 @@
+{
+  "id": "R26-Ls1",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "Imu's fruit, the Akuma no Mi (named in Ch. 1179), is literally the Japanese term for Devil Fruit (katakana instead of kanji, VIZ: The Devil's Fruit), and it fits Imu saying a god and a devil are no different (Ch. 1181) after wanting to become a god (Ch. 1200).",
+  "title": "Imu's Devil Fruit Is Literally Named Devil Fruit",
+  "description": "Imu's Devil Fruit is the Akuma no Mi, which is simply the Japanese term for Devil Fruit, spelled in katakana. Chapter 1179 names it, chapter 1181 has Imu say a god and a devil are no different, and chapter 1200 says he wanted to become a god. God or devil, which is he?",
+  "hashtags": [
+    "#imu",
+    "#onepiece",
+    "#devilfruit",
+    "#anime"
+  ],
+  "tags": [
+    "imu devil fruit",
+    "akuma no mi",
+    "one piece theory",
+    "imu one piece",
+    "one piece 1179",
+    "one piece 1181",
+    "imu god or devil",
+    "nerona imu"
+  ],
+  "hook_text": "THE FRUIT CALLED DEVIL FRUIT",
+  "music_mood": "suspense",
+  "comment": "Is Imu a god who ate a devil's fruit, or a devil who calls himself a god? Pick one.",
+  "related_long": "R26-L",
+  "end_text": "WHAT EACH FORM COSTS IMU",
+  "pages": [
+    "Akuma no Mi",
+    "Nerona Imu",
+    "Loki",
+    "Devil Fruit"
+  ],
+  "lines": [
+    {
+      "text": "Imu's Devil Fruit is named, quite literally, Devil Fruit.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Imu Akuma no Mi transformation",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "Chapter 1179 names Nerona Imu's power: the Akuma no Mi.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu first transformed state",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "That's simply the Japanese term for every Devil Fruit in the series.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Devil Fruit Gomu Gomu no Mi",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "Only the writing changes. Imu's version spells Akuma in katakana, not kanji.",
+      "delivery": "aside",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Akuma no Mi name",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "The English version calls it The Devil's Fruit, the only official fruit name with a possessive.",
+      "delivery": "normal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Imu devil wings halo",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "Now the part most people skipped. In chapter 1181, Loki calls Imu's covenants a deal with the devil.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Loki Imu chapter 1181",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "Imu's answer? He sees no real difference between a god and a devil.",
+      "delivery": "punch",
+      "fx": "shake",
+      "shot": {
+        "search": "Imu Loki Domination",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "And chapter 1200's letter from Nefertari D. Lili, the Void Century queen of Alabasta, says Imu wanted to become a god.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Nefertari Lili letter Robin",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "So the would-be god ate the fruit named after devils, and calls them the same.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Imu third transformed state",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "But a name can't explain why he keeps changing shape on Elbaph.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Imu second form Elbaph",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    },
+    {
+      "text": "So is Imu a god holding a devil's fruit, or a devil calling himself a god?",
+      "delivery": "reveal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Empty Throne silhouette",
+        "fallback": "a horned winged demon king holding a strange swirled fruit, ring of black flame behind his head, anime style"
+      }
+    }
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Akuma_no_Mi",
+    "https://onepiece.fandom.com/wiki/Nerona_Imu",
+    "https://onepiece.fandom.com/wiki/Chapter_1200"
+  ],
+  "self_check": {
+    "hook": "Imu named in line 1, claim in 9 words",
+    "loop": "ends on a genuine open question to the viewer (Ls2 uses the loop)",
+    "facts_verified": true
+  }
+}
