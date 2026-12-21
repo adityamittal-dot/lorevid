@@ -191,3 +191,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Nefertari Lili Vanished From Every Record But One (https://youtu.be/ZK98uLGOIIQ) -> related video: The Void Century's Real Villain Was Its Silence (https://youtu.be/xD2Gjxz6NVY)
 - [ ] Luffy vs Nika: Whose Heartbeat Is Playing the Drums? (https://youtu.be/CayQJmPvJKA) -> thumbnail B saved at output/2026-12-21-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Luffy vs Nika: Whose Heartbeat Is Playing the Drums? (https://youtu.be/CayQJmPvJKA) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
+- [ ] Gaban's Jailer Beasts Warning Was Planted in Chapter 544 (https://youtu.be/4e74Gbsd9Uc) -> related video: Luffy vs Nika: Whose Heartbeat Is Playing the Drums? (https://youtu.be/CayQJmPvJKA)
