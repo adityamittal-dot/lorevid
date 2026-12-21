@@ -32,6 +32,38 @@ CLOUD_BATCH.md steps 2-3 (the writer and editor briefs you will follow yourself)
 - Every fact is backed by a chapter number and a URL you actually opened (wiki chapter/character pages, MANGA Plus).
   Drop anything you can't back.
 
+## Quality bar (the point of all this)
+Every long must be something a One Piece fan watches to the end. Use Opus 5.5 for every step. Quality beats
+quantity: write fewer sets rather than ship one below this bar.
+
+What our data says (data/performance.md, "Long video retention"): the best longs kept 32-33% of viewers at the
+halfway mark ("Blackbeard Is Quietly Rebuilding His Father's Crew", "Why Imu Never Leaves That Throne"), and they
+were sharp single claims with fresh evidence. Recaps and broad explainers fell to 11-13%. **Target: 50%+ still
+watching at 60 s and 35%+ at the halfway mark.**
+
+1. **Style study, before round 1** (`data/duet/style-study.md`): read the transcripts, or watch the first 2 minutes
+   and the chapter list, of 5 top One Piece long videos from the last 30 days (GrandLineReview, Plot Armor,
+   Strawhatists and the like). Add our best 3 and worst 3 retention rows. Write down the patterns: how the first
+   15 s deliver the title, how often new evidence lands, how they re-hook, how they end. Learn the patterns; never
+   copy their lines or their exact theories.
+2. **Topic test.** Fans already know the plot, so every long needs one original, arguable claim plus evidence they
+   haven't connected. Examples: a callback across 500+ chapters, a panel detail, a translation nuance, a pattern Oda
+   repeats. If the honest one-line pitch is "recap of X", drop the topic.
+3. **Evidence density.** 4-6 evidence beats, each with a chapter number, and at least 3 "most fans missed this"
+   details found by re-reading the wiki chapter pages. Steelman the strongest counter-argument. End on a verdict
+   plus what it predicts.
+4. **Three titles.** Write 3 options per long (WRITER.md section 7), pick the strongest, keep the others in the notes.
+   The first 10 seconds of the script must pay off the chosen title exactly.
+5. **Fan test** (a separate task after the editor): read the long twice, once as a hardcore fan who has read every
+   chapter and once as an anime-only viewer. Mark every line where either would click away (already known, vague,
+   slow, recap, wrong, written-not-spoken) and every fact error. Rewrite the marked lines. Repeat until there are no
+   marks in the first 2 minutes and at most 3 in the whole video. Record the marks and fixes under
+   `## Fan test` in the notes.
+6. **Read-aloud pass.** It is narrated by TTS at ~180 wpm, so every line has to sound natural spoken: 8-20 words, no
+   parentheses, no lists, names said in full the first time.
+7. **Editor scores of 9+**, not 8+, for hook, evidence, originality, retention and accuracy.
+8. **Shorts** get the same care: the first line is the hook, there is one surprising fact, and the loop ending lands.
+
 ## Round (6 sets)
 1. **Research** (brief saved to `data/duet/brief-<date>-round<N>.md`): newest chapter + date, factual summary of the last
    6 chapters with wiki URLs; 25 hot topics ranked by evidence (r/OnePiece top week/month, top One Piece theory
@@ -42,7 +74,7 @@ CLOUD_BATCH.md steps 2-3 (the writer and editor briefs you will follow yourself)
 3. **Write** each set following CLOUD_BATCH.md step 2's brief (paths `scripts/reserve/`, `notes/reserve/`): notes with
    Sources, Angle, Self-review, Fact check, `New names:`. Each Short argues one side point, never the long's headline
    answer, and has `end_text` and a bridge line.
-4. **Edit as a different reviewer:** review each long in a separate Duet task that did not write it, following
+4. **Edit as a different reviewer** (then the Quality bar's fan test and read-aloud pass): review each long in a separate Duet task that did not write it, following
    CLOUD_BATCH.md step 3's brief (false-premise check first; `## Editor review` starting `Reviewer: independent editor`,
    honest scores, every score 8+ or rewrite).
 5. **Audit the round** (again a separate task): every Short's claims against its parent long and the brief; padding and
