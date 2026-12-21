@@ -1,0 +1,149 @@
+{
+ "id": "R31-Ls2",
+ "format": "short",
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "topic": "Ochoku (Wang Zhi) counted money while the Rocks Pirates mourned Shakky's kidnapping and Marlon (Ch. 1159), called God Valley a trap and stayed on Hachinosu (Ch. 1159-1160), took Rocks' seat after he fell and ruled until Teach beat him with Koby's help (Ch. 1059).",
+ "title": "Ochoku Stayed Home, Then Ruled Hachinosu Until Blackbeard",
+ "description": "Ochoku, the Rocks Pirate called Wang Zhi in the English release, never sailed to God Valley. Chapter 1159 shows him counting money while his crew mourns, chapter 1160 leaves him behind, and chapter 1059 says he ruled Hachinosu until Blackbeard took it. Did he sell the crew out?",
+ "hashtags": [
+  "#ochoku",
+  "#onepiece",
+  "#rockspirates",
+  "#anime"
+ ],
+ "tags": [
+  "ochoku one piece",
+  "wang zhi one piece",
+  "hachinosu",
+  "rocks pirates members",
+  "blackbeard hachinosu",
+  "one piece 1159",
+  "god valley incident",
+  "one piece theory"
+ ],
+ "hook_text": "HE NEVER BOARDED",
+ "music_mood": "suspense",
+ "comment": "Did Ochoku sell Shakky to the government, or just read the trap better than anyone? Pick one.",
+ "related_long": "R31-L",
+ "end_text": "WHAT EACH EXIT PREDICTS",
+ "pages": [
+  "Ochoku",
+  "Hachinosu",
+  "Rocks Pirates",
+  "Shakuyaku"
+ ],
+ "lines": [
+  {
+   "text": "Ochoku skipped God Valley, and that's how he got Rocks' throne.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "Ochoku Rocks Pirates Hachinosu",
+    "fallback": "a slick green-haired pirate in a yellow greatcoat counting gold coins alone in a pirate town, anime style"
+   }
+  },
+  {
+   "text": "He's the Rocks Pirate most fans forget, called Wang Zhi in the English release.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Ochoku Wang Zhi",
+    "fallback": "a slick green-haired pirate in a yellow greatcoat counting gold coins alone in a pirate town, anime style"
+   }
+  },
+  {
+   "text": "In chapter 1159, Shakky is kidnapped from Hachinosu, and crewmate Don Marlon doesn't survive it.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Shakky kidnapped Hachinosu Marlon",
+    "fallback": "a band of mismatched legendary pirates standing on a ship deck under a flaming skull flag, stormy sea, anime style"
+   }
+  },
+  {
+   "text": "The whole crew grieves. Ochoku sits there happily counting money.",
+   "delivery": "normal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Ochoku counting money",
+    "fallback": "a slick green-haired pirate in a yellow greatcoat counting gold coins alone in a pirate town, anime style"
+   }
+  },
+  {
+   "text": "When the crew decides to rescue her, he calls God Valley a trap and stays home.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Ochoku Hachinosu Rocks",
+    "fallback": "a slick green-haired pirate in a yellow greatcoat counting gold coins alone in a pirate town, anime style"
+   }
+  },
+  {
+   "text": "That money looks a lot like a government bribe, and the story quietly implies it was.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Ochoku World Government bribe",
+    "fallback": "a slick green-haired pirate in a yellow greatcoat counting gold coins alone in a pirate town, anime style"
+   }
+  },
+  {
+   "text": "Then Rocks falls in chapter 1166, and Ochoku simply takes over Hachinosu.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Ochoku Hachinosu ruler",
+    "fallback": "a slick green-haired pirate in a yellow greatcoat counting gold coins alone in a pirate town, anime style"
+   }
+  },
+  {
+   "text": "Until Rocks' own son, Marshall D. Teach, takes it, and in chapter 1059 admits he needed Koby's help.",
+   "delivery": "punch",
+   "fx": "shake",
+   "shot": {
+    "search": "Blackbeard Ochoku Hachinosu Koby",
+    "fallback": "a toddler held in his mother's arms as a glowing paw shape pushes them away from cannon fire on a coast, anime style"
+   }
+  },
+  {
+   "text": "He never risked a thing on God Valley, and still lost the island to his captain's boy.",
+   "delivery": "reveal",
+   "fx": "none",
+   "shot": {
+    "search": "Blackbeard Hachinosu Saber of Xebec",
+    "fallback": "a toddler held in his mother's arms as a glowing paw shape pushes them away from cannon fire on a coast, anime style"
+   }
+  },
+  {
+   "text": "One man stayed behind. Everyone who sailed found a far stranger way out.",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Rocks Pirates God Valley crew",
+    "fallback": "a band of mismatched legendary pirates standing on a ship deck under a flaming skull flag, stormy sea, anime style"
+   }
+  },
+  {
+   "text": "And that's the quiet trick of the one pirate who never left Hachinosu:",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Ochoku Hachinosu",
+    "fallback": "a slick green-haired pirate in a yellow greatcoat counting gold coins alone in a pirate town, anime style"
+   }
+  }
+ ],
+ "chapters": [],
+ "thumbnail": null,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Ochoku",
+  "https://onepiece.fandom.com/wiki/God_Valley_Incident",
+  "https://onepiece.fandom.com/wiki/Rocks_Pirates"
+ ],
+ "self_check": {
+  "hook": "Ochoku named in line 1, the twist in 11 words",
+  "loop": "last line leads straight back into line 1",
+  "facts_verified": true
+ }
+}

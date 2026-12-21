@@ -1,0 +1,158 @@
+{
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "related_long": "R32-L",
+  "chapters": [],
+  "thumbnail": null,
+  "music_mood": "suspense",
+  "end_text": "HOW CHOPPER CAME BACK",
+  "self_check": {
+    "hook": "line 1 names Chopper and the claim",
+    "loop": "last line leads back into line 1 (before anyone could stop him, Chopper's worst rampage is the reason Nami beat Kalifa)",
+    "facts_verified": true
+  },
+  "id": "R32-Ls2",
+  "topic": "Chopper's Monster Point rampage at Enies Lobby (Ch. 407-412) went for Nami, but the bath he hurled washed off Kalifa's bubbles and showed Nami Rain Tempo (Ch. 411), so the rampage is why Nami beat Kalifa (Ch. 412)",
+  "title": "Monster Chopper Accidentally Saved Nami From Kalifa",
+  "description": "Monster Chopper at Enies Lobby: after a third Rumble Ball in chapter 407, Chopper's rampage goes straight for Nami in chapter 410, and the bath he hurls is why she beats Kalifa in chapter 412. So who actually switched the monster off?",
+  "hashtags": [
+    "#chopper",
+    "#nami",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "monster chopper",
+    "chopper enies lobby",
+    "nami vs kalifa",
+    "chopper monster point",
+    "one piece 412",
+    "nami rain tempo",
+    "chopper rumble ball",
+    "one piece theory"
+  ],
+  "hook_text": "THE RAMPAGE HELPED",
+  "comment": "Was Chopper's Enies Lobby rampage his lowest moment, or secretly one of his most useful? Pick one.",
+  "pages": [
+    "Enies Lobby Arc",
+    "Tony Tony Chopper",
+    "Nami",
+    "Kalifa"
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Enies_Lobby_Arc",
+    "https://onepiece.fandom.com/wiki/Rumble_Ball",
+    "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper/History"
+  ],
+  "lines": [
+    {
+      "text": "Chopper's worst rampage is the reason Nami beat Kalifa.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Monster Chopper Nami Kalifa",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Enies Lobby, chapter 407. Chopper swallows a third Rumble Ball to beat Kumadori.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Rumble Ball Kumadori",
+        "fallback": "stone fortress tower on a waterfall island under a bright sky, anime style"
+      }
+    },
+    {
+      "text": "Three inside six hours means Monster Point, with no mind left in it.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Monster Point Enies Lobby",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Chapter 410. The monster crashes into Kalifa's room and goes straight for Nami.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Monster Chopper attacks Nami",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Nami is already losing, drained by Kalifa's weakening bubbles.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Nami Kalifa bubbles",
+        "fallback": "orange-haired navigator with a staff summoning rain clouds indoors, anime style"
+      }
+    },
+    {
+      "text": "Then Chopper rips Kalifa's bath out of the floor and hurls it down the stairs.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Monster Chopper Kalifa bath",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Most fans forget what that water does in chapter 411.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Nami Kalifa Enies Lobby",
+        "fallback": "orange-haired navigator with a staff summoning rain clouds indoors, anime style"
+      }
+    },
+    {
+      "text": "The bathwater washes off the bubbles, and one splash on Nami's leg gives her the idea.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Nami Rain Tempo",
+        "fallback": "orange-haired navigator with a staff summoning rain clouds indoors, anime style"
+      }
+    },
+    {
+      "text": "Rain Tempo washes off the rest, and in chapter 412 she beats Kalifa with Thunder Lance Tempo.",
+      "delivery": "punch",
+      "fx": "flash",
+      "shot": {
+        "search": "Nami Thunder Lance Tempo Kalifa",
+        "fallback": "orange-haired navigator with a staff summoning rain clouds indoors, anime style"
+      }
+    },
+    {
+      "text": "The monster that went for Nami handed her the win, completely by accident.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Nami defeats Kalifa",
+        "fallback": "orange-haired navigator with a staff summoning rain clouds indoors, anime style"
+      }
+    },
+    {
+      "text": "But nobody planned that. So who switched the monster off, and why does that matter for Luffy and Nika?",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Monster Point Luffy Nika",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Because long before anyone could stop him...",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Monster Chopper Enies Lobby",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    }
+  ]
+}

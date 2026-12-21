@@ -1,0 +1,159 @@
+{
+  "id": "R27-Ls2",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "Theory: the Abyss circle the Knights of God used to enter Aurust Castle is the one Harald was ordered to create on Elbaph as his last task in chapter 1168; Luffy spots it in 1139, Shamrock and Gunko come through in 1134, and Imu's own giant circle appears over the same castle in 1179",
+  "title": "Harald's Last Task Became The Knights' Door Into Elbaph",
+  "description": "King Harald's final task in chapter 1168 was to create an Abyss inside his own castle, and the Knights of God later came through a circle in that castle's throne room. My read on why that castle was always the way in. Do you buy it?",
+  "hashtags": [
+    "#harald",
+    "#elbaph",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "harald one piece",
+    "elbaph abyss",
+    "aurust castle",
+    "one piece 1168",
+    "knights of god elbaph",
+    "shamrock gunko",
+    "one piece theory",
+    "elbaph arc",
+    "imu abyss"
+  ],
+  "hook_text": "HE BUILT THEIR DOOR",
+  "music_mood": "suspense",
+  "comment": "Was the throne-room circle Harald's, or did the Knights draw their own way in? Pick one.",
+  "related_long": "R27-L",
+  "end_text": "WHY IMU NEVER SAW IT",
+  "pages": [
+    "Harald",
+    "Aurust Castle",
+    "Knights of God",
+    "Figarland Shamrock"
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Elbaph_Arc",
+    "https://onepiece.fandom.com/wiki/Figarland_Shamrock",
+    "https://onepiece.fandom.com/wiki/Nerona_Imu"
+  ],
+  "self_check": {
+    "hook": "contrarian hook naming Harald in line 1",
+    "loop": "last line leads back into line 1",
+    "facts_verified": true
+  },
+  "lines": [
+    {
+      "text": "King Harald built the Knights' door into Elbaph. Here's my read.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Harald Elbaph king throne",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "Chapter 1168. Before Elbaph can join the Government, Harald gets one last task.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Harald Five Elders Mary Geoise",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "Create an Abyss on Elbaph, the circle Knights use to cross the world.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Abyss magic circle Knights of God",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "Then Imu seizes his body through the Depths Covenant and orders a giant army.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Harald Imu order army",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "Harald fights it, and that day ends in tragedy inside his castle, Aurust Castle.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Harald Aurust Castle chained pillar",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "In chapter 1139, Luffy spots a circle in that castle's throne room, one he half-remembers from Egghead.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy Aurust Castle throne room circle",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "In chapter 1134, Figarland Shamrock and Manmayer Gunko had already stepped out of it.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Shamrock Gunko arrive Aurust Castle",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "Harald made his Abyss inside that castle, and Oda never shows another circle made there.",
+      "delivery": "aside",
+      "fx": "none",
+      "shot": {
+        "search": "Harald Abyss Elbaph",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "As far as we've seen, a jump that far needs a circle waiting at the other end.",
+      "delivery": "aside",
+      "fx": "none",
+      "shot": {
+        "search": "Harald Abyss Elbaph",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "Elbaph chained its prince to stay safe. The real breach was its king's last order.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Loki chained Harald portrait",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "And that same castle once held a fruit Imu took fourteen years to notice.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu furious Nidhoggr",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    },
+    {
+      "text": "Long before any Knight could break in...",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Aurust Castle Elbaph night",
+        "fallback": "glowing magic circle on the floor of a giant stone throne room, anime style, eerie purple light"
+      }
+    }
+  ]
+}

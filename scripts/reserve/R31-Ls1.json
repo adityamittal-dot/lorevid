@@ -1,0 +1,149 @@
+{
+ "id": "R31-Ls1",
+ "format": "short",
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "topic": "Gloriosa (Elder Nyon) joined the Rocks Pirates to chase Roger (Ch. 1158), left God Valley on Roger's ship (Ch. 1165-1166), lived with Shakky and Rayleigh, raised the Boa sisters (Ch. 521) and told Hancock going with Luffy would save her (Ch. 523).",
+ "title": "Gloriosa Escaped On Roger's Ship, Then Raised Hancock",
+ "description": "Gloriosa, the old Kuja empress Luffy met as Elder Nyon, was a Rocks Pirate, and in chapter 1165 she left God Valley on Gol D. Roger's ship instead of her own crew's. Chapters 1158, 1166, 521 and 523 show where that choice led, all the way to Boa Hancock. Was she ever really a Rocks Pirate?",
+ "hashtags": [
+  "#gloriosa",
+  "#onepiece",
+  "#rockspirates",
+  "#anime"
+ ],
+ "tags": [
+  "gloriosa one piece",
+  "elder nyon",
+  "gloriosa rocks pirates",
+  "god valley incident",
+  "boa hancock",
+  "one piece 1165",
+  "rocks pirates members",
+  "one piece theory"
+ ],
+ "hook_text": "SHE PICKED ROGER'S SHIP",
+ "music_mood": "emotional",
+ "comment": "Was Gloriosa a real Rocks Pirate, or a Roger fan who boarded the wrong crew? Pick one.",
+ "related_long": "R31-L",
+ "end_text": "WHAT EACH EXIT PREDICTS",
+ "pages": [
+  "Gloriosa",
+  "Rocks Pirates",
+  "God Valley Incident",
+  "Boa Hancock"
+ ],
+ "lines": [
+  {
+   "text": "Gloriosa fled God Valley on Roger's ship, not her own crew's.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "Gloriosa Roger Pirates ship",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "Yes, that's Elder Nyon. She'd joined the Rocks Pirates chasing Roger, who rejected her in chapter 1158.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Gloriosa young Roger Hachinosu bar",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "But in chapter 1165, with Rocks turned into a demon, she doesn't run with her crewmates.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Gloriosa Rocks Pirates God Valley",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "She hitches a ride on Roger's ship, and Scopper Gaban is stunned to find her aboard.",
+   "delivery": "normal",
+   "fx": "shake",
+   "shot": {
+    "search": "Gaban Gloriosa Oro Jackson",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "Chapter 1166 has her reunited with Shakky right there on the Oro Jackson.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Gloriosa Shakky reunion",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "After the Rocks Pirates break up, she lives with Shakky and Silvers Rayleigh on Sabaody.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Gloriosa Shakky Rayleigh Sabaody",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "Under that roof, she shelters the Boa sisters after they escape Mary Geoise, chapter 521.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Gloriosa Boa sisters",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "In chapter 523, Gloriosa tells Hancock that going with Luffy is what will save her.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Elder Nyon Hancock Luffy",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "The Rocks Pirate who chased Roger ended up telling Hancock to chase Luffy.",
+   "delivery": "reveal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Elder Nyon Amazon Lily",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  },
+  {
+   "text": "Not every door out of God Valley that night led somewhere this kind.",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Rocks Pirates scatter God Valley",
+    "fallback": "a band of mismatched legendary pirates standing on a ship deck under a flaming skull flag, stormy sea, anime style"
+   }
+  },
+  {
+   "text": "So was Gloriosa ever really a Rocks Pirate, or just Roger's fan on the wrong ship?",
+   "delivery": "reveal",
+   "fx": "none",
+   "shot": {
+    "search": "Gloriosa young Kuja empress",
+    "fallback": "a regal dark-haired pirate empress stepping onto a rival pirate ship as it leaves a burning island, anime style"
+   }
+  }
+ ],
+ "chapters": [],
+ "thumbnail": null,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Gloriosa",
+  "https://onepiece.fandom.com/wiki/Elbaph_Arc",
+  "https://onepiece.fandom.com/wiki/Rocks_Pirates"
+ ],
+ "self_check": {
+  "hook": "Gloriosa named in line 1, the surprising exit in 11 words",
+  "loop": "ends on a genuine open question to the viewer (Ls2 uses the loop)",
+  "facts_verified": true
+ }
+}

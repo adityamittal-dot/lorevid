@@ -1,0 +1,158 @@
+{
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "related_long": "R32-L",
+  "chapters": [],
+  "thumbnail": null,
+  "music_mood": "suspense",
+  "end_text": "HOW CHOPPER CAME BACK",
+  "self_check": {
+    "hook": "line 1 names Franky and Chopper and the claim",
+    "loop": "ends on a genuine open question to the viewer",
+    "facts_verified": true
+  },
+  "id": "R32-Ls1",
+  "topic": "Chapter 667: Franky's mind in Chopper's body goes berserk in Monster Point on one Rumble Ball and Luffy has to stop him, while the real Chopper used the same single pill fully in control in chapters 645-646; control lives in the mind, not the fruit or the pill",
+  "title": "Franky Went Berserk In Chopper's Body On One Pill",
+  "description": "Franky in Chopper's body, One Piece chapter 667: one Rumble Ball, instant berserk Monster Point, and Luffy has to stop him with Elephant Gun. The real Chopper did the same thing in chapters 645 and 646 and stayed himself. Is control in the fruit, or in whoever is driving it?",
+  "hashtags": [
+    "#chopper",
+    "#franky",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "franky in chopper's body",
+    "chopper monster point",
+    "punk hazard body swap",
+    "one piece 667",
+    "chopper rumble ball",
+    "luffy nika control",
+    "one piece theory",
+    "one piece 1200"
+  ],
+  "hook_text": "ONE PILL, WRONG MIND",
+  "comment": "Does control of a transformation live in the fruit, or in the mind driving it? Pick one.",
+  "pages": [
+    "Rumble Ball",
+    "Tony Tony Chopper",
+    "Franky",
+    "Punk Hazard Arc"
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Rumble_Ball",
+    "https://onepiece.fandom.com/wiki/Hito_Hito_no_Mi",
+    "https://onepiece.fandom.com/wiki/Chapter_1200"
+  ],
+  "lines": [
+    {
+      "text": "Franky once went berserk inside Chopper's body, on a single pill.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Franky in Chopper's body Monster Point",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Chapter 667, Punk Hazard. Trafalgar Law has scrambled minds into the wrong bodies.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Law Punk Hazard body swap",
+        "fallback": "pirates in a snowy volcanic laboratory island, anime style"
+      }
+    },
+    {
+      "text": "Franky's mind lands in Chopper, and he swallows one Rumble Ball.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Franky Chopper Rumble Ball",
+        "fallback": "pirates in a snowy volcanic laboratory island, anime style"
+      }
+    },
+    {
+      "text": "Monster Point hits, and there's no Franky left driving it.",
+      "delivery": "punch",
+      "fx": "shake",
+      "shot": {
+        "search": "Franky Monster Point Punk Hazard",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "He hurls a frozen mountaintop hard enough to knock a giant out cold.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Monster Chopper Franky mountain",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Luffy has to stop his own crewmate's body with Gomu Gomu no Elephant Gun.",
+      "delivery": "normal",
+      "fx": "flash",
+      "shot": {
+        "search": "Luffy Gomu Gomu no Elephant Gun",
+        "fallback": "pirates in a snowy volcanic laboratory island, anime style"
+      }
+    },
+    {
+      "text": "Here's what most people missed. About twenty chapters earlier, in 645 and 646, the real Chopper does the same thing.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Monster Point Fish-Man Island",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "One Rumble Ball, Monster Point, and he stays completely himself.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Monster Point controlled",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "Same body. Same fruit. Same pill. The only difference was whose mind sat inside it.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Chopper Franky body swap",
+        "fallback": "towering furious horned beast with shaggy fur on a snowy volcanic island, anime style"
+      }
+    },
+    {
+      "text": "That's two years of Torino Kingdom training you can actually measure.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Torino Kingdom",
+        "fallback": "small reindeer doctor with a blue nose and a pink top hat, anime style"
+      }
+    },
+    {
+      "text": "And in chapter 1200, Luffy's own mind is wrestling Nika for his body.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy Nika Elbaph",
+        "fallback": "glowing white figure with flame-like hair holding lightning above a giant tree, anime style"
+      }
+    },
+    {
+      "text": "So tell me: does control live in the fruit, or in whoever is driving it?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Luffy Nika",
+        "fallback": "small reindeer doctor with a blue nose and a pink top hat, anime style"
+      }
+    }
+  ]
+}

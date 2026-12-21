@@ -1,0 +1,159 @@
+{
+  "id": "R27-Ls1",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "In chapter 1167 Shamrock helps his newly returned twin Shanks hunt whoever helped Fisher Tiger escape Mary Geoise, and the helper was Shanks; Shamrock's 1138 sneer suggests he still doesn't know",
+  "title": "Shamrock Helped Hunt Fisher Tiger's Secret Ally",
+  "description": "Figarland Shamrock once briefed his twin on the hunt for the Knight who freed Fisher Tiger, without knowing the culprit was Shanks. Chapter 1167 shows the whole scene. Does Shamrock know by now?",
+  "hashtags": [
+    "#shamrock",
+    "#shanks",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "figarland shamrock",
+    "shamrock shanks",
+    "fisher tiger",
+    "one piece 1167",
+    "shanks mary geoise",
+    "shanks twin",
+    "knights of god",
+    "one piece theory",
+    "elbaph arc"
+  ],
+  "hook_text": "HE BRIEFED THE CULPRIT",
+  "music_mood": "suspense",
+  "comment": "Does Shamrock secretly know Shanks freed Fisher Tiger, or is he still in the dark? Pick one.",
+  "related_long": "R27-L",
+  "end_text": "WHY IMU NEVER SAW IT",
+  "pages": [
+    "Figarland Shamrock",
+    "Shanks",
+    "Fisher Tiger",
+    "Figarland Garling"
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Chapter_1167",
+    "https://onepiece.fandom.com/wiki/Figarland_Shamrock",
+    "https://onepiece.fandom.com/wiki/Shanks"
+  ],
+  "self_check": {
+    "hook": "hidden-detail hook naming Shamrock in line 1",
+    "loop": "ends on a genuine open question to the viewer",
+    "facts_verified": true
+  },
+  "lines": [
+    {
+      "text": "Figarland Shamrock once helped hunt a traitor standing right beside him.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Shamrock Figarland Mary Geoise",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "Chapter 1167. Fisher Tiger sets Mary Geoise ablaze and frees its slaves.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Fisher Tiger Mary Geoise fire",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "A Knight cut his collar and left the armory open. The Knights suspect their own.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Fisher Tiger Knight collar armory",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "Then their father, Figarland Garling, brings Shanks home as a Devoted Blade, a Knight's squire.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shanks Saint Devoted Blade Garling",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "He asks Shamrock for a briefing on the Holy Land so he can catch the culprit.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shanks Shamrock Mary Geoise",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "Shamrock offers to wait until his injury heals. Shanks won't wait.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shanks scar Mary Geoise",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "Here's what most people skip. Chapter 1167 points to Shanks as the one who helped Fisher Tiger.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Shanks Fisher Tiger secret",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "So Shamrock briefed the very man he was hunting.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Shamrock Shanks twins",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "But in chapter 1138, he just sneers that Shanks got attached to the lower world.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shamrock Loki twin reveal",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "That's a brother who thinks Shanks went soft, not one who knows he was played.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Shamrock Figarland smirk",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "And on Elbaph, Shamrock walked past a far bigger secret of his twin's.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shamrock Loki Underworld",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    },
+    {
+      "text": "So does Shamrock really not know, or is he saving it for their reunion?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shanks Shamrock face off",
+        "fallback": "two red-haired twin men, one in a black and gold military coat, one in white noble robes, walking through a burning holy city, anime style, dramatic"
+      }
+    }
+  ]
+}
