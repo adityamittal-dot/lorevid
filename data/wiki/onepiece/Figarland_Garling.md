@@ -1,6 +1,6 @@
 # Figarland Garling
 
-Source: https://onepiece.fandom.com/wiki/Figarland_Garling (fetched 2026-12-20). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Figarland_Garling (fetched 2026-12-21). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Saint Figarland Garling [Ch. 1125, Ep. 1155] is one of the Five Elders who publicly head the World Government, holding the title Warrior God of Science and Defense; prior to this, he held the position of Supreme Commander of the Knights of God. A World Noble who hails from the Figarland Family, Garling is the biological father of Knights commander Shamrock, [Ch. 1137] as well as the pirate Shanks of the Four Emperors. [Ch. 1138]
 Garling became the "champion" of God Valley during the battle that took place there 38 years ago. After the Egghead Incident, Garling was named an Elder to succeed Jaygarcia Saturn.
@@ -43,10 +43,11 @@ Garling is said to have been a "champion" of God Valley. On said island 38 years
 During the Native Hunting Competition, Garling was seen riding an aviator cap-wearing flightless bird, similar to a Super Spot-Billed Duck.
 
 #### Covenant
-Through a covenant with Imu—either the Depths or Abyssal Covenant—Garling was granted an increase in power and several supernatural abilities.
+Through a covenant with Nerona Imu—either the Depths or Abyssal Covenant—Garling was granted an increase in power and several supernatural abilities.
 
 ##### Immortality
-Through the covenant with Imu, Garling possesses immortality, manifested in the ability to regenerate from all injuries he sustains, allowing him to shrug off even fatal injuries like a massive cut in his head; however, damage from attacks infused with powerful Haki take longer to heal, as seen with the slashing damage Garling received from Rocks on God Valley. [Ch. 1162]
+Through a covenant with Nerona Imu, Garling possesses immortality, manifested in the ability to regenerate from all injuries he sustains, allowing him to shrug off even fatal injuries like a massive cut in his head; however, damage from attacks infused with powerful Haki take longer to heal, as seen with the slashing damage Garling received from Rocks on God Valley. [Ch. 1162]
+As he has visibly and continuously aged since his appearance in the God Valley Incident, Garling very likely possessed a Depths Covenant during those times, at least. Following his promotion to the Five Elders and Saturn's death, it is unknown if Garling has upgraded his Covenant to an Abyssal one.
 
 #### Weapons
 Garling's trademark weapon is a large, double-edged straight sword with a circular, golden knuckle-bow guard, a hilt wrapped in purple leather and/or wire, a buttoned pommel also in gold, and a solid-black sheath accented with two golden bands near the guard. Garling already possessed this blade 38 years ago on God Valley, but his skill with the weapon remains unknown, as he has only been seen using it to slay Magnolia, God Valley's king, slaves, and an incapacitated Rocks D. Xebec.

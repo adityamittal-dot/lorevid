@@ -29,7 +29,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | naruto | `data/wiki/naruto/Hinata_Hyūga.md` | 60k | 40 |
 | naruto | `data/wiki/naruto/Itachi_Uchiha.md` | 59k | 82 |
 | naruto | `data/wiki/naruto/Jiraiya.md` | 60k | 42 |
-| naruto | `data/wiki/naruto/Kaguya_Ōtsutsuki.md` | 31k | 37 |
+| naruto | `data/wiki/naruto/Kaguya_Ōtsutsuki.md` | 31k | 38 |
 | naruto | `data/wiki/naruto/Kakashi_Hatake.md` | 60k | 74 |
 | naruto | `data/wiki/naruto/Kawaki.md` | 60k | 40 |
 | naruto | `data/wiki/naruto/Madara_Uchiha.md` | 50k | 137 |
@@ -67,7 +67,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Eustass_Kid.md` | 60k | 178 |
 | onepiece | `data/wiki/onepiece/Figarland_Garling.md` | 22k | 35 |
 | onepiece | `data/wiki/onepiece/Fish-Man_Island_Arc.md` | 60k | 36 |
-| onepiece | `data/wiki/onepiece/Five_Elders.md` | 46k | 147 |
+| onepiece | `data/wiki/onepiece/Five_Elders.md` | 46k | 149 |
 | onepiece | `data/wiki/onepiece/Franky.md` | 10k | 15 |
 | onepiece | `data/wiki/onepiece/God_Valley_Incident.md` | 17k | 33 |
 | onepiece | `data/wiki/onepiece/Gol_D._Roger.md` | 54k | 160 |
@@ -92,7 +92,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Monkey_D._Luffy.md` | 26k | 92 |
 | onepiece | `data/wiki/onepiece/Nami.md` | 26k | 5 |
 | onepiece | `data/wiki/onepiece/Nefertari_D._Lili.md` | 7k | 3 |
-| onepiece | `data/wiki/onepiece/Nerona_Imu.md` | 60k | 85 |
+| onepiece | `data/wiki/onepiece/Nerona_Imu.md` | 60k | 88 |
 | onepiece | `data/wiki/onepiece/Nico_Robin.md` | 12k | 10 |
 | onepiece | `data/wiki/onepiece/Poneglyph.md` | 20k | 78 |
 | onepiece | `data/wiki/onepiece/Portgas_D._Ace.md` | 50k | 80 |

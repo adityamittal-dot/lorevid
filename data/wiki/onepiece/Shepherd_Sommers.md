@@ -1,6 +1,6 @@
 # Shepherd Sommers
 
-Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2026-12-20). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2026-12-21). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Saint Shepherd Sommers is a World Noble and a member of the Knights of God.
 Due to his actions and role, he is a major antagonist in the Elbaph Arc.
@@ -46,7 +46,7 @@ Sommers ate the Iba Iba no Mi, a Paramecia-type Devil Fruit which grants him the
 If someone attempts to make physical contact with a person wrapped by the vines, they will get hurt by the thorns. Additionally, the thorns can be made invisible, making it easier for someone to fall into the trap and more difficult for them to figure out the nature of the ability.
 
 #### Covenant
-Through a covenant with Imu—either the Depths Covenant or the Abyssal Covenant—Sommers was granted an increase in power and several mystical abilities, including the ability to use the Abyss as a means of transport. During the invasion of Elbaph, Imu personally bestowed an Omen to Sommers which the Knight of God was overjoyed to receive as it massively enhanced his physical abilities allowing him to leap great distances,, carry enormous weights such as a pirate ship big enough for giants, and fly with a set of wings. Sommers refers to himself as "Super Sommers" in this state.
+Through the Depths Covenant with Imu, Sommers was granted an increase in power and several mystical abilities, including the ability to use the Abyss as a means of transport. During the invasion of Elbaph, Imu personally bestowed an Omen to Sommers which the Knight of God was overjoyed to receive as it massively enhanced his physical abilities allowing him to leap great distances,, carry enormous weights such as a pirate ship big enough for giants, and fly with a set of wings. Sommers refers to himself as "Super Sommers" in this state.
 
 ##### Immortality
 Due to the covenant, Sommers is effectively immortal as he can heal instantaneously from injuries. When Nico Robin used her powers to snap Sommers' spine in half, he effortlessly restored himself as if nothing happened. [Ch. 1148, Ep. 1178] However, when former Roger Pirates member Scopper Gaban severed Sommers' arm with Supreme King Haki, the Noble was shocked to find out it was not growing back. Gaban's attack slowed his regeneration so that despite being decapitated in battle, Sommers still survived and was eventually able to pull himself together and regenerate his arm though he felt great pain. [Ch. 1149, Ep. 1179] Upon being enhanced with the power of the Omen, the regeneration rate seemed to speed up significantly. [Ch. 1194]
