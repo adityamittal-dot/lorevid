@@ -1,0 +1,169 @@
+{
+  "id": "R15-Ls2",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "Sanji and Luffy mirror each other: in chapter 1044 Luffy's drum-like heartbeat wakes Sanji on Onigashima; in chapter 1200 Nika turning on Sanji is what brings Luffy's own voice back, when a house thrown at Dorry and Brogy in 1199 did not.",
+  "title": "Sanji Woke Luffy Up the Same Way Luffy Woke Him",
+  "description": "Sanji and Luffy, One Piece chapters 1044 and 1200: Luffy's heartbeat woke Sanji on Onigashima, and Nika turning on Sanji is what brought Luffy back on Elbaph. Who else on the crew could pull Luffy back like that?",
+  "hashtags": [
+    "#sanji",
+    "#luffy",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "sanji and luffy",
+    "one piece 1200",
+    "luffy vs nika",
+    "one piece 1044",
+    "sanji elbaph",
+    "gear 5 awakening",
+    "drums of liberation",
+    "one piece theory",
+    "nika takes over luffy"
+  ],
+  "hook_text": "HE RETURNED THE FAVOR",
+  "music_mood": "emotional",
+  "comment": "Who could pull Luffy back from Nika next: Zoro or Nami?",
+  "related_long": "R15-L",
+  "end_text": "WHOSE DRUM IS IT NOW",
+  "pages": [
+    "Sanji",
+    "Monkey D. Luffy",
+    "Nika",
+    "Elbaph Arc"
+  ],
+  "lines": [
+    {
+      "text": "Sanji returned the favor Luffy did him back in chapter 1044.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Sanji Elbaph determined",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "On the Onigashima roof, Luffy is out cold, and Momonosuke can't hear his voice.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy unconscious Onigashima roof",
+        "fallback": "pirate captain in a straw hat lying still on a castle rooftop at night, glowing drum waves in the sky, anime style"
+      }
+    },
+    {
+      "text": "Then a heartbeat like a drum rolls through the castle.",
+      "delivery": "slow",
+      "fx": "zoom",
+      "shot": {
+        "search": "Luffy heartbeat drum Gear 5",
+        "fallback": "pirate captain in a straw hat lying still on a castle rooftop at night, glowing drum waves in the sky, anime style"
+      }
+    },
+    {
+      "text": "In chapter 1044, that sound wakes Sanji, and he shouts Luffy's name.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Sanji wakes Onigashima Right Brain Tower",
+        "fallback": "pirate captain in a straw hat lying still on a castle rooftop at night, glowing drum waves in the sky, anime style"
+      }
+    },
+    {
+      "text": "On Elbaph, Nika, the god inside his fruit, has taken over Luffy's body.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy Nika monkey form Elbaph",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "In chapter 1200, Sanji kicks Nika away from Dorry and Brogy, and Nika swings back.",
+      "delivery": "punch",
+      "fx": "shake",
+      "shot": {
+        "search": "Sanji kicks Nika Dorry Brogy",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "That's when Luffy breaks through from inside his mind.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy mind Nika struggle",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "He orders Nika off his crew, and his face turns normal to warn Sanji.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy head returns normal warns Sanji",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "Most people missed this: one chapter earlier, Nika threw a house at Dorry and Brogy.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy Nika throws house Dorry Brogy",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "He didn't surface for his giant friends. He surfaced for Sanji.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Sanji Luffy Elbaph",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "In 1044 Luffy's heartbeat woke Sanji. In 1200 Sanji woke Luffy.",
+      "delivery": "reveal",
+      "fx": "flash",
+      "shot": {
+        "search": "Sanji Luffy Gear 5 heartbeat",
+        "fallback": "pirate captain in a straw hat lying still on a castle rooftop at night, glowing drum waves in the sky, anime style"
+      }
+    },
+    {
+      "text": "Luffy's voice is back. So why do the giants say his drum sounds wrong?",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Elbaph giants Drums of Liberation rhythm",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    },
+    {
+      "text": "Who else could pull Luffy back like that, Zoro or Nami?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro Nami Straw Hats Elbaph",
+        "fallback": "dark skinned monkey faced rubber warrior above a flooded giant village, anime style"
+      }
+    }
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Chapter_1044",
+    "https://onepiece.fandom.com/wiki/Chapter_1200",
+    "https://onepiece.fandom.com/wiki/Chapter_1199",
+    "https://onepiece.fandom.com/wiki/Chapter_1043"
+  ],
+  "self_check": {
+    "hook": "hidden-detail hook naming Sanji and chapter 1044",
+    "loop": "ends on a genuine open question to the viewer (Zoro or Nami), after the payoff and bridge",
+    "facts_verified": true
+  }
+}

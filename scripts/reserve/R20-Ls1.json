@@ -1,0 +1,159 @@
+{
+  "id": "R20-Ls1",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "Loki twice draws a blank on Elbaph's past in front of Imu (Ch. 1186 hostage history, Ch. 1198 ancient technology) because Elbaph's history sank into the sea (Ch. 1154).",
+  "title": "Loki Failed Imu's History Test Twice",
+  "description": "Loki failed Imu's history test twice in the Elbaph fight, and both times for the same reason: the giants lost their own war's history. Chapters 1186, 1198, 1154 and 1200 line it up. Did Elbaph forget on its own, or was it made to forget?",
+  "hashtags": [
+    "#loki",
+    "#onepiece",
+    "#imu",
+    "#anime"
+  ],
+  "tags": [
+    "loki one piece",
+    "imu vs loki",
+    "one piece 1198",
+    "one piece 1186",
+    "elbaph arc",
+    "one piece theory",
+    "galleila one piece",
+    "jarul one piece"
+  ],
+  "hook_text": "ELBAPH FORGOT ITS OWN WAR",
+  "music_mood": "suspense",
+  "comment": "Did the giants of Elbaph lose their history by accident, or did the World Government make sure they forgot? Pick one.",
+  "related_long": "R20-L",
+  "end_text": "WHAT DOES IMU WANT ON ELBAPH",
+  "pages": [
+    "Loki",
+    "Nerona Imu",
+    "Galleila",
+    "Elbaph Arc"
+  ],
+  "lines": [
+    {
+      "text": "Loki has failed Imu's history test twice, for the exact same reason.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Loki hybrid form Imu",
+        "fallback": "horned giant prince and a shadowy winged figure facing each other in a misty forest, anime style"
+      }
+    },
+    {
+      "text": "First, chapter 1186. Imu says the giants fell 800 years ago once their kids were held hostage.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Loki Imu chapter 1186",
+        "fallback": "horned giant prince and a shadowy winged figure facing each other in a misty forest, anime style"
+      }
+    },
+    {
+      "text": "Loki, Elbaph's own prince, has never heard a word of it.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Omen Loki",
+        "fallback": "horned giant prince and a shadowy winged figure facing each other in a misty forest, anime style"
+      }
+    },
+    {
+      "text": "Then chapter 1198. Imu demands Elbaph's ancient technology, and Loki has no idea what he means.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Imu demand Loki chapter 1198",
+        "fallback": "horned giant prince and a shadowy winged figure facing each other in a misty forest, anime style"
+      }
+    },
+    {
+      "text": "Most people skip this. Jarul, Elbaph's 408-year-old elder, explained it in chapter 1154.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Jarul Elbaph elder",
+        "fallback": "elderly giant with a sword in his helmet telling a story by firelight, anime style"
+      }
+    },
+    {
+      "text": "Elbaph had a great enemy once, he said, but their history sank into the sea.",
+      "delivery": "aside",
+      "fx": "none",
+      "shot": {
+        "search": "Jarul Harald conversation",
+        "fallback": "elderly giant with a sword in his helmet telling a story by firelight, anime style"
+      }
+    },
+    {
+      "text": "Even King Harald thought the giant shipwrights of Galleila were a myth.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Harald Jarul Galleila",
+        "fallback": "elderly giant with a sword in his helmet telling a story by firelight, anime style"
+      }
+    },
+    {
+      "text": "Robin reads the ancient queen Lili's letter in chapter 1200, after that demand.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Robin Lili letter Owl Library",
+        "fallback": "elderly giant with a sword in his helmet telling a story by firelight, anime style"
+      }
+    },
+    {
+      "text": "Some say Loki lied to protect his island. He'd never even heard the hostage story.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Loki Elbaph prince",
+        "fallback": "horned giant prince and a shadowy winged figure facing each other in a misty forest, anime style"
+      }
+    },
+    {
+      "text": "So Imu isn't fighting giants who hide their past. He's fighting giants who lost it.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Imu Elbaph giants",
+        "fallback": "horned giant prince and a shadowy winged figure facing each other in a misty forest, anime style"
+      }
+    },
+    {
+      "text": "Which piece of that lost history is Imu still hunting?",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Galleila Great War giants",
+        "fallback": "elderly giant with a sword in his helmet telling a story by firelight, anime style"
+      }
+    },
+    {
+      "text": "Did Elbaph forget on its own, or did someone make sure it forgot?",
+      "delivery": "reveal",
+      "fx": "none",
+      "shot": {
+        "search": "Elbaph Adam Tree giants",
+        "fallback": "elderly giant with a sword in his helmet telling a story by firelight, anime style"
+      }
+    }
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Chapter_1198",
+    "https://onepiece.fandom.com/wiki/Chapter_1154",
+    "https://onepiece.fandom.com/wiki/Loki",
+    "https://onepiece.fandom.com/wiki/Chapter_1200"
+  ],
+  "self_check": {
+    "hook": "character named in line 1, claim in under 12 words",
+    "loop": "ends on a genuine open question to the viewer",
+    "facts_verified": true
+  }
+}

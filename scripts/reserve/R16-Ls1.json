@@ -1,0 +1,159 @@
+{
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "related_long": "R16-L",
+  "chapters": [],
+  "thumbnail": null,
+  "id": "R16-Ls1",
+  "topic": "Imu told Loki the giants were subdued 800 years ago by the same hostage method in chapter 1186, fourteen chapters before Lili's letter confirmed it in chapter 1200",
+  "title": "Imu Confessed His Oldest Trick Before Lili's Letter",
+  "description": "Imu admitted how the Great War was won in chapter 1186, long before Robin read Lili's letter in chapter 1200. Here is the line most fans skipped. Did you catch it the first time?",
+  "hashtags": [
+    "#imu",
+    "#onepiece",
+    "#lili",
+    "#anime"
+  ],
+  "tags": [
+    "imu one piece",
+    "lili letter",
+    "one piece 1200",
+    "one piece 1186",
+    "imu loki",
+    "galleila",
+    "great war one piece",
+    "one piece theory",
+    "elbaph arc"
+  ],
+  "hook_text": "HE SAID IT FIRST",
+  "music_mood": "suspense",
+  "comment": "Is Imu proud of the hostage trick, or does he not even see it as cheating? Pick one.",
+  "end_text": "WAS IT ONLY THE GREAT WAR?",
+  "pages": [
+    "Nerona Imu",
+    "Galleila",
+    "Nefertari D. Lili",
+    "Loki"
+  ],
+  "lines": [
+    {
+      "text": "Imu confessed his oldest trick fourteen chapters before Lili's letter did.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Imu Loki Elbaph standoff",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "Chapter 1186. Loki calls the plan to grab Elbaph's children cowardly.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Loki Ragnir Imu Elbaph",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "Imu isn't even offended. He's surprised Loki doesn't know the history.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu surprised Loki",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "He says the giants fell eight hundred years ago to the exact same method.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Imu giants Great War",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "Most fans missed it, because Luffy hits him a moment later.",
+      "delivery": "aside",
+      "fx": "shake",
+      "shot": {
+        "search": "Luffy Gear 5 punches Imu",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "Then in chapter 1200, Robin reads the letter Nefertari D. Lili wrote after the Great War.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Robin Lili letter Owl Library",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "The Alliance was outmatched by the Galleila, the giants who built Noah.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Galleila Douzan Noah",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "So it took their children hostage, and that's how the Galleila fell.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Galleila giant children hostage",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "Lili even warns that if Imu gained eternal life, he'd strike this way first.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Lili warning Imu eternal life",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "So Lili's letter isn't the reveal. It's the second witness.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Lili letter Robin Saul",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "Which leaves a darker question: was the Great War the only time he did it?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Great War First Twenty",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    },
+    {
+      "text": "So tell me: is Imu proud of that trick, or blind to how cheap it is?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Nerona true form",
+        "fallback": "ancient giant shipwrights facing an army of human soldiers, anime style, war banners"
+      }
+    }
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Chapter_1200",
+    "https://onepiece.fandom.com/wiki/Nerona_Imu",
+    "https://onepiece.fandom.com/wiki/Elbaph"
+  ],
+  "self_check": {
+    "hook": "hidden-detail hook naming Imu in line 1",
+    "loop": "ends on a genuine open question to the viewer",
+    "facts_verified": true
+  }
+}

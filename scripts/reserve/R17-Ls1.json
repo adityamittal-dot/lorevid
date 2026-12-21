@@ -1,0 +1,158 @@
+{
+  "id": "R17-Ls1",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "Chopper's Monster Point swipe in chapter 1177 reversed one of Imu's demons without the finishing-type blow that broke the curse in 1176, a second exit from Domi Reversi nobody has explained",
+  "title": "Chopper Undid Imu's Demon Curse With One Swipe",
+  "description": "Chopper reversed one of Imu's Domi Reversi demons in One Piece chapter 1177 without the kind of blow that freed Dorry and Brogy in chapter 1176. Real counter, or a fluke Oda hasn't explained yet?",
+  "hashtags": [
+    "#chopper",
+    "#onepiece",
+    "#imu",
+    "#anime"
+  ],
+  "tags": [
+    "chopper vs imu",
+    "chopper monster point",
+    "domi reversi",
+    "one piece imu",
+    "one piece elbaph",
+    "giant warrior pirates demons",
+    "one piece theory",
+    "one piece 1177",
+    "imu demon curse"
+  ],
+  "hook_text": "THE CURSE HAS AN EXIT",
+  "music_mood": "suspense",
+  "comment": "Is Chopper's swipe a real counter to Imu's demons, or a fluke that Oda will explain away?",
+  "related_long": "R17-L",
+  "end_text": "WHO ACTUALLY STOPS IMU?",
+  "pages": [
+    "Tony Tony Chopper",
+    "Elbaph Arc",
+    "Nerona Imu"
+  ],
+  "lines": [
+    {
+      "text": "Chopper reversed one of Imu's demons with a single swipe.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Chopper Monster Point Elbaph",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "In chapter 1150, Imu's Domi Reversi turns the Giant Warrior Pirates into demons.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Domi Reversi Brogy demon",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "Their crewmates won't hit back, and that's the trap.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Giant Warrior Pirates demons Western Village",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "In chapter 1176, Zoro finds the brutal exit by dodging so Dorry and Brogy hit each other.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Zoro Dorry Brogy demons",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "Their bodies flip back right side up. A blow that would normally end them breaks the deal.",
+      "delivery": "aside",
+      "fx": "none",
+      "shot": {
+        "search": "Dorry Brogy restored normal",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "Chapter 1177. In Monster Point, Chopper takes a single swipe at one demon.",
+      "delivery": "punch",
+      "fx": "shake",
+      "shot": {
+        "search": "Chopper Monster Point swipe giant",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "No finishing blow at all, and the giant turns back to normal. Everyone is stunned.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "giant demon reverts normal Chopper",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "Most people missed this: he didn't beat the giant down. He swiped the demon right out of him.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Chopper Monster Point Elbaph giant",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "And the second demon right beside him? Still a demon.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Giant Warrior Pirates demons Western Village",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "So Imu's curse has a second, gentle exit, and a doctor walked right through it.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Elbaph doctor",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "But a demon is only Imu's tool. Who has ever made Imu himself slip?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Elbaph devil form",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    },
+    {
+      "text": "Because when nobody on Elbaph would swing at their own friends...",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Chopper Elbaph determined",
+        "fallback": "Chopper Monster Point vs giant demon, anime style"
+      }
+    }
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Elbaph_Arc",
+    "https://onepiece.fandom.com/wiki/Nerona_Imu",
+    "https://onepiece.fandom.com/wiki/Tony_Tony_Chopper"
+  ],
+  "self_check": {
+    "hook": "character named in line 1 with the claim",
+    "loop": "last line leads into line 1",
+    "facts_verified": true
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "R18-Ls1",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "Even with her memory wiped by the Abyssal Covenant, Gunko listened to Brook's song New World after meals (Ch. 1144); decades earlier a Binks' Sake recording by a living Brook is what made her want out (Ch. 1202)",
+  "title": "Gunko Kept Playing Brook's Songs Without Knowing Why",
+  "description": "Manmayer Gunko listened to Brook's music on Elbaph without knowing why, chapter 1144, and chapter 1202 shows it wasn't the first time his voice reached her. Was it a coincidence or a planted clue?",
+  "hashtags": [
+    "#gunko",
+    "#brook",
+    "#onepiece"
+  ],
+  "tags": [
+    "manmayer gunko",
+    "gunko brook",
+    "one piece 1202",
+    "brook tone dial",
+    "shuri brook",
+    "binks sake",
+    "one piece theory",
+    "gunko headphones",
+    "abyssal covenant"
+  ],
+  "hook_text": "HER MEMORY WAS WIPED",
+  "music_mood": "emotional",
+  "comment": "Was Gunko's love of Brook's music a buried memory, or just a coincidence Oda used later? Pick one.",
+  "related_long": "R18-L",
+  "end_text": "SAME SONG, OPPOSITE CHOICES",
+  "pages": [
+    "Manmayer Gunko",
+    "Brook",
+    "Binks' Sake"
+  ],
+  "lines": [
+    {
+      "text": "Manmayer Gunko lost every memory of Brook, except his music.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Manmayer Gunko headphones",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "Chapter 1144. Fresh from a meal, Gunko slips on headphones for her favorite track.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Gunko headphones Elbaph meal",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "The track is New World, a Brook original.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Soul King concert",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "She'd only been a fan for two years, since his music spread worldwide.",
+      "delivery": "aside",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Soul King Tone Dial",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "Most viewers missed this: it wasn't her first Brook recording.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shuri Mary Geoise",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "Chapter 1202. Decades earlier, as Princess Shuri in Mary Geoise, she asks for Binks' Sake.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shuri Binks Sake Tone Dial",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "The only copy on the market is by Brook, still alive.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Brook Tone Dial Binks Sake",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "She thought he'd fallen with her kingdom, Esperia, so she cries with joy.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Shuri crying joy",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "Imu notices, and the Abyssal Covenant that follows wipes her memory clean.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Abyssal Covenant Shuri",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "Coincidence? Oda planted those headphones in chapter 1144, before anyone knew who she used to be.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Gunko Shuri name",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "The covenant erased Shuri. It never erased her ear for his voice.",
+      "delivery": "reveal",
+      "fx": "none",
+      "shot": {
+        "search": "Gunko Shuri Brook",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "So why did the song that kept Brook going push her into Imu's covenant?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Shuri Imu",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    },
+    {
+      "text": "Imu's covenant took her name and her whole past, and still...",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Gunko covenant",
+        "fallback": "glowing seashell sound recorder beside headphones in a white marble palace, anime style"
+      }
+    }
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Manmayer_Gunko",
+    "https://onepiece.fandom.com/wiki/Chapter_1202",
+    "https://onepiece.fandom.com/wiki/Dials"
+  ],
+  "self_check": {
+    "hook": "names the character and the claim in line 1",
+    "loop": "ending leads back into line 1 or asks the viewer a real question",
+    "facts_verified": true
+  }
+}

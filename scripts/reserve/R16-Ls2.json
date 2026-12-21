@@ -1,0 +1,168 @@
+{
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "related_long": "R16-L",
+  "chapters": [],
+  "thumbnail": null,
+  "id": "R16-Ls2",
+  "topic": "The Five Elders' Abyssal Covenant (1202) makes their lives Imu's collateral; Saturn lost his in 1125 and was himself the one who delivered Shuri's medicine",
+  "title": "The Gorosei Only Live As Long As Imu Allows",
+  "description": "The Gorosei carry the Abyssal Covenant, and chapter 1202 shows what that really means. Saturn found out in chapter 1125, after he had already delivered the same leash to Shuri. Are the Elders loyal, or just trapped?",
+  "hashtags": [
+    "#gorosei",
+    "#onepiece",
+    "#imu",
+    "#anime"
+  ],
+  "tags": [
+    "gorosei",
+    "five elders one piece",
+    "abyssal covenant",
+    "one piece 1202",
+    "saturn imu",
+    "shuri gunko",
+    "imu one piece",
+    "one piece theory",
+    "one piece 1125"
+  ],
+  "hook_text": "THEIR LIVES ARE ON LOAN",
+  "music_mood": "suspense",
+  "comment": "Are the Five Elders truly loyal to Imu, or just trapped by the covenant? Pick a side.",
+  "end_text": "CAN IMU WIN WITHOUT LEVERAGE?",
+  "pages": [
+    "Five Elders",
+    "Jaygarcia Saturn",
+    "Manmayer Gunko",
+    "Nerona Imu"
+  ],
+  "lines": [
+    {
+      "text": "The Gorosei aren't Imu's partners. They're collateral.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Gorosei Five Elders kneel Imu",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "Chapter 1202 spells out the Abyssal Covenant the Five Elders carry.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Five Elders Abyssal Covenant",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "It ties their lives directly to Imu's own immortal lifespan.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Five Elders throne",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "Their eternity isn't theirs. It's his to lend, and his to take back.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Empty Throne Gorosei",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "Chapter 1125. After Egghead, Imu strips Jaygarcia Saturn of his immortality.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Imu strips Saturn immortality",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "Saturn begs. More than two centuries of service, and Imu won't listen.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Saturn begs Imu",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "Now the detail most people missed in the 1202 flashback.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Saturn Shuri flashback Mary Geoise",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "Imu wanted Princess Shuri, now Gunko, bound to that same covenant, so he sent Saturn with her medicine.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Saturn medicine Shuri",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "That medicine left her near the end, and the covenant became her only way to live.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shuri Abyssal Covenant choice",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "The man delivering the leash was wearing the exact same one.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Saturn Imu covenant leash",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "Every Elder on that council is holding a life that is only on loan.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Five Elders council Mary Geoise",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "And the Elders are only one of the leashes Imu is holding as of chapter 1202.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Imu Elbaph children ship",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    },
+    {
+      "text": "So no matter how terrifying they looked on Egghead...",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Five Elders Egghead beast forms",
+        "fallback": "five robed elders kneeling before a dark throne, anime style, cold light"
+      }
+    }
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Chapter_1202",
+    "https://onepiece.fandom.com/wiki/Five_Elders",
+    "https://onepiece.fandom.com/wiki/Nerona_Imu"
+  ],
+  "self_check": {
+    "hook": "contrarian claim naming the Gorosei in line 1",
+    "loop": "last line leads into line 1",
+    "facts_verified": true
+  }
+}

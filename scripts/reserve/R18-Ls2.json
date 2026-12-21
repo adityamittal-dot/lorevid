@@ -1,0 +1,165 @@
+{
+  "id": "R18-Ls2",
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "topic": "Brook's chapter 462 line that his sword technique came from a kingdom's assault squad was paid off by the Esperia Battle Convoy flashback (Ch. 1183-1186), and Shuri's strike is the crack on his skull",
+  "title": "Brook Dropped The Esperia Clue 700 Chapters Early",
+  "description": "Brook told Ryuma in chapter 462 that his sword technique came from a kingdom's assault squad, and the Esperia flashbacks in chapters 1183 to 1186 paid it off. Did Oda plan it all along?",
+  "hashtags": [
+    "#brook",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "brook esperia kingdom",
+    "brook battle convoy",
+    "brook past one piece",
+    "brook thriller bark",
+    "one piece theory",
+    "brook shuri",
+    "one piece 1186",
+    "brook skull crack"
+  ],
+  "hook_text": "CHAPTER 462 KNEW",
+  "music_mood": "suspense",
+  "comment": "Did Oda plan Brook's Esperia past at Thriller Bark, or build it later around one line? Pick a side.",
+  "related_long": "R18-L",
+  "end_text": "SAME SONG, OPPOSITE CHOICES",
+  "pages": [
+    "Brook",
+    "Esperia Kingdom",
+    "Thriller Bark Arc"
+  ],
+  "lines": [
+    {
+      "text": "Brook dropped the Esperia Kingdom clue over 700 chapters before its flashback.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Brook Esperia Kingdom",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "Chapter 462. Mid-duel with Ryuma, Brook says his sword technique came from a kingdom's assault squad.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Ryuma Thriller Bark duel",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "Not a pirate crew. A kingdom's army.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Brook sword Thriller Bark",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "Fans called it a throwaway line until Elbaph.",
+      "delivery": "aside",
+      "fx": "none",
+      "shot": {
+        "search": "Brook gentleman skeleton",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "Brook was captain of the Esperia Kingdom's Royal Battle Convoy, guarding Princess Shuri.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Battle Convoy captain",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "Chapter 1183. He serves her from the day she's born and teaches her the sword.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook young Shuri",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "By chapter 1185, he says she fights like she can see the future.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shuri sword training Brook",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "The detail most viewers missed is on his skull.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Brook skull close up",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "In chapter 1186, Imu makes her a demon, and she turns his signature thrust on him.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Shuri attacks Brook Esperia",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "The wiki says the scar it left is the crack we've seen since Thriller Bark.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Brook skull crack",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "It wasn't only in his words. It was on his face all along.",
+      "delivery": "reveal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Soul King face",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "That night is where they split. Their shared wish comes later.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Shuri Esperia night",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    },
+    {
+      "text": "Be honest: did Oda plan Esperia at Thriller Bark, or build it around that line later?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Brook Thriller Bark Esperia",
+        "fallback": "royal guard captain with an afro teaching a young princess swordplay in a castle courtyard, anime style"
+      }
+    }
+  ],
+  "chapters": [],
+  "thumbnail": null,
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Thriller_Bark_Arc",
+    "https://onepiece.fandom.com/wiki/Manmayer_Gunko",
+    "https://onepiece.fandom.com/wiki/Brook"
+  ],
+  "self_check": {
+    "hook": "names the character and the claim in line 1",
+    "loop": "ending leads back into line 1 or asks the viewer a real question",
+    "facts_verified": true
+  }
+}
