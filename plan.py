@@ -22,6 +22,8 @@ SCRIPT_DIRS = ["scripts/backlog", "scripts/queue", "scripts/done", "scripts/fail
 SHORT_SERIES_BY_WEEKDAY = {"Tue": "naruto", "Sat": "jjk"}
 # Every 4th long video (counting all longs ever written, in date order) may break from One Piece.
 LONG_OFF_SERIES = ["naruto", "jjk"]
+# From this date every long and Short is One Piece (user decision 2026-12-21); earlier dates keep their old series.
+ONE_PIECE_ONLY_FROM = "2026-12-21"
 
 
 def load_channel(repo_dir=REPO_DIR):
@@ -122,6 +124,8 @@ def day_items(schedule, shorts_per_day, day, long_index):
     for k in range(1, n_long + 1):
         long_index += 1
         series = LONG_OFF_SERIES[(long_index // 4 - 1) % 2] if long_index % 4 == 0 else "onepiece"
+        if date_str >= ONE_PIECE_ONLY_FROM:
+            series = "onepiece"
         lid = long_id(date_str, k)
         item = {"id": lid, "format": "long", "series": series, "publish_date": date_str}
         n_shorts = shorts_per_day
@@ -137,6 +141,8 @@ def day_items(schedule, shorts_per_day, day, long_index):
     # long spill into the following no-long days, so those days need no standalone Shorts of their own.
     if not n_long and "react_days" not in _entry_for(schedule, day):
         series = SHORT_SERIES_BY_WEEKDAY.get(WEEKDAYS[day.weekday()], "onepiece")
+        if date_str >= ONE_PIECE_ONLY_FROM:
+            series = "onepiece"
         items += [{"id": f"{date_str}-m{s}", "format": "short", "series": series, "publish_date": date_str}
                   for s in range(1, shorts_per_day + 1)]
     return items, long_index

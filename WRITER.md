@@ -41,7 +41,7 @@ Date is today in IST (`YYYY-MM-DD`). Each session:
 5. Push to main (section 9).
 6. Finish with `python plan.py status` and report the coverage (days fully covered from tomorrow) in your summary.
 
-`plan.py` already assigns series for you (One Piece mostly; every 4th long video may break from One Piece into a
+**From 2026-12-21 every video is One Piece** (plan.py enforces it; Claude Duet batches follow DUET.md). Before that, `plan.py` assigned series (One Piece mostly; every 4th long video may break from One Piece into a
 Naruto or JJK long, and a Short follows its long's series) — follow what it prints.
 
 ---
