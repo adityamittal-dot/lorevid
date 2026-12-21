@@ -1,0 +1,167 @@
+{
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "related_long": "R34-L",
+  "chapters": [],
+  "thumbnail": null,
+  "end_text": "WHICH DIAL RANKS FIRST",
+  "id": "R34-Ls2",
+  "music_mood": "epic",
+  "topic": "Usopp's Kabuto, revealed when Sogeking burns the World Government flag (Ch. 398), is built around a Breath Dial traded for in Skypiea (Ch. 301) that spins every shot (explained Ch. 465 after being cut off in Ch. 421); it was replaced by the Kuro Kabuto after the time skip",
+  "title": "Usopp's Enies Lobby Flag Shot Ran On A Sky Shell",
+  "description": "Usopp's Kabuto fired the Fire Bird Star that burned the World Government flag at Enies Lobby in chapter 398, and it runs on a Breath Dial from Skypiea, where he traded a rubber band for a pile of dials in chapter 301. He tried to explain it in chapter 421 and only got to finish in chapter 465. So who really declared war: Usopp, or Skypiea?",
+  "hashtags": [
+    "#usopp",
+    "#sogeking",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "usopp kabuto",
+    "sogeking flag",
+    "enies lobby flag",
+    "breath dial",
+    "fire bird star",
+    "one piece dials",
+    "usopp sogeking",
+    "one piece theory"
+  ],
+  "hook_text": "WAR, POWERED BY WIND",
+  "comment": "Was burning the flag Usopp's greatest moment, or does his Water 7 duel with Luffy beat it? Pick one.",
+  "pages": [
+    "Usopp Tactics/Kabuto",
+    "Dials",
+    "Enies Lobby Arc",
+    "Usopp"
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Usopp_Tactics/Kabuto",
+    "https://onepiece.fandom.com/wiki/Enies_Lobby_Arc",
+    "https://onepiece.fandom.com/wiki/Art_of_Weather/Perfect_Clima-Tact"
+  ],
+  "lines": [
+    {
+      "text": "Usopp declared war on the World Government with a Skypiea seashell.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Sogeking Kabuto Fire Bird Star",
+        "fallback": "long-nosed sniper in a golden sun mask aiming a giant slingshot from a tower, anime style"
+      }
+    },
+    {
+      "text": "Chapter 398, Enies Lobby. Luffy tells Usopp, masked as Sogeking, to shoot the flag.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy Sogeking flag Enies Lobby",
+        "fallback": "burning flag atop a tall tower of justice under a dramatic sky, anime style"
+      }
+    },
+    {
+      "text": "Sogeking pulls out his new Kabuto and fires Fire Bird Star.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Sogeking Kabuto reveal",
+        "fallback": "long-nosed sniper in a golden sun mask aiming a giant slingshot from a tower, anime style"
+      }
+    },
+    {
+      "text": "The World Government's flag burns, and the Straw Hats are at war.",
+      "delivery": "punch",
+      "fx": "flash",
+      "shot": {
+        "search": "World Government flag burning",
+        "fallback": "burning flag atop a tall tower of justice under a dramatic sky, anime style"
+      }
+    },
+    {
+      "text": "Back in chapter 301, Usopp traded the Skypieans a rubber band for a pile of dials.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Usopp trades rubber bands Dials",
+        "fallback": "spiral seashell gadget glowing in a pirate's palm on a sky island, anime style"
+      }
+    },
+    {
+      "text": "The Kabuto has a sky shell built right into it, a Breath Dial.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Kabuto Breath Dial",
+        "fallback": "long-nosed sniper in a golden sun mask aiming a giant slingshot from a tower, anime style"
+      }
+    },
+    {
+      "text": "Almost everyone misses this. In chapter 421, Usopp tries to explain it.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Usopp Kabuto explain Zoro Sanji",
+        "fallback": "long-nosed sniper in a golden sun mask aiming a giant slingshot from a tower, anime style"
+      }
+    },
+    {
+      "text": "Sanji cuts him off, so the answer waits until chapter 465.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Usopp Kabuto Thriller Bark",
+        "fallback": "gothic mansion on a foggy island at night, anime style"
+      }
+    },
+    {
+      "text": "The Breath Dial spins every ball the Kabuto fires.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Kabuto Breath Dial shot",
+        "fallback": "long-nosed sniper in a golden sun mask aiming a giant slingshot from a tower, anime style"
+      }
+    },
+    {
+      "text": "So the shot that declared war was spun by wind from the sky.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Fire Bird Star Tower of Justice",
+        "fallback": "burning flag atop a tall tower of justice under a dramatic sky, anime style"
+      }
+    },
+    {
+      "text": "After the time skip, the Kuro Kabuto replaces it, and that shell is gone.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Usopp Kuro Kabuto",
+        "fallback": "long-nosed sniper in a golden sun mask aiming a giant slingshot from a tower, anime style"
+      }
+    },
+    {
+      "text": "Usopp outgrew his dial. So why did the weakest dial never get replaced?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Tone Dial Skypiea",
+        "fallback": "spiral seashell gadget glowing in a pirate's palm on a sky island, anime style"
+      }
+    },
+    {
+      "text": "Tell me: who declared war at Enies Lobby, Usopp, or the sky island behind his shot?",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Sogeking Enies Lobby Straw Hats",
+        "fallback": "burning flag atop a tall tower of justice under a dramatic sky, anime style"
+      }
+    }
+  ],
+  "self_check": {
+    "hook": "line 1 names Usopp and the claim (he declared war with a Skypiea seashell)",
+    "loop": "ends on a genuine open question to the viewer (who really declared war, Usopp or the sky island)",
+    "facts_verified": true
+  }
+}

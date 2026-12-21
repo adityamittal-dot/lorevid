@@ -1,0 +1,162 @@
+{
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "related_long": "R36-L",
+  "chapters": [],
+  "thumbnail": null,
+  "end_text": "WHY EVERY VILLAGE BURNS",
+  "id": "R36-Ls1",
+  "topic": "Haugen, the Elbaph village Ripley mentions once in chapter 1141 (lightning fire that couldn't be put out, branch cut off to save Treasure Tree Adam), set up lightning as the tree's danger 59 chapters before Nika's deflected bolt wipes out a village in chapter 1200 (with Loki's lightning lighting the Sun World in 1142 in between)",
+  "title": "Nika's Lightning Was Set Up By A Town Called Haugen",
+  "description": "Nika's lightning bolt wipes out a village in One Piece chapter 1200, and 59 chapters earlier, in chapter 1141, Ripley tells the story of Haugen, the Elbaph village lightning took and the giants had to cut loose. World-building, or Oda's warning shot?",
+  "hashtags": [
+    "#nika",
+    "#elbaph",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "nika lightning",
+    "haugen one piece",
+    "elbaph",
+    "one piece 1200",
+    "treasure tree adam",
+    "ripley one piece",
+    "one piece chapter 1141",
+    "loki ragnir",
+    "one piece theory",
+    "elbaph arc"
+  ],
+  "hook_text": "ONE TOWN, ONE MENTION",
+  "music_mood": "suspense",
+  "comment": "Was Haugen just world-building, or Oda's warning about Nika's lightning? Pick one.",
+  "pages": [
+    "Sun World",
+    "Treasure Tree Adam",
+    "Loki",
+    "Elbaph Arc"
+  ],
+  "lines": [
+    {
+      "text": "Nika's lightning in chapter 1200 was set up by one forgotten town.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Nika lightning bolt Elbaph village",
+        "fallback": "glowing white figure with flame-like hair holding a lightning bolt above a giant tree, anime style"
+      }
+    },
+    {
+      "text": "Its name is Haugen, and as far as I can find, it's mentioned once, in chapter 1141.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Ripley Walrus School teacher Elbaph",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "Elbaph's villages sit on the branches of Treasure Tree Adam.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Treasure Tree Adam Sun World villages",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "That wood is the strongest in the world, but its old branches burn.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Treasure Tree Adam branches Elbaph",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "One day lightning hit Haugen, and the fire couldn't be put out.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Haugen lightning fire Elbaph",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "So the giants cut off the whole branch to save the rest of the tree.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Elbaph giants branch cut fire",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "One chapter later, in 1142, Loki swings Ragnir into Adam and lightning sets the Sun World alight.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Loki Ragnir lightning Sun World fire",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "In chapter 1199, Nika, now steering Luffy's body, holds a bolt of lightning.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Nika Luffy lightning bolt flame shield",
+        "fallback": "glowing white figure with flame-like hair holding a lightning bolt above a giant tree, anime style"
+      }
+    },
+    {
+      "text": "In 1200, Sanji kicks him off target, and the bolt levels a whole village.",
+      "delivery": "punch",
+      "fx": "flash",
+      "shot": {
+        "search": "Sanji kicks Nika lightning village",
+        "fallback": "glowing white figure with flame-like hair holding a lightning bolt above a giant tree, anime style"
+      }
+    },
+    {
+      "text": "Oda showed us what lightning does to a village on that tree, 59 chapters early.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Haugen Elbaph village lightning",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "Haugen was one village. The real question is why every other one has caught fire too.",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Elbaph villages fire Sun World",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    },
+    {
+      "text": "Was Haugen just world-building, or Oda's warning shot? Tell me which.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Ripley Elbaph Treasure Tree Adam",
+        "fallback": "giant tree branch village engulfed in orange flames at night, giants watching, anime style"
+      }
+    }
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Sun_World",
+    "https://onepiece.fandom.com/wiki/Treasure_Tree_Adam",
+    "https://onepiece.fandom.com/wiki/Chapter_1200",
+    "https://onepiece.fandom.com/wiki/Loki",
+    "https://onepiece.fandom.com/wiki/Chapter_1199"
+  ],
+  "self_check": {
+    "hook": "line 1 names Nika and the claim (his chapter 1200 bolt was set up by a forgotten town)",
+    "loop": "ends on a genuine open question to the viewer after the reveal and a bridge to the long's open question (why every village has burned); Ls2 uses the loop",
+    "facts_verified": true
+  }
+}

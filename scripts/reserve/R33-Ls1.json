@@ -1,0 +1,163 @@
+{
+ "format": "short",
+ "series": "onepiece",
+ "wiki": "onepiece.fandom.com",
+ "related_long": "R33-L",
+ "chapters": [],
+ "thumbnail": null,
+ "end_text": "WHO REALLY PASSES LOKI",
+ "id": "R33-Ls1",
+ "topic": "Shepherd Sommers survived Luffy's Dawn Thor Rifle and Loki's dragon crush in chapter 1175 and was reforming by 1179, but Zoro's at-will Supreme King Haki in chapter 1194 stopped his hand regrowing and sent him fleeing in 1195: control beat size on an immortal",
+ "title": "Shepherd Sommers Survived A Dragon, Then Ran From One Sword",
+ "description": "Shepherd Sommers took a Gear 5 punch and Loki's dragon claw in One Piece chapter 1175 and pulled himself back together. Then Zoro's Supreme King Haki in chapter 1194 made one cut stick. Size or control, which matters more?",
+ "hashtags": [
+  "#sommers",
+  "#zoro",
+  "#loki",
+  "#onepiece",
+  "#anime"
+ ],
+ "tags": [
+  "shepherd sommers",
+  "zoro vs sommers",
+  "zoro supreme king haki",
+  "loki nidhoggr",
+  "one piece 1194",
+  "one piece 1195",
+  "knights of god",
+  "sommers immortality",
+  "one piece elbaph",
+  "one piece theory"
+ ],
+ "hook_text": "A DRAGON WASN'T ENOUGH",
+ "music_mood": "hype",
+ "comment": "Against an immortal Knight of God, what counts more: Loki's size or Zoro's control? Pick one.",
+ "pages": [
+  "Shepherd Sommers",
+  "Roronoa Zoro",
+  "Loki",
+  "Elbaph Arc"
+ ],
+ "lines": [
+  {
+   "text": "Shepherd Sommers survived Loki's dragon. Zoro's sword sent him running.",
+   "delivery": "punch",
+   "fx": "zoom",
+   "shot": {
+    "search": "Shepherd Sommers Zoro sword",
+    "fallback": "armored knight with thorn vines fleeing across a giant tree branch, anime style"
+   }
+  },
+  {
+   "text": "Chapter 1175. Luffy's Dawn Thor Rifle blasts that Knight of God apart.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Luffy Dawn Thor Rifle Sommers",
+    "fallback": "colossal dragon with a claw raised over a snowy giant tree village, anime style"
+   }
+  },
+  {
+   "text": "Then Loki, as the largest dragon in the world, crushes him under one claw.",
+   "delivery": "punch",
+   "fx": "shake",
+   "shot": {
+    "search": "Loki Nidhoggr crushes Sommers",
+    "fallback": "colossal dragon with a claw raised over a snowy giant tree village, anime style"
+   }
+  },
+  {
+   "text": "Most fans stop the story there. But by chapter 1179, Sommers is pulling himself back together.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Sommers reforming Gerd",
+    "fallback": "armored knight with thorn vines fleeing across a giant tree branch, anime style"
+   }
+  },
+  {
+   "text": "Now chapter 1194. Zoro cuts off Sommers' hand, and it snaps right back.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro cuts Sommers hand",
+    "fallback": "green-haired swordsman with three swords and black lightning, anime style"
+   }
+  },
+  {
+   "text": "Sommers mocks him. He says Zoro doesn't have the qualities of a king.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Sommers mocking Zoro",
+    "fallback": "armored knight with thorn vines fleeing across a giant tree branch, anime style"
+   }
+  },
+  {
+   "text": "Zoro ties on his bandana and coats his swords in Supreme King Haki, on purpose.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro bandana Supreme King Haki",
+    "fallback": "green-haired swordsman with three swords and black lightning, anime style"
+   }
+  },
+  {
+   "text": "The next time the hand comes off, it never grows back.",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Sommers terrified hand",
+    "fallback": "armored knight with thorn vines fleeing across a giant tree branch, anime style"
+   }
+  },
+  {
+   "text": "A Gear 5 punch and a dragon couldn't make a wound stick. One controlled cut did.",
+   "delivery": "reveal",
+   "fx": "zoom",
+   "shot": {
+    "search": "Zoro Supreme King Haki black lightning",
+    "fallback": "green-haired swordsman with three swords and black lightning, anime style"
+   }
+  },
+  {
+   "text": "In chapter 1195, the Knight of God runs, begging Zoro to stay away.",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Sommers fleeing Zoro branch",
+    "fallback": "armored knight with thorn vines fleeing across a giant tree branch, anime style"
+   }
+  },
+  {
+   "text": "So is Loki still a level above Zoro, or did that one cut close the gap?",
+   "delivery": "normal",
+   "fx": "none",
+   "shot": {
+    "search": "Loki Ragnir Elbaph",
+    "fallback": "colossal dragon with a claw raised over a snowy giant tree village, anime style"
+   }
+  },
+  {
+   "text": "Against an immortal, what matters more to you: size, or control?",
+   "delivery": "slow",
+   "fx": "none",
+   "shot": {
+    "search": "Zoro Loki Elbaph",
+    "fallback": "green-haired swordsman with three swords and black lightning, anime style"
+   }
+  }
+ ],
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Chapter_1175",
+  "https://onepiece.fandom.com/wiki/Chapter_1194",
+  "https://onepiece.fandom.com/wiki/Chapter_1195",
+  "https://onepiece.fandom.com/wiki/Shepherd_Sommers",
+  "https://onepiece.fandom.com/wiki/Loki"
+ ],
+ "self_check": {
+  "hook": "line 1 names Sommers and the contrast (survived the dragon, fled the sword)",
+  "loop": "genuine open question to the viewer (size or control) after the bridge to the long's question (is Loki still above Zoro)",
+  "facts_verified": true
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "format": "short",
+  "series": "onepiece",
+  "wiki": "onepiece.fandom.com",
+  "related_long": "R34-L",
+  "chapters": [],
+  "thumbnail": null,
+  "end_text": "WHICH DIAL RANKS FIRST",
+  "id": "R34-Ls1",
+  "music_mood": "hype",
+  "topic": "The Jet Dial waver Luffy salvaged from the St. Briss (Ch. 220), dismissed by Usopp as 200 years old (Ch. 240), restored by Pagaya with an extinct Jet Dial (Ch. 265), carried him up Giant Jack to Enel (Ch. 296), while Enel's own Ark ran on 200 Jet Dials after Sanji sabotaged its engines (Ch. 284-285)",
+  "title": "Nami's Old Waver Is Why Luffy Reached Enel",
+  "description": "Nami's waver in One Piece: Luffy dragged it out of the St. Briss shipwreck in chapter 220, before the crew ever reached Skypiea, and it runs on a Jet Dial thought extinct for centuries. In chapter 296 that same boat carries him up Giant Jack to Enel, whose Ark is flying on two hundred Jet Dials. Did Skypiea's finale hinge on a shell?",
+  "hashtags": [
+    "#nami",
+    "#luffy",
+    "#onepiece",
+    "#anime"
+  ],
+  "tags": [
+    "nami waver",
+    "jet dial",
+    "shiro mokuba",
+    "luffy vs enel",
+    "skypiea arc",
+    "ark maxim",
+    "one piece dials",
+    "one piece theory"
+  ],
+  "hook_text": "FOUND BEFORE THE SKY",
+  "comment": "Who did more to beat Enel: Nami steering the waver, or Sanji sabotaging the Ark? Pick one.",
+  "pages": [
+    "Shiro Mokuba I",
+    "Dials",
+    "Ark Maxim",
+    "Skypiea Arc"
+  ],
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Shiro_Mokuba_I",
+    "https://onepiece.fandom.com/wiki/Dials",
+    "https://onepiece.fandom.com/wiki/Enel"
+  ],
+  "lines": [
+    {
+      "text": "Luffy found his ride to Enel before he ever reached the sky.",
+      "delivery": "punch",
+      "fx": "zoom",
+      "shot": {
+        "search": "Luffy finds Waver St. Briss",
+        "fallback": "ancient galleon falling from the sky into the ocean beside a small pirate ship, anime style"
+      }
+    },
+    {
+      "text": "Chapter 220. The St. Briss falls out of the clouds beside the Going Merry.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "St. Briss falls Going Merry",
+        "fallback": "ancient galleon falling from the sky into the ocean beside a small pirate ship, anime style"
+      }
+    },
+    {
+      "text": "It's been missing for two centuries, and Luffy drags an old boat out.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy St. Briss wreck waver",
+        "fallback": "ancient galleon falling from the sky into the ocean beside a small pirate ship, anime style"
+      }
+    },
+    {
+      "text": "In chapter 240, Usopp writes it off as too old to work.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Usopp Conis waver 200 years old",
+        "fallback": "small jet-ski style boat speeding over white clouds carrying two pirates, anime style"
+      }
+    },
+    {
+      "text": "In chapter 265, Pagaya points out the shell inside the restored waver, a Jet Dial.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Pagaya Nami restored Waver",
+        "fallback": "small jet-ski style boat speeding over white clouds carrying two pirates, anime style"
+      }
+    },
+    {
+      "text": "Jet Dials have been thought extinct for centuries.",
+      "delivery": "punch",
+      "fx": "none",
+      "shot": {
+        "search": "Jet Dial Waver Nami",
+        "fallback": "small jet-ski style boat speeding over white clouds carrying two pirates, anime style"
+      }
+    },
+    {
+      "text": "Most fans miss this. Enel's escape runs on the same kind of shell.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Enel Ark Maxim Jet Dials",
+        "fallback": "golden flying ark ship trailing thunderclouds high in the sky, anime style"
+      }
+    },
+    {
+      "text": "In chapter 284, Sanji sabotages the engines of the Ark Maxim.",
+      "delivery": "normal",
+      "fx": "shake",
+      "shot": {
+        "search": "Sanji sabotages Ark Maxim",
+        "fallback": "golden flying ark ship trailing thunderclouds high in the sky, anime style"
+      }
+    },
+    {
+      "text": "Chapter 285. Enel switches to two hundred Jet Dials from Birka, his home island.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Enel Birka Jet Dials backup",
+        "fallback": "golden flying ark ship trailing thunderclouds high in the sky, anime style"
+      }
+    },
+    {
+      "text": "In chapter 296, Nami guns that waver up Giant Jack, the falling beanstalk.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Nami Luffy Waver Giant Jack",
+        "fallback": "enormous beanstalk toppling through the clouds at sunset, anime style"
+      }
+    },
+    {
+      "text": "Luffy rides behind her with a golden ball stuck to his arm.",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Luffy golden ball Waver Enel",
+        "fallback": "small jet-ski style boat speeding over white clouds carrying two pirates, anime style"
+      }
+    },
+    {
+      "text": "A shipwreck shell carried Luffy all the way up to the god.",
+      "delivery": "reveal",
+      "fx": "zoom",
+      "shot": {
+        "search": "Luffy Enel Golden Bell",
+        "fallback": "small jet-ski style boat speeding over white clouds carrying two pirates, anime style"
+      }
+    },
+    {
+      "text": "If that shell only ranks second among dials, what beats it?",
+      "delivery": "normal",
+      "fx": "none",
+      "shot": {
+        "search": "Shiro Mokuba I Thousand Sunny",
+        "fallback": "small jet-ski style boat speeding over white clouds carrying two pirates, anime style"
+      }
+    },
+    {
+      "text": "Because before Skypiea even started...",
+      "delivery": "slow",
+      "fx": "none",
+      "shot": {
+        "search": "Going Merry Jaya Luffy",
+        "fallback": "ancient galleon falling from the sky into the ocean beside a small pirate ship, anime style"
+      }
+    }
+  ],
+  "self_check": {
+    "hook": "line 1 names Luffy and the claim (he found the ride that beat Enel before reaching the sky)",
+    "loop": "last line leads back into line 1 (Because before Skypiea even started, Luffy found the ride that beat Enel...)",
+    "facts_verified": true
+  }
+}
