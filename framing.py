@@ -36,6 +36,39 @@ def crop_box(im, aspect=9 / 16):
     return (x0, y0, x0 + bw, y0 + bh)
 
 
+def alt_box(im, aspect, variant, frac=0.58):
+    """A detail window for a recut of the same picture: the `variant`-th most detailed aspect-shaped region at
+    `frac` of the full crop (1 = best, 2 = the next one that barely overlaps it, ...). A line short of pictures
+    cuts between these (a face, then the hands, then the weapon) instead of holding one frame."""
+    e, s = _energy(im)
+    h, w = e.shape
+    wh = max(4, int(min(h, w / aspect) * frac))
+    ww = max(4, min(w, int(round(wh * aspect))))
+    ii = np.pad(e, ((1, 0), (1, 0))).cumsum(0).cumsum(1)
+    sums = ii[wh:, ww:] - ii[:-wh, ww:] - ii[wh:, :-ww] + ii[:-wh, :-ww]
+    picks = []
+    flat = np.argsort(sums, axis=None)[::-1]
+    for idx in flat:
+        y, x = np.unravel_index(int(idx), sums.shape)
+        ok = True
+        for py, px in picks:
+            ix = max(0, min(x, px) + ww - max(x, px))
+            iy = max(0, min(y, py) + wh - max(y, py))
+            if ix * iy > 0.35 * ww * wh:
+                ok = False
+                break
+        if ok:
+            picks.append((y, x))
+            if len(picks) >= 4:
+                break
+    if not picks:
+        return crop_box(im, aspect)
+    y, x = picks[(max(1, int(variant)) - 1) % len(picks)]
+    bw, bh = int(ww / s), int(wh / s)
+    x0, y0 = min(int(x / s), im.width - bw), min(int(y / s), im.height - bh)
+    return (max(0, x0), max(0, y0), max(0, x0) + bw, max(0, y0) + bh)
+
+
 def hook_score(im):
     """How well a picture works as the first frame: colourful (Hasler-Suesstrunk) and with a lot of skin
     (a face filling the crop), measured inside the 9:16 crop the Short will actually show."""

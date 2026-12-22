@@ -435,12 +435,8 @@ def render_beat(img, frames, out, k, fx="none", tight=False, fmt="short", card=N
         layers = [layer]
     elif kind in ("cover", "parallax"):
         pil = Image.fromarray(cv2.cvtColor(src, cv2.COLOR_BGR2RGB))
-        box = framing.crop_box(pil, aspect=vw / vh)
-        if tight:
-            x0, y0, x1, y1 = box
-            bw, bh = (x1 - x0) * 0.7, (y1 - y0) * 0.7
-            cx, cy = (x0 + x1) / 2, y0 + (y1 - y0) * 0.42
-            box = (cx - bw / 2, max(y0, cy - bh / 2), cx + bw / 2, max(y0, cy - bh / 2) + bh)
+        # tight = n-th recut of a picture already shown: a different detailed region, never the same frame again
+        box = framing.alt_box(pil, vw / vh, int(tight)) if tight else framing.crop_box(pil, aspect=vw / vh)
         up = max(1.0, min(3.0, vw * 1.25 / max(1, box[2] - box[0])))
         big = _upscale_for(src, int(src.shape[1] * up)) if up > 1.01 else src
         sc = big.shape[1] / src.shape[1]

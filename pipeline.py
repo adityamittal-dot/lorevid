@@ -119,7 +119,7 @@ def append_studio_todo(line: str, data_dir: str = "data") -> None:
 # (Facadify, Strawhatists: 140k-230k views) cut every ~1.2-1.5 s. Long beats run a little longer so manga pages
 # can be read.
 BEAT = {"short": 1.0, "long": 1.7}
-MAX_BEATS = {"short": 4, "long": 3}
+MAX_BEATS = {"short": 5, "long": 4}       # long lines (6-7 s) still cut every ~1.7 s; recuts fill missing pictures
 PAUSE_SCALE = {"short": 1.0, "long": 1.0}   # line ends are trimmed now (tts.py), so long needs no extra squeeze
 
 
@@ -262,9 +262,15 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
             print(f"  line {i}: " + " | ".join(t[5:] for t in used_log[len(seen_log):]), flush=True)
             seen_log[:] = used_log
         last_img = imgs[-1]
-        tight = [False] * len(imgs)
-        if len(imgs) < n:                                  # not enough matching pictures: punch in on the last one
-            imgs, tight = imgs + [imgs[-1]], tight + [True]
+        tight = [0] * len(imgs)
+        if len(imgs) < n:
+            # not enough matching pictures: recut the ones we have to different detailed regions (face, hands,
+            # weapon), alternating pictures so no shot sits for 3+ seconds and no frame repeats
+            base, seen = list(imgs), {}
+            while len(imgs) < n:
+                img = base[(len(imgs) - len(base)) % len(base)]
+                seen[img] = seen.get(img, 0) + 1
+                imgs, tight = imgs + [img], tight + [seen[img]]
         eligible = False
         if i in hero_plan and os.path.exists(imgs[0] + ".src"):
             with open(imgs[0] + ".src") as f:            # rule 1: the clip must animate exactly this line's still
@@ -280,12 +286,12 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
         if hero_mp4:                                   # one animated beat of up to HERO_MAX_SECS, then the line goes on
             h = min(seg, herofx.HERO_MAX_SECS)
             if seg - h < 0.8:
-                cuts, imgs, tight = [0.0, seg], imgs[:1], [False]
+                cuts, imgs, tight = [0.0, seg], imgs[:1], [0]
             else:
                 starts = [w[0] for w in line_words_rel[i] if 3.0 <= w[0] <= h]
                 h = max(starts) if starts else h
                 cuts = [0.0, h, seg]
-                imgs, tight = ([imgs[0], imgs[1]], [False, False]) if len(imgs) > 1 else ([imgs[0], imgs[0]], [False, True])
+                imgs, tight = ([imgs[0], imgs[1]], [0, tight[1]]) if len(imgs) > 1 else ([imgs[0], imgs[0]], [0, 1])
         else:
             cuts = beat_cuts(seg, line_words_rel[i], len(imgs))
         for b in range(len(cuts) - 1):

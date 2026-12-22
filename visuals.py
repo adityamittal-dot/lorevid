@@ -20,6 +20,42 @@ BAD = re.compile(r"logo|icon|merch|bloks|figure|diorama|toy|card|sticker|funko|s
                  r"unlimited adventure|unlimited cruise|grand adventure|gear spirit|grand battle|pirate's carnival|"
                  r"kaizoku musou|memorial museum|\bcollab|onepi no mi|collection|pop!|& tee|\btee\b|"
                  r"merchandise|\bmug\b|\bcake\b|\bcafe\b|restaurant|\bstore\b|\bshop\b|\bpromo", re.I)
+# The wiki tags every file. Figurines, merchandise, video-game renders and live-action stills are tagged even when
+# their names look harmless ("Super Modeling Soul Straw Hat Pirates.png"), so the category is the reliable filter.
+BAD_CATS = re.compile(r"merchandis|figurine|figure images|in-game|video game|game images|\bgame\b|unlimited cruise|"
+                      r"unlimited world|pirate warriors|burning blood|world seeker|odyssey|bounty rush|treasure cruise|"
+                      r"grand battle|thousand storm|card game|trading card|\bcards?\b|live[- ]action|netflix|\btoys?\b|"
+                      r"plush|collaboration|advertis|commercial|product|cosplay|real[- ]world|photograph|"
+                      r"stage play|musical|theme park|event images|attraction", re.I)
+# Story stills (episode screenshots, plot panels) are what the top channels cut between: a small preference.
+GOOD_CATS = re.compile(r"episode images|episode special|plot images|copyrighted screenshots|usage images|"
+                       r"action images|relationship images|color spread|movie images|film images|chapter images", re.I)
+_CATS = {}
+
+
+def categories(wiki, titles):
+    """{file title: [category names]}, batched 50 per request and cached for the whole run."""
+    todo = [t for t in dict.fromkeys(titles) if t not in _CATS]
+    for i in range(0, len(todo), 50):
+        chunk = todo[i:i + 50]
+        cont = {}
+        for _ in range(6):
+            r = _api(wiki, action="query", titles="|".join(chunk), prop="categories", cllimit="max", **cont)
+            for p in r.get("query", {}).get("pages", {}).values():
+                _CATS.setdefault(p.get("title", ""), []).extend(c["title"][9:] for c in p.get("categories", []))
+            cont = r.get("continue", {})
+            if not cont:
+                break
+        for t in chunk:
+            _CATS.setdefault(t, [])
+    return {t: _CATS.get(t, []) for t in titles}
+
+
+def merch(wiki, title):
+    """True for figurine / merchandise / game / live-action files (by wiki category)."""
+    return any(BAD_CATS.search(c) for c in categories(wiki, [title])[title])
+
+
 EXTS = (".png", ".jpg", ".jpeg", ".webp")
 ANIME_STYLE = ("anime key visual, cel shaded, dramatic lighting, detailed background, cinematic composition, "
                "no text, no watermark")
@@ -127,6 +163,25 @@ DULL = re.compile(r"infobox|portrait|concept art|color scheme|colour scheme|outf
                   r"\bchapter \d+\.|\bepisode \d+\.|wanted poster|eyecatcher|\bmap\b|signature|avatar|title card", re.I)
 
 
+NAME_STOP = {"The", "A", "An", "And", "But", "So", "If", "In", "On", "At", "Of", "To", "For", "With", "That", "This",
+             "These", "Those", "His", "Her", "Their", "Its", "It", "He", "She", "They", "We", "You", "I", "One", "Two",
+             "Three", "Chapter", "Episode", "Volume", "Oda", "Now", "Then", "When", "Why", "What", "Who", "How",
+             "Every", "All", "No", "Not", "Number", "Here", "There", "Even", "Only", "Just", "Still", "Yes"}
+
+
+def entities(text):
+    """Proper names in a narration line ("Dorry", "Brogy", "Gunko", "Imu"), most specific first."""
+    words = re.findall(r"[A-Z][a-zA-Z.'-]+(?:\s+(?:D\.\s+)?[A-Z][a-zA-Z'-]+)*", text or "")
+    out = []
+    for w in words:
+        w = re.sub(r"'s$", "", w).strip(". ")
+        parts = [p for p in w.split() if p not in NAME_STOP]
+        name = " ".join(parts)
+        if len(name) > 2 and name not in out:
+            out.append(name)
+    return sorted(out, key=lambda n: -len(n))
+
+
 def _tokens(s):
     words = re.findall(r"[a-z0-9]+", s.lower().replace("'s ", " ").replace("’s ", " "))
     return {w[:-1] if len(w) > 4 and w.endswith("s") else w for w in words if w not in STOP and len(w) > 1}
@@ -142,27 +197,44 @@ def rank(wiki, shot, text, pool):
     subject = {first[0][:-1] if len(first[0]) > 4 and first[0].endswith("s") else first[0]} - STOP if first else set()
     cands = dict(pool)
     hits = {}
-    if wiki and shot.get("search"):
-        titles = search(wiki, shot["search"])
-        infos = info(wiki, titles)
+    queries = [(shot["search"], 3.0)] if shot.get("search") else []
+    # the characters named in the line are on-topic too: their pictures keep the cuts coming when the shot's own
+    # search is thin (57 of 150 lines of a long got a single picture before this)
+    ents = entities(text)[:2]
+    ent_toks = [_tokens(e) for e in ents]
+    for ent in ents:
+        if not shot.get("search") or ent.lower() not in shot["search"].lower():
+            queries.append((ent, 2.0))
+    for q, top in queries if wiki else []:
+        titles = search(wiki, q)
+        infos = {}
+        for k in range(0, len(titles), 30):
+            infos.update(info(wiki, titles[k:k + 30]))
         for n, t in enumerate(titles):
             if t in infos and acceptable(t, infos[t]):
                 cands[t] = infos[t]
-                hits[t] = max(1.0, 3.0 - n * 0.1)
+                hits[t] = max(hits.get(t, 0), max(top / 3, top - n * 0.1))
+    cats = categories(wiki, list(cands)) if wiki else {}
     out = []
     for t, i in cands.items():
+        if any(BAD_CATS.search(c) for c in cats.get(t, [])):
+            continue
         name = _tokens(t.rsplit(".", 1)[0])
         matched = len((want | said) & name)
         s = 3 * len(want & name) + len(said & name) + hits.get(t, 0) + (1 if t in pool else 0)
         if DULL.search(t):
             s -= 2
+        if any(GOOD_CATS.search(c) for c in cats.get(t, [])):
+            s += 0.75
         if "-" in t or len(name) <= 1:                   # "Becoming a Hero - Zoro": songs/products; "Sukuna.png": a bare render
             s -= 1.5
         if subject and not subject & name:               # search starts with its subject: "Zoro ..." must show Zoro,
             s -= 3                                       # not "Douglas Bullet Using Supreme King Haki"
             matched = min(matched, 1)
+        # a picture of the character the line names is on-topic (that is what the top channels cut to)
+        named = any(et and et <= name for et in ent_toks)
         if s > 0:
-            out.append((s, t, i, matched >= 2 or (t in pool and matched >= 1)))
+            out.append((s, t, i, matched >= 2 or (t in pool and matched >= 1) or (named and matched >= 1)))
     out.sort(key=lambda x: -x[0])
     return out
 
@@ -183,7 +255,7 @@ def pick(shot, text, wiki, pool, used, n, out_paths):
     Beat 1: the writer's exact file, else the best-ranked wiki file. Later beats need a real match (a search word
     in the file name), so a line only cuts to a new picture when that picture is about the line."""
     got, mine = [], set()
-    if wiki and shot.get("image"):
+    if wiki and shot.get("image") and not merch(wiki, _title(shot["image"])):
         t = _title(shot["image"])
         i = info(wiki, [t]).get(t)
         if i and i.get("width", 0) >= 300 and _download(i["url"], out_paths[0]):
