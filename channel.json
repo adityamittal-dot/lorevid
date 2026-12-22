@@ -383,5 +383,12 @@
       "Domain Expansion",
       "Black Flash"
     ]
-  }
+  },
+  "hero_test": [
+    "2026-12-25-L",
+    "2026-12-25-Ls1",
+    "2026-12-25-Ls2",
+    "2026-12-27-Ls1"
+  ],
+  "hero_max_usd": 1.0
 }

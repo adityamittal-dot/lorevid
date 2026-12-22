@@ -536,6 +536,22 @@ So your job is the words:
 
 ---
 
+### Footage rules (monetization safety, 2026-12-22): never risk a "not your content" / reused-content review
+The goal is YPP, so nothing goes in a video that a reviewer or Content ID could read as someone else's content.
+- **Pictures come only from the wiki pipeline** (fandom stills and manga pages, chosen at render time, credited in
+  the description). Never point `shot.image` or sources at anything else.
+- **No anime episode footage, ever**: no clips ripped from streams, Crunchyroll/Netflix, official YouTube uploads or
+  trailers. Toei Content ID claims hand the revenue to Toei and put the channel at the back of the YPP queue.
+- **No other creators' work**: no reposting fan animations, AI "chapter adaptations" (FOTACHU-style), AMVs, edits or
+  thumbnails, even credited.
+- **No narration-free stretches**: every second of the video sits under our voice and our edit. No montage of stills
+  or clips with only music.
+- **AI motion (herofx.py, test only)**: only animates the same wiki colour still already on that line, never manga
+  pages, never invented scenes; at most 15% of runtime, 5 s per clip, 3+ lines apart; videos that use it are
+  uploaded with the synthetic-media disclosure. On only for ids in channel.json `hero_test` or `"hero": true`.
+- The renderer's motion (camera moves, parallax cut-outs, manga panel tours, speed lines, impact frames, cards) is
+  our own edit of those stills; that is the "your own spin" YouTube's reused-content policy asks for.
+
 ## 8. Evidence Notes & Self-Review
 
 Write `notes/<id>.md` for each script with these required sections:

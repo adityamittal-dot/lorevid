@@ -84,6 +84,8 @@ def _download(url, out):
                     im = bg
                 im.convert("RGB").save(out, "JPEG", quality=92)
                 if os.path.getsize(out) > 5000:
+                    with open(out + ".src", "w") as f:       # where the still came from (herofx animates by URL)
+                        f.write(url)
                     return True
         except Exception as e:
             print(f"  download failed ({e})", flush=True)
@@ -231,11 +233,14 @@ def pick_hook(shot, text, wiki, pool, used, out_path, tries=4):
     scored.sort(key=lambda x: -x[0])
     _, t, tmp = scored[0]
     os.replace(tmp, out_path)
+    if os.path.exists(tmp + ".src"):
+        os.replace(tmp + ".src", out_path + ".src")
     for _, _, other in scored[1:]:
-        try:
-            os.remove(other)
-        except OSError:
-            pass
+        for f in (other, other + ".src"):
+            try:
+                os.remove(f)
+            except OSError:
+                pass
     used[t] = used.get(t, 0) + 1
     return t
 

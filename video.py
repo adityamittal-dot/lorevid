@@ -91,7 +91,31 @@ def _title_filter(title, n, fade_in, fade_out):
             f"shadowx=3:shadowy=3:shadowcolor=black@0.8:alpha='{a_in}*{a_out}':x=(w-text_w)/2:y=h*0.75")
 
 
-def beat_clip(img, frames, out, k, fx="none", tight=False, fmt="short", card=None, title=None, subs=None):
+def beat_clip(img, frames, out, k, fx="none", tight=False, fmt="short", card=None, title=None, subs=None,
+              entry=None, hero=None, mask=None, seed=0):
+    """One beat, drawn by motion.py (sub-pixel eased camera, parallax cut-outs, manga page tours, impact fx,
+    animated cards, AI hero clips). Falls back to the ffmpeg zoompan renderer if OpenCV is missing or the
+    frame renderer fails, so a render never dies on the new code path."""
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+    post = ""
+    if fmt == "long":
+        post += ",vignette=angle=PI/5"
+    if title and os.path.exists(FONT):
+        post += _title_filter(title[0], max(2, int(frames)), title[1], title[2])
+    if subs and subs[0] and os.path.exists(subs[0]):
+        post += (f",setpts=PTS+{subs[1]:.3f}/TB,subtitles=filename='{_esc(subs[0])}':fontsdir='{_esc(FONTS_DIR)}',"
+                 f"setpts=PTS-STARTPTS")
+    try:
+        import motion
+        motion.render_beat(img, frames, out, k, fx=fx, tight=tight, fmt=fmt, card=card, post=post, entry=entry,
+                           hero=hero, mask=mask, seed=seed)
+        return
+    except Exception as e:
+        print(f"  motion renderer failed on {os.path.basename(out)} ({str(e)[:300]}); using zoompan", flush=True)
+    _beat_clip_zoompan(img, frames, out, k, fx, tight, fmt, card, title, subs)
+
+
+def _beat_clip_zoompan(img, frames, out, k, fx="none", tight=False, fmt="short", card=None, title=None, subs=None):
     """One beat: a still that fills the whole frame (content-aware crop, no blurred bars) and moves:
     push-in, pull-out or a slow drift, rotating by k. fx: zoom = punch-in, shake = decaying camera shake, flash = white flash. Exactly `frames` frames.
     tight: a punch-in recut of the same picture (70% of the crop, upper middle) so a line never holds one frame.

@@ -15,6 +15,7 @@ from dotenv import load_dotenv
 import requests
 
 load_dotenv()
+import herofx
 import images
 import music as music_lib
 import tts
@@ -162,7 +163,57 @@ def beat_cuts(seg: float, rel_words: list, n: int) -> list:
     return cuts + [seg]
 
 
-def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed, ass=None):
+def _mono(path):
+    try:
+        import cv2
+        import motion
+        im = cv2.imread(path, cv2.IMREAD_COLOR)
+        return im is None or motion.is_mono(im)
+    except Exception:
+        return True
+
+
+MASK_BUDGET = {"short": 40, "long": 140}
+
+
+def _add_masks(jobs, fmt):
+    """Character mattes (cutout.py) for about half of the full-frame colour stills: those beats become 2.5D
+    parallax shots. Budgeted, since each matte costs ~1-2 s of CPU; any failure just means a plain move."""
+    try:
+        import cutout
+    except Exception as e:
+        print(f"  parallax off ({e})", flush=True)
+        return
+    n = 0
+    for j in jobs:
+        if n >= MASK_BUDGET[fmt]:
+            break
+        if j["tight"] or j["k"] % 2 or j["fx"] == "flash":
+            continue
+        try:
+            from PIL import Image
+            with Image.open(j["img"]) as im:
+                ratio = im.width / im.height
+        except Exception:
+            continue
+        if (fmt == "long" and ratio < 1.25) or _mono(j["img"]):
+            continue                                    # manga pages get the panel tour instead
+        n += 1
+        j["mask"] = cutout.mask_for(j["img"])
+
+
+def _render_beat(job):
+    import subprocess
+    kw = {k: v for k, v in job.items() if v is not None}
+    p = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "beat_job.py"),
+                        json.dumps(kw)], capture_output=True, text=True)
+    if p.stdout.strip():
+        print(p.stdout.strip(), flush=True)
+    if p.returncode:
+        raise RuntimeError(f"beat {os.path.basename(job['out'])} failed:\n{p.stderr[-1500:]}")
+
+
+def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed, ass=None, channel_cfg=None):
     """1-4 pictures per line (Shorts) or 1-3 (long), each picked for that line from the wiki pages the video is
     about (visuals.rank), cut on word boundaries, with every clip's length laid on one 30 fps frame grid so
     hundreds of cuts never drift from the voice. Long videos: a line's `card` text appears over its first beat."""
@@ -175,6 +226,10 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
     used, clips, last_img, k, jobs = visuals.Picks(), [], None, 0, []
     chapter_at = {ch["line"]: ch.get("title", "") for ch in script.get("chapters") or [] if ch.get("line")}
     used_log, seen_log, missing = used.order, [], 0
+    hero_lines = set(herofx.choose_lines(lines, segs, fmt)) if herofx.enabled(script, channel_cfg or {}) else set()
+    if hero_lines:
+        print(f"  hero test on: candidate lines {sorted(hero_lines)}", flush=True)
+    hero_reqs = []
     for i, line in enumerate(lines):
         shot = line.get("shot", {})
         seg = segs[i]
@@ -210,23 +265,54 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
         tight = [False] * len(imgs)
         if len(imgs) < n:                                  # not enough matching pictures: punch in on the last one
             imgs, tight = imgs + [imgs[-1]], tight + [True]
-        cuts = beat_cuts(seg, line_words_rel[i], len(imgs))
+        hero_here = (i in hero_lines and os.path.exists(imgs[0] + ".src") and not _mono(imgs[0]))
+        if hero_here:                                  # one animated beat of up to HERO_MAX_SECS, then the line goes on
+            h = min(seg, herofx.HERO_MAX_SECS)
+            if seg - h < 0.8:
+                cuts, imgs, tight = [0.0, seg], imgs[:1], [False]
+            else:
+                starts = [w[0] for w in line_words_rel[i] if 3.0 <= w[0] <= h]
+                h = max(starts) if starts else h
+                cuts = [0.0, h, seg]
+                imgs, tight = ([imgs[0], imgs[1]], [False, False]) if len(imgs) > 1 else ([imgs[0], imgs[0]], [False, True])
+        else:
+            cuts = beat_cuts(seg, line_words_rel[i], len(imgs))
         for b in range(len(cuts) - 1):
             f0 = round((line_starts[i] + cuts[b]) * video.FPS)
             f1 = round((line_starts[i] + cuts[b + 1]) * video.FPS)
             clip = os.path.join(work, "clips", f"{i:04d}_{b}.mp4")
+            fx = line.get("fx", "none") if b == 0 else "none"
             if not os.path.exists(clip):
                 title = ((chapter_at[i], b == 0, b == len(cuts) - 2) if fmt == "long" and i in chapter_at else None)
-                jobs.append((imgs[b], f1 - f0, clip, k, line.get("fx", "none") if b == 0 else "none", tight[b], fmt,
-                             line.get("card") if b == 0 and fmt == "long" and i not in chapter_at else None, title,
-                             (ass, f0 / video.FPS) if ass else None))
+                # whip-in on chapter starts and every 6th line: a rhythm change without crossfades
+                entry = ("whip" if b == 0 and fx == "none" and not (hero_here and b == 0)
+                         and (i in chapter_at or i % 6 == 3) else None)
+                jobs.append(dict(img=imgs[b], frames=f1 - f0, out=clip, k=k, fx=fx, tight=tight[b], fmt=fmt,
+                                 card=line.get("card") if b == 0 and fmt == "long" and i not in chapter_at else None,
+                                 title=title, subs=(ass, f0 / video.FPS) if ass else None, entry=entry, seed=seed))
+                if hero_here and b == 0:
+                    with open(imgs[0] + ".src") as f:
+                        hero_reqs.append((clip, imgs[0], f.read().strip(), os.path.join(work, "hero", f"{i:04d}.mp4")))
             clips.append(clip)
             k += 1
-    # every picture is chosen in order above (no repeats); the ffmpeg renders are independent, so run them side by side
+    # AI hero clips (test feature, see herofx.py for the rules), then character mattes for parallax beats
+    got = {}
+    if hero_reqs:
+        os.makedirs(os.path.join(work, "hero"), exist_ok=True)
+        got = herofx.generate_many(hero_reqs, float((channel_cfg or {}).get("hero_max_usd", 1.0)))
+        if got:
+            os.environ["SYNTHETIC_DISCLOSURE"] = "1"   # upload.py: containsSyntheticMedia = true
+    _add_masks(jobs, fmt)
+    for j in jobs:
+        if j["out"] in got:
+            j["hero"], j["mask"], j["entry"] = os.path.abspath(got[j["out"]]), None, None
+    # every picture is chosen in order above (no repeats); each beat renders in its own process, side by side
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool_:
-        list(pool_.map(lambda j: video.beat_clip(*j[:6], fmt=j[6], card=j[7], title=j[8], subs=j[9]), jobs))
-    print(f"  {len(clips)} cuts, {sum(segs) / max(1, len(clips)):.2f} s per picture", flush=True)
+        list(pool_.map(_render_beat, jobs))
+    kinds = sum(1 for j in jobs if j.get("mask")), sum(1 for j in jobs if j.get("hero")), sum(1 for j in jobs if j.get("entry"))
+    print(f"  {len(clips)} cuts, {sum(segs) / max(1, len(clips)):.2f} s per picture "
+          f"(parallax {kinds[0]}, hero {kinds[1]}, whip {kinds[2]})", flush=True)
     if missing > len(lines) / 2:                       # wiki and AI both down: retry on the next run, don't publish
         raise RuntimeError(f"no picture for {missing} of {len(lines)} lines (wiki or image backends unreachable)")
     return clips, pool
@@ -329,7 +415,8 @@ def run(script_path: str, upload_flag: bool = False, no_move_flag: bool = False)
     long_ass = None
     if fmt == "long":                                  # burned into each beat clip (the joined video is stream-copied)
         long_ass = video.captions_ass(words, os.path.join(work, "captions_long.ass"), fmt)
-    clips, pool = beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed, ass=long_ass)
+    clips, pool = beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed, ass=long_ass,
+                             channel_cfg=channel_cfg)
     last_img = next((p for p in sorted(glob.glob(os.path.join(work, "img", "*.jpg")))), None)
 
     # 4. SFX events
