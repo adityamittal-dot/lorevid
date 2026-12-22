@@ -195,3 +195,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Imu Has Never Won Without A Hostage (https://youtu.be/dKo_Ks6_Iuc) -> thumbnail B saved at output/2026-12-23-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Imu Has Never Won Without A Hostage (https://youtu.be/dKo_Ks6_Iuc) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Imu Confessed His Oldest Trick Before Lili's Letter (https://youtu.be/BEHNmxTG6Js) -> related video: Imu Has Never Won Without A Hostage (https://youtu.be/dKo_Ks6_Iuc)
+- [ ] The Gorosei Only Live As Long As Imu Allows (https://youtu.be/mBuIjx6QmoM) -> related video: Imu Has Never Won Without A Hostage (https://youtu.be/dKo_Ks6_Iuc)
