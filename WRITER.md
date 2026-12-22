@@ -548,7 +548,7 @@ The goal is YPP, so nothing goes in a video that a reviewer or Content ID could 
   or clips with only music.
 - **AI motion (herofx.py, test only)**: only animates the same wiki colour still already on that line, never manga
   pages, never invented scenes; at most 15% of runtime, 5 s per clip, 3+ lines apart; videos that use it are
-  uploaded with the synthetic-media disclosure. On only for ids in channel.json `hero_test` or `"hero": true`.
+  uploaded with the synthetic-media disclosure. Made free on Kaggle (hero.yml); on only for scripts with `"hero": true`.
 - The renderer's motion (camera moves, parallax cut-outs, manga panel tours, speed lines, impact frames, cards) is
   our own edit of those stills; that is the "your own spin" YouTube's reused-content policy asks for.
 

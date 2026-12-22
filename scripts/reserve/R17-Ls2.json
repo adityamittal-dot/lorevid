@@ -165,5 +165,6 @@
     "hook": "character named in line 1 with the claim",
     "loop": "ends on a genuine open question to the viewer",
     "facts_verified": true
-  }
+  },
+  "hero": true
 }

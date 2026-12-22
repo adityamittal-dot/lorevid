@@ -1,62 +1,61 @@
-"""AI hero shots: a few key stills per video become 3-5 s animated clips (image-to-video), cut in as one beat.
+"""AI hero shots: a few key stills per video become ~5 s animated clips, cut in as one beat. 100% free.
 
-TEST FEATURE, OFF by default. On only for scripts with "hero": true, ids listed in channel.json "hero_test",
-or HERO_FORCE=1 (preview runs).
+Clips are made AHEAD of the render by herokaggle.py on Kaggle's free GPU (Wan 2.2 image-to-video 14B, open
+weights) and stored as assets of the GitHub release "hero-clips" (public, free). The render only downloads them;
+it never calls a paid API, and when a clip is missing the line simply gets the normal animation.
 
-Monetization-safety rules (enforced here, see WRITER.md "Footage rules"):
-  1. Source = only the wiki still this video already shows on that line (the same picture, animated). No anime
+TEST FEATURE, OFF by default: on only for scripts with "hero": true (or HERO_FORCE=1 in preview runs).
+
+Monetization-safety rules (enforced here and in herokaggle.py, see WRITER.md "Footage rules"):
+  1. Source = only a wiki still this video shows on that very line (the same picture, animated). No anime
      episode footage, no other creators' clips or animations, no text-to-video scenes invented from nothing.
   2. Colour anime stills only. Manga pages are never animated (that would be an unofficial chapter adaptation).
   3. Always under narration: a hero beat sits inside a narrated line, never in a silent or music-only stretch.
   4. Small share: at most HERO_MAX_SHARE of the runtime, at most HERO_MAX_SECS per clip, MIN_GAP lines apart,
      so the video stays our commentary with our edit, never a montage of generated scenes.
   5. Disclosure: any video with a hero clip is uploaded with containsSyntheticMedia = true.
-  6. Spend cap per video (channel.json hero_max_usd, default 1.0 USD); no balance or any error = normal beat.
 """
+import hashlib
 import json
 import os
 import subprocess
-import time
-import zlib
-from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import quote
 
 import requests
 
-API = "https://gen.pollinations.ai"
-MODEL = "bytedance/seedance-1-pro-fast"        # start-frame image-to-video, 720p, ~0.021 USD per second
-PRICE_PER_SEC = 0.0211
-CLIP_SECS = 5
+REPO = os.environ.get("GITHUB_REPOSITORY", "adityamittal-dot/lorevid")
+RELEASE = "hero-clips"
 HERO_MAX_SHARE = 0.15
 HERO_MAX_SECS = 5.0
 MIN_GAP = 3
 MAX_CLIPS = {"short": 3, "long": 6}
-PROMPT = ("Animate this exact anime frame with subtle, natural motion only: hair and clothes moving in the wind, "
-          "slight breathing, drifting dust and light particles, a slow cinematic camera push-in. Keep the original "
-          "art style, line art, colours, characters and composition exactly the same. No new characters, no new "
-          "objects, no text, no scene change, no cuts.")
+WPS = {"short": 2.9, "long": 2.9}          # narration speed for estimating line length before TTS
 
 
-def enabled(script, channel_cfg):
-    return (os.environ.get("HERO_FORCE") == "1" or script.get("hero") is True
-            or script.get("id") in (channel_cfg.get("hero_test") or []))
+def enabled(script):
+    return os.environ.get("HERO_FORCE") == "1" or script.get("hero") is True
+
+
+def title_key(script):
+    return hashlib.sha1(f"{script.get('format')}|{script.get('title', '')}".encode()).hexdigest()[:12]
+
+
+def clip_key(url):
+    return hashlib.sha1(url.encode()).hexdigest()[:16]
+
+
+def est_segs(script):
+    fmt = script.get("format", "short")
+    return [len(ln.get("text", "").split()) / WPS[fmt] + 0.35 for ln in script.get("lines", [])]
 
 
 def choose_lines(lines, segs, fmt):
-    """Line indexes that may get a hero clip, by the rules above (the image check comes later)."""
-    total = sum(segs)
-    budget = total * HERO_MAX_SHARE
+    """Line indexes that may get a hero clip, by the rules above."""
+    budget = sum(segs) * HERO_MAX_SHARE
 
     def prio(i):
         ln = lines[i]
-        p = 0
-        if i == 0:
-            p += 3                                      # the hook: first seconds decide the swipe
-        if ln.get("fx", "none") in ("zoom", "shake", "flash"):
-            p += 2
-        if ln.get("card"):
-            p += 1
-        return (-p, -segs[i])
+        p = (3 if i == 0 else 0) + (2 if ln.get("fx", "none") in ("zoom", "shake", "flash") else 0)
+        return (-(p + (1 if ln.get("card") else 0)), -segs[i])
 
     cands = [i for i, ln in enumerate(lines) if ln.get("text", "").strip() and segs[i] >= 2.0]
     picked, used = [], 0.0
@@ -71,28 +70,23 @@ def choose_lines(lines, segs, fmt):
     return sorted(picked)
 
 
-def _aspect(path):
-    from PIL import Image
-    with Image.open(path) as im:
-        r = im.width / im.height
-    opts = {"16:9": 16 / 9, "4:3": 4 / 3, "1:1": 1.0, "3:4": 3 / 4, "9:16": 9 / 16}
-    return min(opts, key=lambda k: abs(opts[k] - r))
+def enforce(cands, segs, fmt):
+    """Rule 4 with the real narration timing: keep planned lines in order while they fit the share, gap and count
+    caps (the plan was made from estimated timings)."""
+    budget, used, keep = sum(segs) * HERO_MAX_SHARE, 0.0, []
+    for i in cands:
+        if i >= len(segs) or len(keep) >= MAX_CLIPS[fmt] or segs[i] < 2.0:
+            continue
+        secs = min(segs[i], HERO_MAX_SECS)
+        if used + secs > budget or any(abs(i - j) < MIN_GAP for j in keep):
+            continue
+        keep.append(i)
+        used += secs
+    return set(keep)
 
 
-def _headers():
-    tok = os.environ.get("POLLINATIONS_TOKEN", "")
-    return {"Authorization": f"Bearer {tok}"} if tok else {}
-
-
-def balance():
-    try:
-        r = requests.get(f"{API}/account/balance", headers=_headers(), timeout=30)
-        if r.ok:
-            return float(r.json().get("balance", 0))
-        print(f"  hero: balance check failed ({r.status_code} {r.text[:120]})", flush=True)
-    except Exception as e:
-        print(f"  hero: balance check failed ({e})", flush=True)
-    return 0.0
+def asset_url(name):
+    return f"https://github.com/{REPO}/releases/download/{RELEASE}/{name}"
 
 
 def _valid(mp4):
@@ -104,63 +98,38 @@ def _valid(mp4):
         return False
 
 
-def generate(img_path, url, out_mp4, timeout=420):
-    """One clip from the still at `url` (img_path only sets the aspect). Returns out_mp4 or None."""
-    if os.path.exists(out_mp4) and _valid(out_mp4):
-        return out_mp4
-    params = {"model": MODEL, "image": url, "duration": CLIP_SECS, "resolution": "720p",
-              "aspectRatio": _aspect(img_path), "seed": zlib.crc32(url.encode()) % 100000}
-    h = dict(_headers(), Prefer="respond-async")
+def _fetch(url, out):
     try:
-        r = requests.get(f"{API}/video/{quote(PROMPT, safe='')}", params=params, headers=h, timeout=320)
-        if r.status_code == 200 and r.headers.get("content-type", "").startswith("video"):
-            data = r.content
-        elif r.status_code == 202:
-            job = r.json()["id"]
-            t0 = time.time()
-            while time.time() - t0 < timeout:
-                time.sleep(6)
-                st = requests.get(f"{API}/v1/jobs/{job}", headers=_headers(), timeout=30).json()
-                if st.get("status") == "succeeded":
-                    break
-                if st.get("status") == "failed":
-                    print(f"  hero: job failed ({json.dumps(st)[:200]})", flush=True)
-                    return None
-            else:
-                print("  hero: job timed out", flush=True)
-                return None
-            res = requests.get(f"{API}/v1/jobs/{job}/result", headers=_headers(), timeout=120)
-            if not res.ok:
-                return None
-            data = res.content
-        else:
-            print(f"  hero: request failed ({r.status_code} {r.text[:200]})", flush=True)
-            return None
-        with open(out_mp4, "wb") as f:
-            f.write(data)
-        return out_mp4 if _valid(out_mp4) else None
+        r = requests.get(url, timeout=120)
+        if r.ok and r.content:
+            with open(out, "wb") as f:
+                f.write(r.content)
+            return True
     except Exception as e:
-        print(f"  hero: {e}", flush=True)
-        return None
+        print(f"  hero: download failed ({e})", flush=True)
+    return False
 
 
-def generate_many(reqs, max_usd):
-    """reqs = [(key, img_path, url, out_mp4)] -> {key: mp4} for the clips that worked, within the spend cap."""
-    if not reqs or not os.environ.get("POLLINATIONS_TOKEN"):
-        if reqs:
-            print("  hero: no POLLINATIONS_TOKEN, skipping", flush=True)
+def load(script, work, segs):
+    """{line: (wiki file title, local mp4)} for the clips made for this script, re-checked against the real
+    narration timing (share cap, gap). Empty when the feature is off or nothing was generated yet."""
+    if not enabled(script):
         return {}
-    cost = PRICE_PER_SEC * CLIP_SECS
-    n = min(len(reqs), int(max_usd // cost))
-    bal = balance()
-    n = min(n, int(bal // cost))
-    if n <= 0:
-        print(f"  hero: skipped (balance {bal:.2f} USD, cap {max_usd:.2f} USD, {cost:.2f} USD per clip)", flush=True)
+    os.makedirs(os.path.join(work, "hero"), exist_ok=True)
+    plan_path = os.path.join(work, "hero", "plan.json")
+    if not os.path.exists(plan_path) and not _fetch(asset_url(f"plan-{title_key(script)}.json"), plan_path):
+        print("  hero: no clip plan for this script yet (herokaggle.py has not run), normal beats", flush=True)
         return {}
-    reqs = reqs[:n]
-    print(f"  hero: generating {n} clip(s), about {n * cost:.2f} USD (balance {bal:.2f})", flush=True)
-    with ThreadPoolExecutor(max_workers=min(4, n)) as ex:
-        outs = list(ex.map(lambda q: generate(q[1], q[2], q[3]), reqs))
-    got = {q[0]: o for q, o in zip(reqs, outs) if o}
-    print(f"  hero: {len(got)} of {n} clip(s) ready", flush=True)
+    with open(plan_path) as f:
+        plan = json.load(f)
+    allowed = enforce([e["line"] for e in plan.get("lines", [])], segs, script.get("format", "short"))
+    got = {}
+    for e in plan.get("lines", []):
+        i = e["line"]
+        if i not in allowed:
+            continue                                   # real timing moved the budget: rule 4 wins over the plan
+        mp4 = os.path.join(work, "hero", f"{e['key']}.mp4")
+        if (os.path.exists(mp4) and _valid(mp4)) or (_fetch(asset_url(f"{e['key']}.mp4"), mp4) and _valid(mp4)):
+            got[i] = (e["title"], mp4)
+    print(f"  hero: {len(got)} clip(s) ready for lines {sorted(got)}", flush=True)
     return got

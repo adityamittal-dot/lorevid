@@ -226,12 +226,12 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
     used, clips, last_img, k, jobs = visuals.Picks(), [], None, 0, []
     chapter_at = {ch["line"]: ch.get("title", "") for ch in script.get("chapters") or [] if ch.get("line")}
     used_log, seen_log, missing = used.order, [], 0
-    hero_lines = set(herofx.choose_lines(lines, segs, fmt)) if herofx.enabled(script, channel_cfg or {}) else set()
-    if hero_lines:
-        print(f"  hero test on: candidate lines {sorted(hero_lines)}", flush=True)
+    hero_plan = herofx.load(script, work, segs)      # {line: (wiki file, clip)}: free clips made ahead on Kaggle
     plans = []
     for i, line in enumerate(lines):
         shot = line.get("shot", {})
+        if i in hero_plan:                             # the line's first picture is the still the clip animates
+            shot = dict(shot, image=hero_plan[i][0])
         seg = segs[i]
         n = max(1, min(MAX_BEATS[fmt], round(seg / BEAT[fmt])))
         paths = [os.path.join(work, "img", f"{i:04d}_{b}.jpg") for b in range(n)]
@@ -265,20 +265,16 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
         tight = [False] * len(imgs)
         if len(imgs) < n:                                  # not enough matching pictures: punch in on the last one
             imgs, tight = imgs + [imgs[-1]], tight + [True]
-        eligible = (i in hero_lines and os.path.exists(imgs[0] + ".src") and not _mono(imgs[0]))
+        eligible = False
+        if i in hero_plan and os.path.exists(imgs[0] + ".src"):
+            with open(imgs[0] + ".src") as f:            # rule 1: the clip must animate exactly this line's still
+                eligible = herofx.clip_key(f.read().strip()) == os.path.basename(hero_plan[i][1])[:-4]
         plans.append((i, line, seg, imgs, tight, eligible))
-    # AI hero clips first (test feature, rules in herofx.py): a line becomes one long animated beat only when its
-    # clip really exists, so a failed or unfunded generation leaves the normal fast cuts in place
-    got, reqs = {}, []
-    for i, line, seg, imgs, tight, eligible in plans:
-        if eligible:
-            with open(imgs[0] + ".src") as f:
-                reqs.append((i, imgs[0], f.read().strip(), os.path.join(work, "hero", f"{i:04d}.mp4")))
-    if reqs:
-        os.makedirs(os.path.join(work, "hero"), exist_ok=True)
-        got = herofx.generate_many(reqs, float((channel_cfg or {}).get("hero_max_usd", 1.0)))
-        if got:
-            os.environ["SYNTHETIC_DISCLOSURE"] = "1"   # upload.py: containsSyntheticMedia = true
+    # AI hero clips (test feature, rules in herofx.py): a line becomes one long animated beat only when its
+    # clip really exists, so a missing clip leaves the normal fast cuts in place
+    got = {i: hero_plan[i][1] for i, line, seg, imgs, tight, eligible in plans if eligible}
+    if got:
+        os.environ["SYNTHETIC_DISCLOSURE"] = "1"       # rule 5, upload.py: containsSyntheticMedia = true
     for i, line, seg, imgs, tight, eligible in plans:
         hero_mp4 = got.get(i)
         if hero_mp4:                                   # one animated beat of up to HERO_MAX_SECS, then the line goes on
