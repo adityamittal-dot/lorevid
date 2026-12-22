@@ -283,7 +283,7 @@ def _rgb_split(img, px):
 
 def _render_card(text, vw):
     """Keyword card as RGBA (numpy, premultiplied later): Anton, heavy black stroke, accent bar under it."""
-    text = "".join(c for c in str(text).upper() if c not in "\\\"").strip()[:28]
+    text = str(text).upper().replace("\\", "").strip()[:28]          # drawn by PIL: apostrophes are safe here
     if not text or not os.path.exists(FONT):
         return None
     size = int(min(vw * 0.095, vw * 0.88 / (0.47 * max(1, len(text)))))
