@@ -1,0 +1,54 @@
+name: hero-clips
+# Free AI hero clips (test feature): for every script with "hero": true that has no clips yet, plan the stills,
+# animate them on Kaggle's free GPU (Wan 2.2 image-to-video, kaggle/hero_kernel.py) and store the clips in the
+# "hero-clips" release, where the render picks them up. No paid API anywhere. Rules: herofx.py docstring.
+on:
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: {group: hero, cancel-in-progress: false}
+
+jobs:
+  hero:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - name: Check Kaggle secrets
+        id: k
+        env:
+          U: ${{ secrets.KAGGLE_USERNAME }}
+          K: ${{ secrets.KAGGLE_KEY }}
+          T: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          if [ -n "$U" ] && { [ -n "$K" ] || [ -n "$T" ]; }; then echo "ok=1" >> "$GITHUB_OUTPUT"
+          else echo "::notice::Kaggle secrets not set (KAGGLE_USERNAME + KAGGLE_KEY or KAGGLE_API_TOKEN): hero clips skipped"; fi
+      - name: Packages
+        if: steps.k.outputs.ok == '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q kaggle requests pillow numpy opencv-python-headless python-dotenv
+      - name: Make clips on Kaggle
+        if: steps.k.outputs.ok == '1'
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python herokaggle.py run
+      - name: Keep the Kaggle output for debugging
+        if: always() && steps.k.outputs.ok == '1'
+        uses: actions/upload-artifact@v7
+        with:
+          name: hero-out
+          path: |
+            hero_out/*.json
+            hero_out/*.log
+          retention-days: 7
+          if-no-files-found: ignore

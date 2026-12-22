@@ -29,6 +29,8 @@ CLOUD_BATCH.md steps 2-3 (the writer and editor briefs you will follow yourself)
 - Standard long rules from WRITER.md (9-12 min, 1800-2400 words), no `"deep"`. Every long has a `"style"`; rotate
   styles within a round, at most 1 What If per 6 longs, at least 1 broad "Every/All/Ranked" title per 6.
 - Not in the last 60 titles: `python3 -c "import json,glob;print('\n'.join(json.load(open(f))['title'] for f in sorted(glob.glob('scripts/*/*.json'))[-60:]))"`.
+- **Footage rules (WRITER.md §7, "Footage rules")**: pictures only via the wiki pipeline; no anime episode clips, no
+  other creators' animations or edits, no narration-free stretches. Never add `"hero": true` yourself.
 - Every fact is backed by a chapter number and a URL you actually opened (wiki chapter/character pages, MANGA Plus).
   Drop anything you can't back.
 

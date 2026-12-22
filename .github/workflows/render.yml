@@ -169,6 +169,11 @@ jobs:
         uses: actions/cache@v6
         with: {path: ~/.cache/huggingface, key: kokoro-v2}
 
+      - name: Cache cut-out model
+        if: steps.release.outputs.n != '0'
+        uses: actions/cache@v6
+        with: {path: ~/.cache/lorevid, key: anime-seg-isnetis-v1}
+
       - name: Cache music library
         if: steps.release.outputs.n != '0'
         uses: actions/cache@v6

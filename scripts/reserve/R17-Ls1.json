@@ -154,5 +154,6 @@
     "hook": "character named in line 1 with the claim",
     "loop": "last line leads into line 1",
     "facts_verified": true
-  }
+  },
+  "hero": true
 }
