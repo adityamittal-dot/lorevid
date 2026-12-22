@@ -1,8 +1,8 @@
 # Enel
 
-Source: https://onepiece.fandom.com/wiki/Enel (fetched 2026-12-21). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Enel (fetched 2026-12-22). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
-:The subject of this article is sometimes called "Eneru" or "Ener".
+:The subject of this article is also called "Eneru".
 Enel is the former tyrannical "God" of Skypiea who established a theocracy around himself.
 Once an inhabitant of Birka, Enel destroyed his homeland through the powers of the Goro Goro no Mi and led a small army of loyalists to take over Skypiea. As the nation's new "God," he ruthlessly exploited its populace and resources to build a massive airship aimed toward "Fairy Vearth"—the moon. [Ch. 279, Ep. 182] Though defeated by Monkey D. Luffy some six years into his reign, Enel nevertheless completed the ship, and successfully left the planet to become the moon's new ruler.
 Enel is the main antagonist of the Skypiea Arc and thus the main antagonist of the Sky Island Saga as a whole. Subsequently, he became the central character of the Enel's Great Space Operations cover arc.

@@ -36,7 +36,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | naruto | `data/wiki/naruto/Minato_Namikaze.md` | 39k | 82 |
 | naruto | `data/wiki/naruto/Nagato.md` | 44k | 47 |
 | naruto | `data/wiki/naruto/Naruto_Uzumaki.md` | 60k | 119 |
-| naruto | `data/wiki/naruto/Obito_Uchiha.md` | 60k | 100 |
+| naruto | `data/wiki/naruto/Obito_Uchiha.md` | 60k | 103 |
 | naruto | `data/wiki/naruto/Rinnegan.md` | 11k | 56 |
 | naruto | `data/wiki/naruto/Sarada_Uchiha.md` | 60k | 57 |
 | naruto | `data/wiki/naruto/Sasuke_Uchiha.md` | 60k | 77 |
@@ -56,7 +56,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Crocodile.md` | 45k | 155 |
 | onepiece | `data/wiki/onepiece/Donquixote_Doflamingo.md` | 6k | 37 |
 | onepiece | `data/wiki/onepiece/Donquixote_Rosinante.md` | 34k | 54 |
-| onepiece | `data/wiki/onepiece/Dracule_Mihawk.md` | 42k | 89 |
+| onepiece | `data/wiki/onepiece/Dracule_Mihawk.md` | 43k | 89 |
 | onepiece | `data/wiki/onepiece/Dressrosa_Arc.md` | 60k | 124 |
 | onepiece | `data/wiki/onepiece/Edward_Newgate.md` | 55k | 270 |
 | onepiece | `data/wiki/onepiece/Egghead_Arc.md` | 60k | 48 |
