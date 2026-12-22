@@ -1,0 +1,55 @@
+name: preview-render
+# Renders scripts WITHOUT uploading or moving them, and attaches the videos as a downloadable artifact.
+# For trying renderer changes on a branch: gh workflow run preview.yml --ref <branch> -f scripts="scripts/done/X.json"
+on:
+  workflow_dispatch:
+    inputs:
+      scripts: {description: "Space-separated script paths", required: true}
+      hero: {description: "Force the AI hero-clip test on these scripts", type: boolean, default: false}
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - name: Python packages
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r requirements.txt
+      - uses: actions/cache@v6
+        with: {path: ~/.cache/huggingface, key: kokoro-v2}
+      - uses: actions/cache@v6
+        with: {path: ~/.cache/lorevid, key: anime-seg-isnetis-v1}
+      - uses: actions/cache@v6
+        with: {path: music/library, key: music-library-v1}
+      - name: Music library
+        run: python music.py fetch || echo "::warning::music download failed"
+      - name: Render
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+          KOKORO_VOICE: ${{ vars.KOKORO_VOICE }}
+          HERO_FORCE: ${{ inputs.hero && '1' || '0' }}
+          SCRIPTS: ${{ inputs.scripts }}
+        run: |
+          mkdir -p preview
+          for f in $SCRIPTS; do
+            id=$(basename "$f" .json)
+            echo "::group::$id"
+            start=$(date +%s)
+            python pipeline.py "$f" --no-move
+            echo "render time: $(( $(date +%s) - start )) s"
+            echo "::endgroup::"
+            cp "output/$id/final.mp4" "preview/$id.mp4"
+          done
+      - uses: actions/upload-artifact@v7
+        with: {name: preview, path: preview/, retention-days: 5}
