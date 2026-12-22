@@ -188,7 +188,7 @@ def _add_masks(jobs, fmt):
     for j in jobs:
         if n >= MASK_BUDGET[fmt]:
             break
-        if j["tight"] or j["k"] % 2 or j["fx"] == "flash":
+        if j["tight"] or (fmt == "long" and j["k"] % 2) or j["fx"] == "flash":
             continue
         try:
             from PIL import Image
@@ -229,7 +229,7 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
     hero_lines = set(herofx.choose_lines(lines, segs, fmt)) if herofx.enabled(script, channel_cfg or {}) else set()
     if hero_lines:
         print(f"  hero test on: candidate lines {sorted(hero_lines)}", flush=True)
-    hero_reqs = []
+    plans = []
     for i, line in enumerate(lines):
         shot = line.get("shot", {})
         seg = segs[i]
@@ -265,8 +265,23 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
         tight = [False] * len(imgs)
         if len(imgs) < n:                                  # not enough matching pictures: punch in on the last one
             imgs, tight = imgs + [imgs[-1]], tight + [True]
-        hero_here = (i in hero_lines and os.path.exists(imgs[0] + ".src") and not _mono(imgs[0]))
-        if hero_here:                                  # one animated beat of up to HERO_MAX_SECS, then the line goes on
+        eligible = (i in hero_lines and os.path.exists(imgs[0] + ".src") and not _mono(imgs[0]))
+        plans.append((i, line, seg, imgs, tight, eligible))
+    # AI hero clips first (test feature, rules in herofx.py): a line becomes one long animated beat only when its
+    # clip really exists, so a failed or unfunded generation leaves the normal fast cuts in place
+    got, reqs = {}, []
+    for i, line, seg, imgs, tight, eligible in plans:
+        if eligible:
+            with open(imgs[0] + ".src") as f:
+                reqs.append((i, imgs[0], f.read().strip(), os.path.join(work, "hero", f"{i:04d}.mp4")))
+    if reqs:
+        os.makedirs(os.path.join(work, "hero"), exist_ok=True)
+        got = herofx.generate_many(reqs, float((channel_cfg or {}).get("hero_max_usd", 1.0)))
+        if got:
+            os.environ["SYNTHETIC_DISCLOSURE"] = "1"   # upload.py: containsSyntheticMedia = true
+    for i, line, seg, imgs, tight, eligible in plans:
+        hero_mp4 = got.get(i)
+        if hero_mp4:                                   # one animated beat of up to HERO_MAX_SECS, then the line goes on
             h = min(seg, herofx.HERO_MAX_SECS)
             if seg - h < 0.8:
                 cuts, imgs, tight = [0.0, seg], imgs[:1], [False]
@@ -284,28 +299,16 @@ def beat_clips(script, fmt, lines, segs, line_starts, line_words_rel, work, seed
             fx = line.get("fx", "none") if b == 0 else "none"
             if not os.path.exists(clip):
                 title = ((chapter_at[i], b == 0, b == len(cuts) - 2) if fmt == "long" and i in chapter_at else None)
+                hero_beat = bool(hero_mp4) and b == 0
                 # whip-in on chapter starts and every 6th line: a rhythm change without crossfades
-                entry = ("whip" if b == 0 and fx == "none" and not (hero_here and b == 0)
-                         and (i in chapter_at or i % 6 == 3) else None)
+                entry = "whip" if (b == 0 and fx == "none" and not hero_beat and (i in chapter_at or i % 6 == 3)) else None
                 jobs.append(dict(img=imgs[b], frames=f1 - f0, out=clip, k=k, fx=fx, tight=tight[b], fmt=fmt,
                                  card=line.get("card") if b == 0 and fmt == "long" and i not in chapter_at else None,
-                                 title=title, subs=(ass, f0 / video.FPS) if ass else None, entry=entry, seed=seed))
-                if hero_here and b == 0:
-                    with open(imgs[0] + ".src") as f:
-                        hero_reqs.append((clip, imgs[0], f.read().strip(), os.path.join(work, "hero", f"{i:04d}.mp4")))
+                                 title=title, subs=(ass, f0 / video.FPS) if ass else None, entry=entry, seed=seed,
+                                 hero=os.path.abspath(hero_mp4) if hero_beat else None))
             clips.append(clip)
             k += 1
-    # AI hero clips (test feature, see herofx.py for the rules), then character mattes for parallax beats
-    got = {}
-    if hero_reqs:
-        os.makedirs(os.path.join(work, "hero"), exist_ok=True)
-        got = herofx.generate_many(hero_reqs, float((channel_cfg or {}).get("hero_max_usd", 1.0)))
-        if got:
-            os.environ["SYNTHETIC_DISCLOSURE"] = "1"   # upload.py: containsSyntheticMedia = true
-    _add_masks(jobs, fmt)
-    for j in jobs:
-        if j["out"] in got:
-            j["hero"], j["mask"], j["entry"] = os.path.abspath(got[j["out"]]), None, None
+    _add_masks([j for j in jobs if not j.get("hero")], fmt)
     # every picture is chosen in order above (no repeats); each beat renders in its own process, side by side
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool_:

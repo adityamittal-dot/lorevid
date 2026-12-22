@@ -413,7 +413,6 @@ def render_beat(img, frames, out, k, fx="none", tight=False, fmt="short", card=N
     import framing
     vw, vh = W[fmt], H[fmt]
     n = max(2, int(frames))
-    rnd = random.Random(seed * 131 + k)
     src = _load(img)
     mono = is_mono(src) if mono is None else mono
     kind = "cover"
