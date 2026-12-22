@@ -484,25 +484,25 @@ def render_beat(img, frames, out, k, fx="none", tight=False, fmt="short", card=N
          "-pix_fmt", "yuv420p", "-r", str(FPS), "-an", out],
         stdin=subprocess.PIPE, stderr=subprocess.PIPE)
 
-    hero_frames, hero_box = None, None
-    if kind == "hero":
-        hero_frames = []
-        while True:
-            ok, fr = hero_cap.read()
-            if not ok:
-                break
-            hero_frames.append(fr)
-        hero_cap.release()
-        src_fps = 24.0
-        pil = Image.fromarray(cv2.cvtColor(hero_frames[0], cv2.COLOR_BGR2RGB))
+    hero_box, hero_fps, hero_cur, hero_idx = None, 24.0, None, -1
+    if kind == "hero":                                   # frames are streamed, never all held in memory
+        hero_fps = hero_cap.get(cv2.CAP_PROP_FPS) or 24.0
+        ok, hero_cur = hero_cap.read()
+        hero_idx = 0
+        pil = Image.fromarray(cv2.cvtColor(hero_cur, cv2.COLOR_BGR2RGB))
         hero_box = framing.crop_box(pil, aspect=vw / vh)
 
     try:
         for i in range(n):
             t = i / FPS
             if kind == "hero":
-                j = min(len(hero_frames) - 1, int(t * src_fps * 0.9))   # 0.9x: AI motion reads calmer, lasts longer
-                fr = hero_frames[j]
+                j = int(t * hero_fps * 0.9)                # 0.9x: AI motion reads calmer and lasts longer
+                while hero_idx < j:
+                    ok, nxt = hero_cap.read()
+                    if not ok:
+                        break                                # clip ended: hold its last frame, the push continues
+                    hero_cur, hero_idx = nxt, hero_idx + 1
+                fr = hero_cur
                 x0, y0, x1, y1 = hero_box
                 base = _fit_cam(hero_box, vw, vh, fr.shape[1], fr.shape[0])
                 cam = _lerp_cam(base, _zoomed(base, 1.05), ease_sine(i / max(1, n - 1)))
@@ -566,6 +566,8 @@ def render_beat(img, frames, out, k, fx="none", tight=False, fmt="short", card=N
         pipe.stdin.close()
     except BrokenPipeError:
         pass
+    if hero_cap is not None:
+        hero_cap.release()
     err = pipe.stderr.read().decode(errors="replace")
     if pipe.wait():
         raise RuntimeError("ffmpeg failed:\n" + err[-2000:])
