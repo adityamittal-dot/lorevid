@@ -59,6 +59,16 @@ Open [YouTube Studio](https://studio.youtube.com/) and make the following channe
 
 ---
 
+### 5b. Free AI Hero Clips (Kaggle, optional)
+
+The hero-clip test runs on Kaggle's free GPU (about 30 GPU hours a week, no card needed). Done on 2026-12-22.
+1. Sign up at kaggle.com and verify your phone number (Settings > Phone verification); Kaggle only gives verified accounts GPU and internet.
+2. Settings > API > Create Legacy API Key (downloads `kaggle.json`) or Create New Token (a `KGAT_...` string).
+3. Add repository secrets `KAGGLE_USERNAME` plus `KAGGLE_KEY` (from `kaggle.json`) or `KAGGLE_API_TOKEN` (the new-style token).
+4. Actions > **hero-clips** > Run workflow (it also runs every 6 hours). Mark a script for the test with `"hero": true`.
+
+---
+
 ### 6. Test First Render
 
 1. Go to **Actions > render-and-publish > Run workflow**.

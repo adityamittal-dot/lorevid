@@ -60,3 +60,22 @@ Wiki stills (anime screenshots and manga) with Ken Burns push, pull and drift, a
 3. **Do not add ripped anime clips while pre-YPP.** Claims would hand revenue to Toei and endanger the YPP review that is the whole goal. Revisit only after monetization, and only as short (<5 s) clips under commentary.
 4. **Add a recurring narrator character** (a small original mascot bust in a corner on long videos, reacting on cards) as the channel's spin.
 5. **Test a What If story long** (15-20 min) in one weekly slot.
+
+## What was built (2026-12-22)
+1. **Motion upgrade, done and live on main:**
+   - `motion.py` draws every beat in NumPy/OpenCV with eased sub-pixel camera moves.
+   - `cutout.py` gives about half the colour stills a parallax cut-out.
+   - Manga pages sit on a halftone backdrop with panel-to-panel camera tours.
+   - Speed lines, impact frames, white flashes and whip entries; animated cards that keep apostrophes.
+   - Preview renders: a long takes about 30 min on CI, a Short about 4-5 min.
+2. **AI hero beats, free test:**
+   - Pollinations/Seedance was rejected because the user wants zero spend.
+   - Clips come from Wan 2.2 I2V 14B on Kaggle's free T4 (`hero.yml`, `herokaggle.py`, `kaggle/hero_kernel.py`) and are cached in the `hero-clips` release.
+   - On for R17-L, R17-Ls1, R17-Ls2 and R18-Ls1. Compare their AV% with neighbouring videos before widening.
+3. **Ripped anime clips:** not used, by rule (WRITER.md §7 "Footage rules").
+4. **Picture quality:**
+   - Merch, figurines, games and live-action are blocked by wiki category.
+   - The search now includes the characters the line names.
+   - Lines short of pictures recut distinct detail regions.
+   - Simulated on R17-L: merch picks 2 -> 0, lines holding one shot over 2.6 s 46 -> 0.
+5. **Still open:** a recurring narrator mascot (item 4) and a What If story long test (item 5).
