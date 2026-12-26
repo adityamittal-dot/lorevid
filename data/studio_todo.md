@@ -203,3 +203,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It (https://youtu.be/CgRQgGSbMJs) -> thumbnail B saved at output/2026-12-27-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It (https://youtu.be/CgRQgGSbMJs) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Gunko Kept Playing Brook's Songs Without Knowing Why (https://youtu.be/xG8PDiHT6zU) -> related video: Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It (https://youtu.be/CgRQgGSbMJs)
+- [ ] Brook Dropped The Esperia Clue 700 Chapters Early (https://youtu.be/AQse5aU26p0) -> related video: Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It (https://youtu.be/CgRQgGSbMJs)
