@@ -163,5 +163,12 @@
     "loop": "ending leads back into line 1 or asks the viewer a real question",
     "facts_verified": true
   },
-  "hero": true
+  "hero": true,
+  "published": {
+    "video_id": "xG8PDiHT6zU",
+    "publish_at": "2026-12-27T14:30:00Z",
+    "url": "https://youtu.be/xG8PDiHT6zU",
+    "comment": "Full breakdown here → https://youtu.be/CgRQgGSbMJs\n\nWas Gunko's love of Brook's music a buried memory, or just a coincidence Oda used later? Pick one.",
+    "comment_posted": false
+  }
 }
