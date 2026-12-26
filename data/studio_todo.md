@@ -200,3 +200,5 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Every Straw Hat's Answer To Imu, Ranked By What Worked (https://youtu.be/KVGWZU67Ho0) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Chopper Undid Imu's Demon Curse With One Swipe (https://youtu.be/fV8mLP7-BUE) -> related video: Every Straw Hat's Answer To Imu, Ranked By What Worked (https://youtu.be/KVGWZU67Ho0)
 - [ ] Usopp Called Imu A Coward, Then Argued Joy Boy's Side (https://youtu.be/xWWIJEZ2G8g) -> related video: Every Straw Hat's Answer To Imu, Ranked By What Worked (https://youtu.be/KVGWZU67Ho0)
+- [ ] Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It (https://youtu.be/CgRQgGSbMJs) -> thumbnail B saved at output/2026-12-27-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
+- [ ] Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It (https://youtu.be/CgRQgGSbMJs) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
