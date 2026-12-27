@@ -1,9 +1,9 @@
 # Shepherd Sommers
 
-Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2026-12-26). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2026-12-27). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Saint Shepherd Sommers is a World Noble and a member of the Knights of God.
-Due to his actions and role, he is a major antagonist in the Elbaph Arc.
+Due to his actions and role, he is one of the two secondary antagonists (alongside Killingham) in the Elbaph Arc.
 
 ### Appearance
 Sommers is a tall, muscular, older man with wrinkles, a bulbous nose, a somewhat hairy body, orange-blonde long hair held in place by pigtails and a short full beard along with a cross shape below his chin. His left arm has a distinct, elaborate tattoo and he wears a pair of plain gray glasses when off-duty, and switches to a pair of red tinted sunglasses during official missions.
