@@ -1,6 +1,6 @@
 # Sakazuki
 
-Source: https://onepiece.fandom.com/wiki/Sakazuki (fetched 2026-12-27). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Sakazuki (fetched 2026-12-28). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Sakazuki, formerly known by his admiral alias Akainu, is the current Fleet Admiral of the Marines, succeeding the previous Fleet Admiral, Sengoku. During the first half of the series, he was one of the three admirals, and was the last one out of the three to debut. [Ch. 550, Ep. 459] Upon becoming the Fleet Admiral, one of Sakazuki's first decisions was to relocate Marine Headquarters into the New World in preparation for the New Pirate Age. [Ch. 598, Ep. 517] Sakazuki is one of the most strident followers of Absolute Justice in the Marines, to the point where his extremism prompted his fellow admiral Aokiji to oppose his promotion to Fleet Admiral and resign from the Marines after this effort failed.
 In the manga, he was first mentioned by Nico Robin during the initial encounter with Aokiji. In the anime, he was mentioned earlier by Vice Admiral Jonathan during the anime-only G-8 Arc, which aired after he had been revealed in the manga. Due to his actions and role, including his involvement in the destruction of Ohara, murder of Portgas D. Ace during the Summit War, and current status as the Fleet Admiral, Sakazuki is the main antagonist of the Marineford Arc and an overarching antagonist in the overall series, especially its second half.
@@ -31,7 +31,7 @@ Prior to Sengoku making it public, Sakazuki was one of the few who knew that Luf
 
 ##### Pride
 As Fleet Admiral, Sakazuki holds immense pride in the name of the Marines. His pride is so great he would rather cover up any controversy or event where pirates or criminals are shown to be more helpful or just than the Marines, ensuring the organization remains adamant and credible to his doctrine of Absolute Justice. Such behavior has earned rebukes from many, including Kuzan and Fujitora. It even led to him yelling at the Five Elders for declaring Doflamingo's resignation from the Warlords of the Sea as a false report, as he knew the world's confusion would damage their trust in the Marines as well as their reputation. This shows that he does know the value of Marines having the trust of people they serve, but it seems he is more concerned with the loss of pride in the Marine name than the morale of both the general populace and subordinates in his charge. Sakazuki's sense of pride also means he dislikes when other parties meddle with the Marines' affairs, including his higher-ups, the World Nobles. [Ch. 793, Ep. 779]
-Given his reputation, it is surprising to see Sakazuki demonstrate a large sense of caution in regard to battling notable pirates or causing disturbances in global matters after becoming Fleet Admiral. Also, despite Borsalino's request to travel to Wano Country to deal with the possible alliance of the Beasts Pirates and Big Mom Pirates, Sakazuki declined it due to lack of jurisdiction and information regarding Wano's military. [Ch. 907, Ep. 887] It is hinted that the protocols and bureaucracies associated with his station frustrate Sakazuki somewhat, as he is generally forced to wait for conflicts between pirates to end and is unable to act as much as he would like to, in direct contradiction to the greater authority he now holds. [Ch. 1064, Ep. 1093]
+Given his reputation, it is surprising to see Sakazuki demonstrate a large sense of caution in regard to battling notable pirates or causing disturbances in global matters after becoming Fleet Admiral. Also, despite Borsalino's request to travel to Wano Country to deal with the possible alliance of the Beasts Pirates and Big Mom Pirates, Sakazuki declined it due to a lack of jurisdiction and information regarding Wano's military. [Ch. 907, Ep. 887] It is hinted that the protocols and bureaucracies associated with his station frustrate Sakazuki somewhat, as he is generally forced to wait for conflicts between pirates to end and is unable to act as much as he would like to, in direct contradiction to the greater authority he now holds. [Ch. 1064, Ep. 1093]
 
 ### Relationships
 
@@ -243,4 +243,4 @@ Following the end of the broadcast, Sakazuki attempted to contact the Marines on
 ### Major Battles
 
 #### Filler Battles
-*Sakazuki vs
+*Sakazuki 

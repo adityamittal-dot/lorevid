@@ -1,6 +1,6 @@
 # Shepherd Sommers
 
-Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2026-12-27). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2026-12-28). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Saint Shepherd Sommers is a World Noble and a member of the Knights of God.
 Due to his actions and role, he is one of the two secondary antagonists (alongside Killingham) in the Elbaph Arc.
@@ -26,9 +26,6 @@ Like several other characters, Sommers has a unique laughing style: "Gihaha".
 Sommers is a member of the Knights of God and appears to be amiable and laid-back with his fellow knights, though his casual state of undress greatly embarrassed Gunko so much so that she blushed and had to turn away while he got dressed. Figarland Shamrock appeared unfazed by this however and instead moved on topic to discuss the mission at hand. Notably, unlike Gunko and Killingham, Sommers does not address his superior Shamrock by rank, instead using his proper name instead, implying a degree of close familiarity between the two.
 Gunko's serious attitude provides a contrast to Sommers' boisterousness in collegial interactions, which has caused Sommers to act facetiously offended when Gunko brushes off his declarations and needle her over her interests, such as her propensity to listen to music from the Lower World, which caused him to be berated by Killingham. [Ch. 1144, Ep. 1174]
 
-#### Harald
-Sommers is aware of the late King Harald and possibly respected him, as he wondered if Shamrock could have been visiting his grave. However, he does curse him for complicating their plans with his pushes for pacifism, indicating a deeper connection between him and the World Government. [Ch. 1146, Ep. 1176]
-
 #### Scopper Gaban
 Sommers seems to have met Scopper Gaban in the past, as Gaban recognized Sommers when they encountered each other on Elbaph, with Sommers acknowledging Gaban's strength, looking panicked and terrified when Gaban charged at him and sliced his hand off before being struck vertically in the chest. [Ch. 1148, Ep. 1178]
 
@@ -42,7 +39,7 @@ Sommers is very loyal and respectful of Nerona Imu, regarding the secret ruler o
 As a World Noble Sommers has the power to do essentially as he pleases and can summon an Admiral to handle any transgressor that may interfere with or threaten him. However, given his status as a member of the Knights of God, Sommers is a powerful fighter and can easily defend himself without the intervention of an Admiral if he ever runs into trouble as shown when he was summoned to the fearsome land of Elbaph. He effortlessly overpowered former Vice Admiral Saul without any damage to himself and later defeated Nico Robin with relative ease. However, he appears to be still no match against the top fighters of the world, as Scopper Gaban, Silvers Rayleigh and both Monkey D. Luffy and Loki easily defeated him.
 
 #### Devil Fruit
-Sommers ate the Iba Iba no Mi, a Paramecia-type Devil Fruit which grants him the ability to create and control thorny vines. Once the vines are created, he can wrap them around himself, or bind them around any target of his choosing, even to multiple individuals at once. He can create enough oversized vines to cover an entire battlefield. He can also create an enormous thorn-covered kanabō many times larger than himself.
+Sommers ate the Iba Iba no Mi, a Paramecia-type Devil Fruit which grants him the ability to create and control thorny vines. Once the vines are created, he can wrap them around himself, or bind them around any target of his choosing, even to multiple individuals at once. He can create enough oversized vines to cover an entire battlefield. He can also create an enormous thorn-covered kanabō many times larger than himself. [Ch. 1146, Ep. 1176]
 If someone attempts to make physical contact with a person wrapped by the vines, they will get hurt by the thorns. Additionally, the thorns can be made invisible, making it easier for someone to fall into the trap and more difficult for them to figure out the nature of the ability.
 
 #### Covenant
