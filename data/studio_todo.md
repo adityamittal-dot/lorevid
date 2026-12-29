@@ -209,3 +209,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Garling Was Immortal For Decades And Still Got Old (https://youtu.be/YUnz5DxviBg) -> related video: Every Knight Of God's Weakness Explained, And Who Pays For It (https://youtu.be/AAS-BSk3yCQ)
 - [ ] Imu's Ancient Technology Is The Giants' Half Of Pluton (https://youtu.be/edBU0_8Fohk) -> thumbnail B saved at output/2026-12-30-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Imu's Ancient Technology Is The Giants' Half Of Pluton (https://youtu.be/edBU0_8Fohk) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
+- [ ] Loki Failed Imu's History Test Twice (https://youtu.be/1vBWTns6rwg) -> related video: Imu's Ancient Technology Is The Giants' Half Of Pluton (https://youtu.be/edBU0_8Fohk)
