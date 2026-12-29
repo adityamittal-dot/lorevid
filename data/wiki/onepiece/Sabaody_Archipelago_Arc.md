@@ -1,6 +1,6 @@
 # Sabaody Archipelago Arc
 
-Source: https://onepiece.fandom.com/wiki/Sabaody_Archipelago_Arc (fetched 2026-12-28). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Sabaody_Archipelago_Arc (fetched 2026-12-29). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 The Sabaody Archipelago Arc, also referred to as the Sabaody Arc, is the 19th story arc of the manga and anime One Piece, and the first story arc of the Summit War Saga.
 The Straw Hat Pirates arrive at the final island of the Grand Line's first half, Sabaody Archipelago. While searching for a means to pass under the Red Line into the New World, they come into conflict with a deadly slave trading ring that sells to the World Nobles. Luffy and Zoro are labelled as two of eleven Supernovas, rookies of significant bounties who have simultaneously arrived at the archipelago. A chain reaction of events engulfs the archipelago in chaos, and the Straw Hats are faced with their greatest challenge yet.
@@ -120,10 +120,10 @@ Now alone, Luffy loses any remaining will to fight and collapses to the ground i
 ### Story Impact
 *The Straw Hat Pirates reach the halfway mark, the Red Line.
 *Camie is previously revealed in a cover story arc to be an assistant for Hatchan's Takoyaki 8 stand.
-*Duval allies himself with the Straw Hat Pirates and guards the Thousand Sunny while the Straw Hats are on the Sabaody Archipelago. He accomplishes the task during the two years, until the Return to Sabaody Arc. [Ch. 598, Ep. 518]
-*Kizaru is introduced in the series, as a Marine Admiral. His Devil Fruit powers are also revealed.
+*Duval allies himself with the Straw Hat Pirates and guards the Thousand Sunny while the Straw Hats are on the Sabaody Archipelago. He accomplishes the task during the two years until the Return to Sabaody Arc. [Ch. 598, Ep. 518]
+*Kizaru is introduced in the series as a Marine Admiral. His Devil Fruit powers are also revealed.
 *Silvers Rayleigh, the first mate of Gol D. Roger, is introduced. In this arc, he reveals a brief story about the Pirate King and offers to give the Thousand Sunny a coating so the Straw Hats can reach Fish-Man Island.
-*Unbeknown to Luffy, he displays for the first time a mysterious power against Duval's bison, Motobaro, the same kind of power showed by Shanks [Ch. 1, Ep. 4] and again by Rayleigh. This is later revealed in the Amazon Lily Arc to be a type of Haki called Supreme King Haki. [Ch. 519, Ep. 413] Sentomaru also shows an ability to strike and hurt Luffy despite his rubber body. Rayleigh is capable of fighting Kizaru with this type of Haki despite Kizaru's Logia ability. This is also revealed in the Post-War Arc as Armament Haki. [Ch. 597, Ep. 516]
+*Unbeknown to Luffy, he displays for the first time a mysterious power against Duval's bison, Motobaro, the same kind of power shown by Shanks [Ch. 1, Ep. 4] and again by Rayleigh. This is later revealed in the Amazon Lily Arc to be a type of Haki called Supreme King Haki. [Ch. 519, Ep. 413] Sentomaru also shows an ability to strike and hurt Luffy despite his rubber body. Rayleigh is capable of fighting Kizaru with this type of Haki despite Kizaru's Logia ability. This is also revealed in the Post-War Arc as Armament Haki. [Ch. 597, Ep. 516]
 **The application of Armament Haki used with Sentomaru's Ashigara Dokkoi technique and Rayleigh's ability to destroy a collar would later be confirmed in the Wano Country Arc to be a form of advanced Armament Haki. [Ch. 947, Ep. 946]
-*At the same time as the Straw Hat Pirates arrived on Sabaody Archipelago, nine other rookie pirates whose bounties exceed 100,000,000 arrived also, known as Super Rookies, of which Luffy and Zoro are a part of. These character's roles become more important in later arcs.
-**Basil Hawkins' crew formed an alliance with the On Air Pirates and Kid Pirates in the Punk Hazard Arc. [Ch. 699, Ep. 628] After Kaidou defeats the Kid Pirates, the Hawkins Pirates become part of his subordinates. In the Wano Country Arc, Hawkins' crew is one of the main enemy forces and is defeated by Killer during the Ra
+*At the same time as the Straw Hat Pirates arrived on Sabaody Archipelago, nine other rookie pirates whose bounties exceed 100,000,000 arrived also, known as Super Rookies, of which Luffy and Zoro are a part of. These characters' roles become more important in later arcs.
+**Basil Hawkins' crew formed an alliance with the On Air Pirates and Kid Pirates in the Punk Hazard Arc. [Ch. 699, Ep. 628] After Kaidou defeats the Kid Pirates, the Hawkins Pirates become part of his subordinates. In the Wano Country Arc, Hawkins' crew is one of the main enemy forces and is defeated by Killer during the Raid 
