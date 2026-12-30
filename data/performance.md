@@ -1,197 +1,198 @@
-Updated 2026-12-29 08:41:09 UTC
+Updated 2026-12-30 08:18:04 UTC
 
-**Channel Summary:** 198 subscribers | 355,019 views | 256 videos
-**YPP Progress:** 198/1,000 (19.8%) subs | Shorts views in last 90 days (approximate): 260,096/10,000,000 (2.60%)
-**Watch hours (last 365 days, long-form public):** 763.1 / 4,000 (19.1%)
-**Watch hours/day needed for 4,000 by 2027-02-01:** 96.23 (current pace over last 7 days: 1.25)
+**Channel Summary:** 198 subscribers | 356,631 views | 257 videos
+**YPP Progress:** 198/1,000 (19.8%) subs | Shorts views in last 90 days (approximate): 261,489/10,000,000 (2.61%)
+**Watch hours (last 365 days, long-form public):** 765.0 / 4,000 (19.1%)
+**Watch hours/day needed for 4,000 by 2027-02-01:** 99.07 (current pace over last 7 days: 1.36)
 
 | Published | Format | Title | Views | Views/Day | Likes | Comments | Like Rate | AVD | AV% |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | short | Brook Dropped The Esperia Clue 700 Chapters Early | 925 | 1221.1 | 15 | 1 | 1.6% | - | - |
-| 2026-12-27 | short | Gunko Kept Playing Brook's Songs Without Knowing Why | 1,224 | 696.5 | 27 | 1 | 2.2% | - | - |
-| 2026-12-26 | short | Usopp Called Imu A Coward, Then Argued Joy Boy's Side | 1,138 | 412.7 | 22 | 1 | 1.9% | 0:30 | 47.9% |
-| 2026-12-25 | short | Chopper Undid Imu's Demon Curse With One Swipe | 1,186 | 315.6 | 25 | 1 | 2.1% | 0:33 | 54.0% |
-| 2026-12-24 | short | The Gorosei Only Live As Long As Imu Allows | 1,274 | 267.8 | 14 | 1 | 1.1% | 0:38 | 62.4% |
-| 2026-12-23 | short | Imu Confessed His Oldest Trick Before Lili's Letter | 1,334 | 231.7 | 21 | 1 | 1.6% | 0:31 | 55.1% |
-| 2026-12-22 | short | Gaban's Jailer Beasts Warning Was Planted in Chapter 544 | 1,475 | 218.3 | 17 | 2 | 1.2% | 0:35 | 55.3% |
-| 2026-12-02 | short | Rayleigh's Question Predicted Luffy vs Katakuri | 4,159 | 155.4 | 112 | 2 | 2.7% | 0:42 | 76.1% |
-| 2026-12-05 | short | Kizaru's Friends Make His Attacks Hurt More | 2,623 | 110.4 | 52 | 1 | 2.0% | 0:26 | 70.3% |
-| 2026-12-06 | short | Kizaru's Egghead Fight Was Built To Sell Gear 5 | 2,458 | 108.0 | 52 | 1 | 2.1% | 0:33 | 79.3% |
-| 2026-11-02 | short | Joy Boy Is The One Person Imu Still Fears | 5,900 | 104.0 | 123 | 1 | 2.1% | 0:38 | 90.3% |
-| 2026-12-08 | short | Danzo Used Shisui's Eye For The Opposite Job | 2,119 | 102.1 | 45 | 4 | 2.1% | 0:39 | 72.5% |
-| 2026-12-10 | short | Ohara's Scholars Hid Their Books In A Lake | 1,835 | 97.8 | 38 | 1 | 2.1% | 0:28 | 63.9% |
-| 2026-11-28 | short | Mihawk Gave Zoro His Haki Secret As A Riddle | 2,991 | 97.2 | 74 | 1 | 2.5% | 0:34 | 65.8% |
-| 2026-11-02 | short | Joy Boy Broke A Promise Nobody's Ever Finished | 5,039 | 88.9 | 92 | 1 | 1.8% | 0:41 | 91.5% |
-| 2026-12-23 | long | Imu Has Never Won Without A Hostage | 486 | 83.5 | 1 | 2 | 0.2% | 2:09 | 18.1% |
-| 2026-12-11 | short | Nefertari Lili Vanished From Every Record But One | 1,429 | 80.5 | 37 | 1 | 2.6% | 0:31 | 61.9% |
-| 2026-11-25 | short | Luffy Rejected The Sabo Newspaper Story Instantly | 2,678 | 79.3 | 80 | 1 | 3.0% | 0:33 | 65.0% |
-| 2026-11-11 | short | The Island Rocks Ruled Before Blackbeard Ever Did | 3,617 | 75.9 | 44 | 1 | 1.2% | 0:36 | 86.2% |
-| 2026-11-10 | short | Only Marco Pulled Kizaru Into A Real Fight | 3,684 | 75.6 | 57 | 2 | 1.5% | 0:37 | 91.5% |
-| 2026-10-08 | short | Zoro's Swords All Trace Back To Wano's Samurai | 6,068 | 74.3 | 160 | 1 | 2.6% | 0:40 | 75.7% |
-| 2026-12-01 | short | Koby Heard Every Voice At Marineford | 2,001 | 72.1 | 71 | 1 | 3.5% | 0:45 | 83.8% |
-| 2026-11-23 | short | Aokiji Let Robin Escape Ohara For Saul's Sake | 2,574 | 72.0 | 94 | 1 | 3.7% | 0:38 | 73.1% |
-| 2026-11-04 | short | Luffy Covered His Secret With Respect | 3,889 | 71.0 | 63 | 1 | 1.6% | 0:39 | 95.4% |
-| 2026-11-27 | short | Imu Keeps A Straw Hat Frozen Under Pangaea Castle | 2,255 | 71.0 | 42 | 1 | 1.9% | 0:34 | 70.4% |
-| 2026-12-04 | short | Hancock Bluffed Blackbeard While He Choked Her | 1,745 | 70.5 | 54 | 4 | 3.1% | 0:32 | 66.9% |
-| 2026-12-09 | short | Shanks Walked Out And Harald Paid The Price | 1,379 | 69.8 | 31 | 1 | 2.2% | 0:30 | 60.5% |
-| 2026-10-22 | short | Buggy's Chop-Chop Fruit Makes Swords Useless | 4,602 | 67.9 | 132 | 4 | 2.9% | 0:31 | 88.3% |
-| 2026-11-15 | short | Zoro Had Supreme King Haki and Never Noticed | 2,905 | 66.5 | 45 | 1 | 1.5% | 0:31 | 72.4% |
-| 2026-12-07 | short | Hiruzen Walked Into Root And Asked For One Man | 1,435 | 66.0 | 30 | 1 | 2.1% | 0:33 | 63.8% |
-| 2026-10-07 | short | Garp Raised Kuzan, Then Failed Luffy (One Piece) | 5,377 | 64.9 | 113 | 1 | 2.1% | 0:29 | 67.6% |
-| 2026-11-26 | short | Katakuri Saw The Future And Still Lost His Calm | 2,125 | 64.9 | 49 | 1 | 2.3% | 0:40 | 77.5% |
-| 2026-12-03 | short | Hancock Bet Her Warlord Seat On One Kick | 1,631 | 63.3 | 48 | 1 | 2.9% | 0:27 | 56.7% |
-| 2026-11-30 | short | Whitebeard's Haki Worked While He Slept | 1,773 | 61.7 | 54 | 1 | 3.0% | 0:36 | 68.7% |
-| 2026-11-11 | short | The Giant Prince Who Begged To Join Rocks' Crew | 2,888 | 60.5 | 53 | 1 | 1.8% | 0:39 | 86.7% |
-| 2026-11-29 | short | Sanji's Real Weakness Was Never His Kindness | 1,792 | 60.2 | 53 | 1 | 3.0% | 0:30 | 54.0% |
-| 2026-10-06 | short | One Piece's Final Boss Isn't Imu, It's Uranus | 4,921 | 59.0 | 104 | 2 | 2.1% | 0:46 | 91.7% |
-| 2026-10-07 | short | Why Luffy Couldn't Eat Ace's Fruit (Sabo Got It) | 4,661 | 56.5 | 100 | 5 | 2.1% | 0:31 | 71.5% |
-| 2026-11-07 | short | Without Sogeking, The Flag Never Burns | 2,867 | 55.4 | 66 | 1 | 2.3% | 0:27 | 52.8% |
-| 2026-11-06 | short | How Garling Climbed To The Five Elders | 2,787 | 52.9 | 47 | 1 | 1.7% | 0:52 | 96.3% |
-| 2026-11-14 | short | Nobody Has Proven Dragon Made That Storm | 2,328 | 52.0 | 52 | 4 | 2.2% | 0:25 | 52.1% |
-| 2026-11-12 | short | Hawkins Sabotaged Eustass Kid's New Arm Mid-Battle | 2,354 | 50.5 | 47 | 1 | 2.0% | 0:28 | 63.5% |
-| 2026-11-24 | short | Roger Heard The Poneglyphs But Couldn't Read Like Ohara | 1,739 | 50.0 | 44 | 1 | 2.5% | 0:40 | 73.5% |
-| 2026-11-18 | short | Jinbe And Ace Fought Five Days Over Whitebeard | 2,013 | 49.4 | 46 | 1 | 2.3% | 0:48 | 91.6% |
-| 2026-10-12 | short | Mihawk Never Lost. That Isn't Just Skill | 3,835 | 49.3 | 123 | 1 | 3.2% | 0:37 | 77.1% |
-| 2026-11-22 | short | Luffy Never Beat Crocodile Alone | 1,680 | 45.7 | 23 | 1 | 1.4% | 0:29 | 57.5% |
-| 2026-12-27 | long | Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It | 83 | 45.6 | 0 | 1 | 0.0% | - | - |
-| 2026-11-10 | short | Kizaru's First Move On Sabaody Wasn't A Fight | 2,177 | 44.7 | 29 | 1 | 1.3% | 0:26 | 65.3% |
-| 2026-12-25 | long | Every Straw Hat's Answer To Imu, Ranked By What Worked | 167 | 43.7 | 0 | 1 | 0.0% | - | - |
-| 2026-10-07 | short | Jiraiya's Final Message Was Written For Naruto | 3,580 | 43.4 | 102 | 2 | 2.8% | 0:40 | 79.5% |
-| 2026-10-15 | short | Luffy Made Brook's Promise Before Brook Existed | 3,236 | 43.3 | 75 | 3 | 2.3% | 0:36 | 64.8% |
-| 2026-11-13 | short | Madara Could Spot a Clone. So How Was He Fooled? | 1,953 | 42.8 | 40 | 1 | 2.0% | 0:35 | 83.1% |
-| 2026-10-08 | short | Blackbeard Wasn't Scared Of Shanks At Marineford | 3,449 | 41.9 | 69 | 5 | 2.0% | 0:40 | 78.5% |
-| 2026-11-04 | short | The Moment Katakuri's Family Failed Him | 2,283 | 41.8 | 32 | 2 | 1.4% | 0:27 | 64.6% |
-| 2026-11-01 | short | Nanami's Rule For Sorcerers Came From One Loss | 2,403 | 41.7 | 65 | 3 | 2.7% | 0:36 | 69.8% |
-| 2026-10-26 | short | Garp Trained Luffy Before Rayleigh Did | 2,644 | 41.5 | 86 | 5 | 3.3% | 0:27 | 76.9% |
-| 2026-10-08 | short | Joy Boy's Treasure Was Never Gold, It Was A Laugh | 3,378 | 41.3 | 92 | 1 | 2.7% | 0:40 | 80.3% |
-| 2026-11-21 | short | Crocodile Aimed At Toto To Get To Luffy | 1,558 | 41.3 | 22 | 1 | 1.4% | 0:19 | 57.3% |
-| 2026-11-01 | long | The Void Century: Everything Joy Boy Left Behind | 2,353 | 40.7 | 12 | 1 | 0.5% | 7:29 | 27.3% |
-| 2026-11-17 | short | Toji's Final Words Handed Gojo A Son To Raise | 1,664 | 39.9 | 41 | 1 | 2.5% | 0:30 | 64.0% |
-| 2026-10-16 | short | Jinbe Gave Luffy What Fisher Tiger Refused | 2,922 | 39.6 | 90 | 1 | 3.1% | 0:33 | 66.4% |
-| 2026-10-29 | short | Kuma's Devil Fruit Already Explained His Choice | 2,336 | 38.5 | 43 | 1 | 1.8% | 0:33 | 73.0% |
-| 2026-11-20 | short | Sanji Broke An Omen Panzer Before Luffy Arrived | 1,478 | 38.1 | 34 | 1 | 2.3% | 0:30 | 57.9% |
-| 2026-11-15 | short | Gaban's Axes Stopped a God's Finishing Move | 1,662 | 38.0 | 25 | 1 | 1.5% | 0:21 | 57.4% |
-| 2026-11-19 | short | Imu's Ailment Is A Ticking Clock Over Elbaph | 1,471 | 37.0 | 33 | 1 | 2.2% | 0:33 | 70.2% |
-| 2026-10-12 | short | The Sword That Hurt Sommers Belonged To Kuina | 2,809 | 36.2 | 93 | 3 | 3.3% | 0:35 | 75.3% |
-| 2026-11-07 | short | Without Usopp, Nami's Plan Falls Apart | 1,867 | 36.1 | 29 | 1 | 1.6% | 0:25 | 54.4% |
-| 2026-11-05 | short | Nagato's Name Lives On In Naruto | 1,856 | 34.6 | 49 | 5 | 2.6% | 0:33 | 73.2% |
-| 2026-11-02 | long | Why Itachi Never Used Tsukuyomi On Naruto | 1,871 | 33.2 | 8 | 2 | 0.4% | 2:02 | 16.4% |
-| 2026-11-17 | short | Toji's Bounty Timer Was Built To Bore Gojo | 1,371 | 32.8 | 29 | 3 | 2.1% | 0:36 | 69.9% |
-| 2026-11-03 | short | Akainu Aimed Past Ace At Luffy | 1,824 | 32.7 | 37 | 1 | 2.0% | 0:28 | 73.7% |
-| 2026-11-03 | long | Why Katakuri Respected Luffy More Than His Own Family | 1,800 | 32.2 | 9 | 1 | 0.5% | 2:58 | 23.3% |
-| 2026-11-12 | short | Eustass Kid's Metal Box Split Big Mom From Her Homies | 1,498 | 32.0 | 38 | 1 | 2.5% | 0:47 | 92.6% |
-| 2026-11-09 | short | Sukuna Abandoned Yuji For A Better Body | 1,590 | 32.0 | 38 | 2 | 2.4% | 0:33 | 59.9% |
-| 2026-10-18 | short | Kaido's Dragon Form Was His Trap, Not His Peak | 2,284 | 31.9 | 48 | 2 | 2.1% | 0:28 | 57.9% |
-| 2026-11-08 | short | Mother Carmel Was Actually A Trafficker | 1,611 | 31.8 | 37 | 1 | 2.3% | 0:39 | 70.5% |
-| 2026-10-20 | short | Smoker Abandoned His Post For One Pirate | 2,211 | 31.7 | 50 | 1 | 2.3% | 0:32 | 76.4% |
-| 2026-11-09 | short | Sukuna's Domain Beat Gojo's | 1,539 | 31.0 | 28 | 1 | 1.8% | 0:31 | 61.6% |
-| 2026-10-08 | short | What If Shanks Never Lost His Arm To The Sea King | 2,525 | 30.9 | 82 | 1 | 3.2% | 0:33 | 64.2% |
-| 2026-11-06 | short | Garling Designed God Valley For Profit | 1,587 | 30.1 | 34 | 1 | 2.1% | 0:36 | 69.5% |
-| 2026-11-08 | long | Sukuna Explained: The King of Curses' Full Story | 1,522 | 29.9 | 10 | 1 | 0.7% | 7:46 | 27.8% |
-| 2026-10-26 | short | Hyogoro Taught Luffy The Sharper Haki | 1,871 | 29.4 | 59 | 1 | 3.2% | 0:21 | 61.2% |
-| 2026-10-14 | short | Nami Was Never 7 Million Beli From Freedom | 2,225 | 29.4 | 89 | 2 | 4.0% | 0:36 | 69.4% |
-| 2026-11-18 | short | Jinbe Left Luffy One Message On Fish-Man Island | 1,191 | 29.3 | 23 | 1 | 1.9% | 0:28 | 54.2% |
-| 2026-10-19 | short | Itachi Never Put Naruto In Tsukuyomi. Here's Why | 2,041 | 28.8 | 59 | 1 | 2.9% | 0:33 | 64.0% |
-| 2026-10-29 | short | Kuma's Shutdown Command Failed Because Of Bonney | 1,723 | 28.4 | 44 | 1 | 2.6% | 0:32 | 64.4% |
-| 2026-10-31 | short | Momonosuke Already Refused Oden's Final Wish | 1,660 | 28.3 | 29 | 3 | 1.7% | 0:34 | 77.5% |
-| 2026-11-14 | short | Smoker Pointed Luffy At Gold Roger's Scaffold | 1,263 | 28.3 | 32 | 1 | 2.5% | 0:25 | 49.5% |
-| 2026-10-24 | short | Yuji's Shibuya Loss Was Sukuna's Setup | 1,828 | 27.8 | 67 | 4 | 3.7% | 0:23 | 57.0% |
-| 2026-10-09 | short | Did Loki Kill His Own King To Save Elbaph? | 2,201 | 27.3 | 84 | 1 | 3.8% | 0:28 | 55.5% |
-| 2026-12-06 | long | Danzo Explained: The Reason Hiruzen Let Him Live | 618 | 27.1 | 2 | 2 | 0.3% | 4:17 | 16.0% |
-| 2026-11-01 | short | Nanami's One Edge On Mahito Was Gone By Shibuya | 1,561 | 27.0 | 38 | 3 | 2.4% | 0:38 | 75.3% |
-| 2026-10-22 | short | Buggy Is the Cross Guild's Figurehead, Not Its Brain | 1,793 | 26.5 | 54 | 1 | 3.0% | 0:34 | 76.4% |
-| 2026-10-30 | short | Doflamingo's Birdcage Trapped Himself, Not His Enemies | 1,568 | 26.2 | 38 | 1 | 2.4% | 0:46 | 96.1% |
-| 2026-10-10 | short | Losing To Luffy Is What Saved Crocodile | 2,034 | 25.5 | 72 | 1 | 3.5% | 0:29 | 61.9% |
-| 2026-10-15 | short | Itachi's Crow Was Never Meant To Save Itachi | 1,902 | 25.4 | 56 | 1 | 2.9% | 0:36 | 70.1% |
-| 2026-10-08 | short | Naruto Adopted Kawaki Because Of Nagato, Not Pity | 2,065 | 25.3 | 64 | 1 | 3.1% | 0:40 | 75.5% |
-| 2026-10-24 | short | Yuji Pulled Sukuna Out Of Megumi's Body | 1,657 | 25.2 | 74 | 1 | 4.5% | 0:27 | 59.4% |
-| 2026-11-13 | short | Hashirama Offered His Own Life for Peace | 1,149 | 25.1 | 37 | 1 | 3.2% | 0:28 | 66.8% |
-| 2026-11-05 | short | Jiraiya Almost Walked Away From Three Orphans | 1,349 | 25.1 | 30 | 1 | 2.2% | 0:28 | 62.8% |
-| 2026-10-16 | short | Franky's Fire Kept Pluton Away From Elbaf's Tree | 1,763 | 23.9 | 74 | 5 | 4.2% | 0:37 | 74.8% |
-| 2026-10-14 | short | Corazon Didn't Save Law, He Paid Law's Price | 1,800 | 23.8 | 76 | 2 | 4.2% | 0:37 | 70.0% |
-| 2026-10-13 | short | Vegapunk's Egghead Ending Was Planned (One Piece) | 1,803 | 23.5 | 78 | 1 | 4.3% | 0:37 | 70.0% |
-| 2026-10-17 | short | Sukuna Saved Megumi Because He Wanted His Body | 1,671 | 23.0 | 58 | 1 | 3.5% | 0:51 | 90.2% |
-| 2026-10-30 | short | Law Let Doflamingo Capture Him On Purpose | 1,370 | 23.0 | 37 | 3 | 2.7% | 0:45 | 86.7% |
-| 2026-10-31 | short | Yamato's War With Kaidou Is Built On One Page | 1,349 | 23.0 | 25 | 1 | 1.9% | 0:28 | 59.8% |
-| 2026-10-08 | short | Kuma Didn't Scatter The Straw Hats, He Delivered Them | 1,833 | 22.5 | 69 | 1 | 3.8% | 0:24 | 54.9% |
-| 2026-10-21 | short | Shirahoshi's Crying Is The Weapon Fans Laughed At | 1,539 | 22.4 | 53 | 1 | 3.4% | 0:35 | 72.0% |
-| 2026-11-27 | long | Luffy, Zoro And Sanji's Awakening Was Built In 1197 | 712 | 22.4 | 4 | 1 | 0.6% | 2:36 | 24.1% |
-| 2026-10-25 | short | Naruto Beat Pain Without Out-Hurting Him | 1,427 | 22.1 | 59 | 2 | 4.1% | 0:27 | 71.4% |
-| 2026-10-20 | short | Why Bartolomeo Bows Before Luffy's Ship Itself | 1,500 | 21.5 | 51 | 1 | 3.4% | 0:38 | 81.2% |
-| 2026-10-07 | short | Luffy Takes Akainu's Hit For Ace (One Piece 574) | 1,776 | 21.5 | 43 | 1 | 2.4% | 0:33 | 73.5% |
-| 2026-10-11 | short | Sanji Beat Judge Without Winning A Fight | 1,637 | 20.8 | 49 | 1 | 3.0% | 0:35 | 67.9% |
-| 2026-10-18 | short | Zoro's Haki Came From A Sword, Not A Teacher | 1,474 | 20.5 | 48 | 2 | 3.3% | 0:36 | 76.4% |
-| 2026-11-08 | short | Mother Carmel Vanished On Her Birthday | 1,022 | 20.1 | 15 | 1 | 1.5% | 0:18 | 37.6% |
-| 2026-10-21 | short | Choso Felt Yuji's Ending Coming Before Yuji Did | 1,384 | 20.1 | 87 | 2 | 6.3% | 0:27 | 65.7% |
-| 2026-11-03 | short | Akainu Weaponized A 20-Year Grudge | 1,118 | 20.1 | 24 | 1 | 2.1% | 0:26 | 63.6% |
-| 2026-10-17 | long | Why Zoro Never Learned Haki Like Luffy | 1,453 | 20.1 | 1 | 1 | 0.1% | 2:12 | 18.3% |
-| 2026-12-28 | long | Every Knight Of God's Weakness Explained, And Who Pays For It | 8 | 19.8 | 0 | 1 | 0.0% | - | - |
-| 2026-12-21 | long | Luffy vs Nika: Whose Heartbeat Is Playing the Drums? | 140 | 18.9 | 2 | 1 | 1.4% | - | - |
-| 2026-10-25 | short | Naruto's Pain Undid His Own Lesson | 1,223 | 18.9 | 40 | 2 | 3.3% | 0:20 | 58.0% |
-| 2026-10-28 | short | Minato Rejected Kushina's Plan To End The Nine-Tails | 1,159 | 18.8 | 38 | 1 | 3.3% | 0:27 | 65.3% |
-| 2026-10-07 | short | Luffy Wasn't There When Sabo Died (One Piece 585) | 1,538 | 18.6 | 35 | 2 | 2.3% | 0:23 | 56.1% |
-| 2026-10-13 | short | Gojo's One Choice Gave Kenjaku Geto's Face | 1,406 | 18.3 | 67 | 1 | 4.8% | 0:24 | 46.2% |
-| 2026-10-28 | short | Naruto's Childhood Pranks Were Never About Being Funny | 1,124 | 18.2 | 37 | 1 | 3.3% | 0:25 | 61.3% |
-| 2026-10-11 | short | Gojo Wasn't Beaten By Power, Just One Familiar Face | 1,422 | 18.1 | 60 | 2 | 4.2% | 0:23 | 47.8% |
-| 2026-10-15 | long | What If Franky Kept The Pluton Blueprints? | 1,349 | 18.1 | 3 | 4 | 0.2% | 1:57 | 15.8% |
-| 2026-10-10 | long | Dragon Baited The Knights Of God Out Of Mary Geoise | 1,430 | 18.0 | 10 | 3 | 0.7% | 2:44 | 21.1% |
-| 2026-10-09 | short | Zoro Had To Lose To Mihawk To Beat Sommers | 1,442 | 17.9 | 50 | 1 | 3.5% | 0:26 | 57.5% |
-| 2026-11-25 | long | Every Gear Of Luffy Explained: From Gear 2 To Gear 6 | 586 | 17.3 | 2 | 1 | 0.3% | 4:25 | 17.1% |
-| 2026-10-07 | short | Toji Killed Gojo First, And Made Him Unbeatable | 1,442 | 17.3 | 54 | 2 | 3.7% | 0:38 | 66.8% |
-| 2026-10-10 | short | Shisui Saved The Uchiha Clan And Vanished | 1,373 | 17.2 | 57 | 1 | 4.2% | 0:37 | 66.1% |
-| 2026-10-23 | short | Robin Walked Through Blueno's Door On Purpose | 1,143 | 17.1 | 44 | 2 | 3.8% | 0:27 | 50.6% |
-| 2026-10-19 | short | Only Rubber Could Touch the Sky God Enel | 1,205 | 17.1 | 45 | 1 | 3.7% | 0:27 | 66.0% |
-| 2026-10-27 | short | Shanks Stopped Marineford One Day Before It Started | 1,025 | 16.4 | 32 | 1 | 3.1% | 0:27 | 53.8% |
-| 2026-10-11 | long | Mihawk Has Had Conqueror's Haki This Whole Time | 1,287 | 16.3 | 14 | 7 | 1.1% | 3:41 | 26.2% |
-| 2026-10-23 | short | Luffy Burned That Flag For One Sentence | 1,071 | 16.1 | 34 | 2 | 3.2% | 0:28 | 58.4% |
-| 2026-10-09 | long | What If Zoro Lost Against Mihawk? | 1,297 | 16.1 | 4 | 2 | 0.3% | 1:06 | 10.1% |
-| 2026-11-30 | long | Why Rayleigh Left Luffy Alone On Rusukaina | 456 | 16.1 | 2 | 1 | 0.4% | 2:49 | 23.7% |
-| 2026-10-27 | short | Shanks Let Blackbeard Walk Away From Marineford | 998 | 15.9 | 29 | 3 | 2.9% | 0:26 | 46.6% |
-| 2026-10-16 | long | Blackbeard Raided Drum Island For Chopper (1177) | 1,156 | 15.7 | 1 | 1 | 0.1% | 2:37 | 20.3% |
-| 2026-10-17 | short | Blackbeard Raided Drum For Chopper's Fruit | 1,134 | 15.6 | 24 | 1 | 2.1% | 0:32 | 56.1% |
-| 2026-10-25 | long | Who Taught Luffy Haki? Garp Built The Body First | 998 | 15.4 | 8 | 2 | 0.8% | 5:24 | 20.3% |
-| 2026-10-07 | short | The Brothers' Cup In Chapter 585 Was A Prophecy | 1,217 | 14.6 | 35 | 2 | 2.9% | 0:36 | 61.5% |
-| 2026-11-29 | long | Haki Explained: A Promise, Not A Power | 435 | 14.6 | 4 | 2 | 0.9% | 5:25 | 20.2% |
-| 2026-10-21 | long | Why Buggy's Clown Fruit Was Underrated in the Final Saga | 990 | 14.4 | 3 | 1 | 0.3% | 2:29 | 19.9% |
-| 2026-11-15 | long | Sabo Explained: Why His Oath Outlived Every Pirate Crew | 560 | 12.8 | 1 | 1 | 0.2% | 2:53 | 11.1% |
-| 2026-10-08 | short | Sukuna Saw Yuji's Black Flash Coming And Still Lost | 1,026 | 12.5 | 38 | 2 | 3.7% | 0:31 | 63.9% |
-| 2026-12-07 | long | Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap | 258 | 12.1 | 1 | 1 | 0.4% | - | - |
-| 2026-11-07 | long | Big Mom Never Recovered From Losing Mother Carmel | 599 | 11.6 | 3 | 1 | 0.5% | 3:09 | 24.4% |
-| 2026-10-14 | long | One Piece Ends With Brook's Promise, Not The Treasure | 863 | 11.4 | 0 | 1 | 0.0% | 2:25 | 19.7% |
-| 2026-10-07 | long | What If Luffy Joined The Marines? | 933 | 11.3 | 4 | 3 | 0.4% | 1:17 | 14.3% |
-| 2026-12-02 | long | Boa Hancock Kept Her Vow To Luffy For Years | 294 | 11.0 | 4 | 1 | 1.4% | 2:13 | 24.8% |
-| 2026-11-16 | long | Toji Was The Only Sorcerer Who Could Have Ended Gojo | 438 | 10.2 | 4 | 3 | 0.9% | 1:20 | 11.0% |
-| 2026-10-19 | long | Why Bartolomeo Idolizes Luffy More Than Anyone | 723 | 10.2 | 9 | 4 | 1.2% | 2:20 | 19.0% |
-| 2026-10-26 | long | Why Shanks Stopped The War At Marineford | 644 | 10.1 | 0 | 2 | 0.0% | 2:03 | 16.1% |
-| 2026-11-04 | long | Jiraiya Chose Nagato Before He Ever Chose Naruto | 552 | 10.1 | 1 | 1 | 0.2% | 2:16 | 16.7% |
-| 2026-10-20 | long | Shirahoshi's Tears Were The Plot's Hidden Trigger | 685 | 9.8 | 3 | 1 | 0.4% | 1:21 | 11.4% |
-| 2026-10-28 | long | Why Kuma Gave Up His Mind For Bonney | 540 | 8.7 | 0 | 3 | 0.0% | 2:18 | 17.8% |
-| 2026-11-12 | long | Why Hashirama Never Stopped Trusting Madara | 391 | 8.4 | 5 | 1 | 1.3% | 2:52 | 21.7% |
-| 2026-11-23 | long | Sabo Let The World Believe He Was Gone | 295 | 8.3 | 4 | 1 | 1.4% | 3:27 | 28.2% |
-| 2026-10-11 | long | Sanji Lost To Judge, Then Won Where It Mattered | 645 | 8.2 | 2 | 1 | 0.3% | 1:55 | 15.7% |
-| 2026-10-18 | long | Why Enel Had to Fight Luffy in the Sky Island | 583 | 8.1 | 1 | 1 | 0.2% | 1:34 | 14.2% |
-| 2026-11-05 | long | Garling Led God Valley, Then Got Promoted For It | 420 | 7.8 | 0 | 1 | 0.0% | 2:21 | 23.9% |
-| 2026-12-09 | long | The Void Century's Real Villain Was Its Silence | 151 | 7.6 | 2 | 2 | 1.3% | - | - |
-| 2026-11-10 | long | Blackbeard Is Quietly Rebuilding His Father's Crew | 369 | 7.6 | 7 | 1 | 1.9% | 4:10 | 33.0% |
-| 2026-10-23 | long | Yuji Itadori: Why Yuji Had To Lose Before Sukuna Could Win | 488 | 7.3 | 3 | 1 | 0.6% | 1:50 | 15.9% |
-| 2026-11-09 | long | Kizaru's Calm Finally Cracked At Egghead | 350 | 7.0 | 0 | 1 | 0.0% | 2:01 | 16.0% |
-| 2026-10-16 | long | Why Megumi Was Always Going to Lose Sukuna's Shikigami Trap | 504 | 6.9 | 4 | 1 | 0.8% | 1:31 | 12.3% |
-| 2026-11-22 | long | Ohara Explained: Why Its Books Were Never Just History | 247 | 6.7 | 0 | 1 | 0.0% | - | - |
-| 2026-11-14 | long | Scopper Gaban Really Was Roger's Second Strongest Pirate | 292 | 6.5 | 0 | 1 | 0.0% | 2:55 | 27.9% |
-| 2026-10-14 | long | What If Itachi Never Put The Crow In Naruto? | 491 | 6.5 | 4 | 1 | 0.8% | 1:32 | 12.0% |
-| 2026-10-13 | long | What If Nami Paid Arlong The Full 100 Million? | 436 | 5.7 | 6 | 1 | 1.4% | 1:29 | 11.9% |
-| 2026-10-29 | long | Doflamingo Lost Dressrosa The Moment Law Showed Up | 317 | 5.2 | 4 | 5 | 1.3% | 2:19 | 18.8% |
-| 2026-11-11 | long | Eustass Kid's Pride Beat Kaido, Then Cost Him Everything | 246 | 5.1 | 4 | 1 | 1.6% | - | - |
-| 2026-10-27 | long | Minato Sealed The Nine-Tails Inside Naruto On Purpose | 316 | 5.0 | 0 | 1 | 0.0% | 1:03 | 8.4% |
+| 2026-12-29 | short | Garling Was Immortal For Decades And Still Got Old | 1,108 | 1494.5 | 18 | 3 | 1.6% | - | - |
+| 2026-12-28 | short | Brook Dropped The Esperia Clue 700 Chapters Early | 1,043 | 598.9 | 19 | 1 | 1.8% | - | - |
+| 2026-12-27 | short | Gunko Kept Playing Brook's Songs Without Knowing Why | 1,247 | 454.9 | 28 | 1 | 2.2% | 0:27 | 43.0% |
+| 2026-12-26 | short | Usopp Called Imu A Coward, Then Argued Joy Boy's Side | 1,153 | 308.2 | 23 | 1 | 2.0% | 0:30 | 47.8% |
+| 2026-12-25 | short | Chopper Undid Imu's Demon Curse With One Swipe | 1,201 | 253.3 | 26 | 1 | 2.2% | 0:32 | 53.2% |
+| 2026-12-24 | short | The Gorosei Only Live As Long As Imu Allows | 1,279 | 222.8 | 14 | 1 | 1.1% | 0:38 | 62.4% |
+| 2026-12-23 | short | Imu Confessed His Oldest Trick Before Lili's Letter | 1,336 | 198.2 | 21 | 1 | 1.6% | 0:31 | 55.2% |
+| 2026-12-22 | short | Gaban's Jailer Beasts Warning Was Planted in Chapter 544 | 1,476 | 190.7 | 17 | 2 | 1.2% | 0:35 | 55.2% |
+| 2026-12-02 | short | Rayleigh's Question Predicted Luffy vs Katakuri | 4,159 | 149.9 | 112 | 2 | 2.7% | 0:42 | 76.1% |
+| 2026-12-05 | short | Kizaru's Friends Make His Attacks Hurt More | 2,623 | 106.0 | 52 | 1 | 2.0% | 0:26 | 70.3% |
+| 2026-12-06 | short | Kizaru's Egghead Fight Was Built To Sell Gear 5 | 2,458 | 103.5 | 52 | 1 | 2.1% | 0:33 | 79.3% |
+| 2026-11-02 | short | Joy Boy Is The One Person Imu Still Fears | 5,902 | 102.2 | 123 | 1 | 2.1% | 0:38 | 90.3% |
+| 2026-12-08 | short | Danzo Used Shisui's Eye For The Opposite Job | 2,119 | 97.5 | 45 | 4 | 2.1% | 0:39 | 72.5% |
+| 2026-11-28 | short | Mihawk Gave Zoro His Haki Secret As A Riddle | 2,991 | 94.2 | 74 | 1 | 2.5% | 0:34 | 65.8% |
+| 2026-12-10 | short | Ohara's Scholars Hid Their Books In A Lake | 1,835 | 93.0 | 38 | 1 | 2.1% | 0:28 | 63.9% |
+| 2026-11-02 | short | Joy Boy Broke A Promise Nobody's Ever Finished | 5,039 | 87.4 | 92 | 1 | 1.8% | 0:41 | 91.4% |
+| 2026-11-25 | short | Luffy Rejected The Sabo Newspaper Story Instantly | 2,679 | 77.1 | 80 | 1 | 3.0% | 0:33 | 65.0% |
+| 2026-12-11 | short | Nefertari Lili Vanished From Every Record But One | 1,429 | 76.2 | 37 | 1 | 2.6% | 0:31 | 61.9% |
+| 2026-11-11 | short | The Island Rocks Ruled Before Blackbeard Ever Did | 3,618 | 74.4 | 44 | 1 | 1.2% | 0:36 | 86.2% |
+| 2026-11-10 | short | Only Marco Pulled Kizaru Into A Real Fight | 3,685 | 74.1 | 57 | 2 | 1.5% | 0:37 | 91.5% |
+| 2026-10-08 | short | Zoro's Swords All Trace Back To Wano's Samurai | 6,068 | 73.4 | 160 | 1 | 2.6% | 0:40 | 75.7% |
+| 2026-12-23 | long | Imu Has Never Won Without A Hostage | 487 | 71.6 | 1 | 2 | 0.2% | 2:13 | 18.8% |
+| 2026-11-23 | short | Aokiji Let Robin Escape Ohara For Saul's Sake | 2,578 | 70.2 | 94 | 1 | 3.6% | 0:37 | 73.0% |
+| 2026-11-04 | short | Luffy Covered His Secret With Respect | 3,891 | 69.8 | 63 | 1 | 1.6% | 0:39 | 95.4% |
+| 2026-12-01 | short | Koby Heard Every Voice At Marineford | 2,001 | 69.6 | 70 | 1 | 3.5% | 0:45 | 83.8% |
+| 2026-11-27 | short | Imu Keeps A Straw Hat Frozen Under Pangaea Castle | 2,257 | 68.9 | 42 | 1 | 1.9% | 0:34 | 70.4% |
+| 2026-12-04 | short | Hancock Bluffed Blackbeard While He Choked Her | 1,751 | 68.0 | 54 | 4 | 3.1% | 0:32 | 66.8% |
+| 2026-10-22 | short | Buggy's Chop-Chop Fruit Makes Swords Useless | 4,606 | 67.0 | 132 | 4 | 2.9% | 0:31 | 88.3% |
+| 2026-12-09 | short | Shanks Walked Out And Harald Paid The Price | 1,379 | 66.5 | 31 | 1 | 2.2% | 0:30 | 60.5% |
+| 2026-11-15 | short | Zoro Had Supreme King Haki and Never Noticed | 2,905 | 65.1 | 45 | 1 | 1.5% | 0:31 | 72.4% |
+| 2026-10-07 | short | Garp Raised Kuzan, Then Failed Luffy (One Piece) | 5,381 | 64.2 | 113 | 1 | 2.1% | 0:29 | 67.6% |
+| 2026-12-07 | short | Hiruzen Walked Into Root And Asked For One Man | 1,435 | 63.1 | 30 | 1 | 2.1% | 0:33 | 63.8% |
+| 2026-11-26 | short | Katakuri Saw The Future And Still Lost His Calm | 2,125 | 63.0 | 49 | 1 | 2.3% | 0:40 | 77.5% |
+| 2026-12-03 | short | Hancock Bet Her Warlord Seat On One Kick | 1,631 | 61.0 | 48 | 1 | 2.9% | 0:27 | 56.7% |
+| 2026-11-30 | short | Whitebeard's Haki Worked While He Slept | 1,773 | 59.6 | 54 | 1 | 3.0% | 0:36 | 68.7% |
+| 2026-11-11 | short | The Giant Prince Who Begged To Join Rocks' Crew | 2,892 | 59.3 | 53 | 1 | 1.8% | 0:39 | 86.7% |
+| 2026-11-29 | short | Sanji's Real Weakness Was Never His Kindness | 1,792 | 58.3 | 53 | 1 | 3.0% | 0:30 | 54.0% |
+| 2026-10-06 | short | One Piece's Final Boss Isn't Imu, It's Uranus | 4,921 | 58.3 | 104 | 2 | 2.1% | 0:46 | 91.7% |
+| 2026-10-07 | short | Why Luffy Couldn't Eat Ace's Fruit (Sabo Got It) | 4,661 | 55.9 | 100 | 5 | 2.1% | 0:31 | 71.5% |
+| 2026-11-07 | short | Without Sogeking, The Flag Never Burns | 2,868 | 54.4 | 66 | 1 | 2.3% | 0:27 | 52.8% |
+| 2026-11-06 | short | How Garling Climbed To The Five Elders | 2,787 | 52.0 | 47 | 1 | 1.7% | 0:52 | 96.3% |
+| 2026-11-14 | short | Nobody Has Proven Dragon Made That Storm | 2,329 | 50.9 | 52 | 4 | 2.2% | 0:25 | 52.1% |
+| 2026-11-12 | short | Hawkins Sabotaged Eustass Kid's New Arm Mid-Battle | 2,358 | 49.5 | 47 | 1 | 2.0% | 0:28 | 63.5% |
+| 2026-10-12 | short | Mihawk Never Lost. That Isn't Just Skill | 3,837 | 48.7 | 123 | 1 | 3.2% | 0:37 | 77.1% |
+| 2026-11-24 | short | Roger Heard The Poneglyphs But Couldn't Read Like Ohara | 1,739 | 48.7 | 44 | 1 | 2.5% | 0:40 | 73.5% |
+| 2026-11-18 | short | Jinbe And Ace Fought Five Days Over Whitebeard | 2,013 | 48.2 | 46 | 1 | 2.3% | 0:48 | 91.6% |
+| 2026-12-27 | long | Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It | 131 | 46.7 | 0 | 1 | 0.0% | - | - |
+| 2026-11-22 | short | Luffy Never Beat Crocodile Alone | 1,680 | 44.5 | 23 | 1 | 1.4% | 0:29 | 57.5% |
+| 2026-11-10 | short | Kizaru's First Move On Sabaody Wasn't A Fight | 2,178 | 43.9 | 29 | 1 | 1.3% | 0:26 | 65.3% |
+| 2026-10-07 | short | Jiraiya's Final Message Was Written For Naruto | 3,582 | 42.9 | 102 | 2 | 2.8% | 0:40 | 79.5% |
+| 2026-10-15 | short | Luffy Made Brook's Promise Before Brook Existed | 3,236 | 42.8 | 75 | 3 | 2.3% | 0:36 | 64.8% |
+| 2026-11-13 | short | Madara Could Spot a Clone. So How Was He Fooled? | 1,954 | 41.9 | 40 | 1 | 2.0% | 0:35 | 83.1% |
+| 2026-10-08 | short | Blackbeard Wasn't Scared Of Shanks At Marineford | 3,449 | 41.4 | 69 | 5 | 2.0% | 0:40 | 78.5% |
+| 2026-11-04 | short | The Moment Katakuri's Family Failed Him | 2,286 | 41.1 | 32 | 2 | 1.4% | 0:27 | 64.6% |
+| 2026-11-01 | short | Nanami's Rule For Sorcerers Came From One Loss | 2,403 | 41.0 | 65 | 3 | 2.7% | 0:36 | 69.8% |
+| 2026-10-26 | short | Garp Trained Luffy Before Rayleigh Did | 2,647 | 40.9 | 86 | 5 | 3.2% | 0:27 | 76.9% |
+| 2026-10-08 | short | Joy Boy's Treasure Was Never Gold, It Was A Laugh | 3,378 | 40.8 | 92 | 1 | 2.7% | 0:40 | 80.3% |
+| 2026-11-21 | short | Crocodile Aimed At Toto To Get To Luffy | 1,565 | 40.4 | 22 | 1 | 1.4% | 0:19 | 57.3% |
+| 2026-11-01 | long | The Void Century: Everything Joy Boy Left Behind | 2,353 | 40.0 | 12 | 1 | 0.5% | 7:29 | 27.3% |
+| 2026-10-16 | short | Jinbe Gave Luffy What Fisher Tiger Refused | 2,925 | 39.1 | 90 | 1 | 3.1% | 0:33 | 66.4% |
+| 2026-11-17 | short | Toji's Final Words Handed Gojo A Son To Raise | 1,664 | 39.0 | 41 | 1 | 2.5% | 0:30 | 64.0% |
+| 2026-10-29 | short | Kuma's Devil Fruit Already Explained His Choice | 2,336 | 37.9 | 43 | 1 | 1.8% | 0:33 | 73.0% |
+| 2026-11-20 | short | Sanji Broke An Omen Panzer Before Luffy Arrived | 1,478 | 37.2 | 34 | 1 | 2.3% | 0:30 | 57.9% |
+| 2026-11-15 | short | Gaban's Axes Stopped a God's Finishing Move | 1,662 | 37.1 | 25 | 1 | 1.5% | 0:21 | 57.4% |
+| 2026-11-19 | short | Imu's Ailment Is A Ticking Clock Over Elbaph | 1,471 | 36.1 | 33 | 1 | 2.2% | 0:33 | 70.2% |
+| 2026-10-12 | short | The Sword That Hurt Sommers Belonged To Kuina | 2,810 | 35.7 | 93 | 3 | 3.3% | 0:35 | 75.3% |
+| 2026-11-07 | short | Without Usopp, Nami's Plan Falls Apart | 1,868 | 35.5 | 29 | 1 | 1.6% | 0:25 | 54.4% |
+| 2026-12-25 | long | Every Straw Hat's Answer To Imu, Ranked By What Worked | 167 | 34.8 | 0 | 1 | 0.0% | - | - |
+| 2026-11-05 | short | Nagato's Name Lives On In Naruto | 1,861 | 34.1 | 49 | 5 | 2.6% | 0:33 | 73.2% |
+| 2026-11-02 | long | Why Itachi Never Used Tsukuyomi On Naruto | 1,871 | 32.6 | 8 | 2 | 0.4% | 2:02 | 16.4% |
+| 2026-11-03 | short | Akainu Aimed Past Ace At Luffy | 1,825 | 32.2 | 37 | 1 | 2.0% | 0:28 | 73.7% |
+| 2026-11-17 | short | Toji's Bounty Timer Was Built To Bore Gojo | 1,372 | 32.1 | 29 | 3 | 2.1% | 0:36 | 69.9% |
+| 2026-11-03 | long | Why Katakuri Respected Luffy More Than His Own Family | 1,800 | 31.7 | 9 | 1 | 0.5% | 2:58 | 23.3% |
+| 2026-10-18 | short | Kaido's Dragon Form Was His Trap, Not His Peak | 2,291 | 31.5 | 48 | 2 | 2.1% | 0:28 | 57.9% |
+| 2026-11-12 | short | Eustass Kid's Metal Box Split Big Mom From Her Homies | 1,498 | 31.4 | 38 | 1 | 2.5% | 0:47 | 92.6% |
+| 2026-11-09 | short | Sukuna Abandoned Yuji For A Better Body | 1,590 | 31.3 | 38 | 2 | 2.4% | 0:33 | 59.9% |
+| 2026-10-20 | short | Smoker Abandoned His Post For One Pirate | 2,212 | 31.3 | 50 | 1 | 2.3% | 0:32 | 76.4% |
+| 2026-11-08 | short | Mother Carmel Was Actually A Trafficker | 1,612 | 31.2 | 37 | 1 | 2.3% | 0:39 | 70.5% |
+| 2026-10-08 | short | What If Shanks Never Lost His Arm To The Sea King | 2,525 | 30.5 | 82 | 1 | 3.2% | 0:33 | 64.2% |
+| 2026-11-09 | short | Sukuna's Domain Beat Gojo's | 1,539 | 30.4 | 28 | 1 | 1.8% | 0:31 | 61.6% |
+| 2026-11-06 | short | Garling Designed God Valley For Profit | 1,588 | 29.5 | 34 | 1 | 2.1% | 0:36 | 69.5% |
+| 2026-11-08 | long | Sukuna Explained: The King of Curses' Full Story | 1,523 | 29.4 | 10 | 1 | 0.7% | 7:46 | 27.8% |
+| 2026-10-14 | short | Nami Was Never 7 Million Beli From Freedom | 2,225 | 29.0 | 89 | 2 | 4.0% | 0:36 | 69.4% |
+| 2026-10-26 | short | Hyogoro Taught Luffy The Sharper Haki | 1,872 | 29.0 | 59 | 1 | 3.2% | 0:21 | 61.1% |
+| 2026-11-18 | short | Jinbe Left Luffy One Message On Fish-Man Island | 1,191 | 28.6 | 23 | 1 | 1.9% | 0:28 | 54.2% |
+| 2026-10-19 | short | Itachi Never Put Naruto In Tsukuyomi. Here's Why | 2,044 | 28.5 | 59 | 1 | 2.9% | 0:33 | 64.0% |
+| 2026-10-29 | short | Kuma's Shutdown Command Failed Because Of Bonney | 1,723 | 27.9 | 44 | 1 | 2.6% | 0:32 | 64.4% |
+| 2026-10-31 | short | Momonosuke Already Refused Oden's Final Wish | 1,660 | 27.8 | 29 | 3 | 1.7% | 0:34 | 77.5% |
+| 2026-11-14 | short | Smoker Pointed Luffy At Gold Roger's Scaffold | 1,263 | 27.7 | 32 | 1 | 2.5% | 0:25 | 49.5% |
+| 2026-10-24 | short | Yuji's Shibuya Loss Was Sukuna's Setup | 1,828 | 27.4 | 67 | 4 | 3.7% | 0:23 | 57.0% |
+| 2026-10-09 | short | Did Loki Kill His Own King To Save Elbaph? | 2,201 | 27.0 | 84 | 1 | 3.8% | 0:28 | 55.5% |
+| 2026-11-01 | short | Nanami's One Edge On Mahito Was Gone By Shibuya | 1,561 | 26.6 | 38 | 3 | 2.4% | 0:38 | 75.3% |
+| 2026-10-22 | short | Buggy Is the Cross Guild's Figurehead, Not Its Brain | 1,793 | 26.1 | 54 | 1 | 3.0% | 0:34 | 76.4% |
+| 2026-12-06 | long | Danzo Explained: The Reason Hiruzen Let Him Live | 619 | 26.0 | 2 | 2 | 0.3% | 4:17 | 16.0% |
+| 2026-10-30 | short | Doflamingo's Birdcage Trapped Himself, Not His Enemies | 1,570 | 25.8 | 38 | 1 | 2.4% | 0:46 | 96.1% |
+| 2026-10-10 | short | Losing To Luffy Is What Saved Crocodile | 2,035 | 25.2 | 72 | 1 | 3.5% | 0:29 | 61.9% |
+| 2026-10-15 | short | Itachi's Crow Was Never Meant To Save Itachi | 1,904 | 25.1 | 56 | 1 | 2.9% | 0:36 | 70.2% |
+| 2026-10-08 | short | Naruto Adopted Kawaki Because Of Nagato, Not Pity | 2,066 | 25.0 | 64 | 1 | 3.1% | 0:40 | 75.5% |
+| 2026-10-24 | short | Yuji Pulled Sukuna Out Of Megumi's Body | 1,657 | 24.9 | 74 | 1 | 4.5% | 0:27 | 59.4% |
+| 2026-11-05 | short | Jiraiya Almost Walked Away From Three Orphans | 1,349 | 24.6 | 30 | 1 | 2.2% | 0:28 | 62.8% |
+| 2026-11-13 | short | Hashirama Offered His Own Life for Peace | 1,149 | 24.6 | 37 | 1 | 3.2% | 0:28 | 66.8% |
+| 2026-10-16 | short | Franky's Fire Kept Pluton Away From Elbaf's Tree | 1,763 | 23.6 | 74 | 5 | 4.2% | 0:37 | 74.8% |
+| 2026-10-14 | short | Corazon Didn't Save Law, He Paid Law's Price | 1,800 | 23.5 | 76 | 2 | 4.2% | 0:37 | 70.0% |
+| 2026-10-13 | short | Vegapunk's Egghead Ending Was Planned (One Piece) | 1,803 | 23.2 | 78 | 1 | 4.3% | 0:37 | 70.0% |
+| 2026-10-17 | short | Sukuna Saved Megumi Because He Wanted His Body | 1,672 | 22.7 | 58 | 1 | 3.5% | 0:51 | 90.2% |
+| 2026-10-30 | short | Law Let Doflamingo Capture Him On Purpose | 1,370 | 22.6 | 37 | 3 | 2.7% | 0:45 | 86.7% |
+| 2026-10-31 | short | Yamato's War With Kaidou Is Built On One Page | 1,349 | 22.6 | 25 | 1 | 1.9% | 0:28 | 59.8% |
+| 2026-10-08 | short | Kuma Didn't Scatter The Straw Hats, He Delivered Them | 1,833 | 22.2 | 69 | 1 | 3.8% | 0:24 | 54.9% |
+| 2026-10-21 | short | Shirahoshi's Crying Is The Weapon Fans Laughed At | 1,541 | 22.1 | 53 | 1 | 3.4% | 0:35 | 72.0% |
+| 2026-10-25 | short | Naruto Beat Pain Without Out-Hurting Him | 1,427 | 21.7 | 59 | 2 | 4.1% | 0:27 | 71.4% |
+| 2026-11-27 | long | Luffy, Zoro And Sanji's Awakening Was Built In 1197 | 712 | 21.7 | 4 | 1 | 0.6% | 2:36 | 24.1% |
+| 2026-10-07 | short | Luffy Takes Akainu's Hit For Ace (One Piece 574) | 1,778 | 21.3 | 43 | 1 | 2.4% | 0:33 | 73.5% |
+| 2026-10-20 | short | Why Bartolomeo Bows Before Luffy's Ship Itself | 1,501 | 21.2 | 51 | 1 | 3.4% | 0:38 | 81.2% |
+| 2026-10-11 | short | Sanji Beat Judge Without Winning A Fight | 1,647 | 20.7 | 49 | 1 | 3.0% | 0:35 | 67.8% |
+| 2026-10-18 | short | Zoro's Haki Came From A Sword, Not A Teacher | 1,474 | 20.3 | 48 | 2 | 3.3% | 0:36 | 76.4% |
+| 2026-10-21 | short | Choso Felt Yuji's Ending Coming Before Yuji Did | 1,384 | 19.8 | 87 | 2 | 6.3% | 0:27 | 65.7% |
+| 2026-10-17 | long | Why Zoro Never Learned Haki Like Luffy | 1,453 | 19.8 | 1 | 1 | 0.1% | 2:12 | 18.3% |
+| 2026-11-08 | short | Mother Carmel Vanished On Her Birthday | 1,022 | 19.8 | 15 | 1 | 1.5% | 0:18 | 37.5% |
+| 2026-11-03 | short | Akainu Weaponized A 20-Year Grudge | 1,118 | 19.7 | 24 | 1 | 2.1% | 0:26 | 63.6% |
+| 2026-10-25 | short | Naruto's Pain Undid His Own Lesson | 1,223 | 18.6 | 40 | 2 | 3.3% | 0:20 | 58.0% |
+| 2026-10-28 | short | Minato Rejected Kushina's Plan To End The Nine-Tails | 1,160 | 18.5 | 38 | 1 | 3.3% | 0:27 | 65.3% |
+| 2026-10-07 | short | Luffy Wasn't There When Sabo Died (One Piece 585) | 1,538 | 18.4 | 35 | 2 | 2.3% | 0:23 | 56.1% |
+| 2026-10-13 | short | Gojo's One Choice Gave Kenjaku Geto's Face | 1,406 | 18.1 | 67 | 1 | 4.8% | 0:24 | 46.2% |
+| 2026-10-28 | short | Naruto's Childhood Pranks Were Never About Being Funny | 1,124 | 17.9 | 37 | 1 | 3.3% | 0:25 | 61.3% |
+| 2026-10-15 | long | What If Franky Kept The Pluton Blueprints? | 1,352 | 17.9 | 3 | 4 | 0.2% | 1:56 | 15.7% |
+| 2026-10-11 | short | Gojo Wasn't Beaten By Power, Just One Familiar Face | 1,422 | 17.8 | 60 | 2 | 4.2% | 0:23 | 47.8% |
+| 2026-10-10 | long | Dragon Baited The Knights Of God Out Of Mary Geoise | 1,431 | 17.8 | 10 | 3 | 0.7% | 2:44 | 21.1% |
+| 2026-10-09 | short | Zoro Had To Lose To Mihawk To Beat Sommers | 1,442 | 17.6 | 50 | 1 | 3.5% | 0:26 | 57.5% |
+| 2026-10-07 | short | Toji Killed Gojo First, And Made Him Unbeatable | 1,442 | 17.1 | 54 | 2 | 3.7% | 0:38 | 66.8% |
+| 2026-10-10 | short | Shisui Saved The Uchiha Clan And Vanished | 1,373 | 17.0 | 57 | 1 | 4.2% | 0:37 | 66.1% |
+| 2026-10-23 | short | Robin Walked Through Blueno's Door On Purpose | 1,143 | 16.9 | 44 | 2 | 3.8% | 0:27 | 50.5% |
+| 2026-11-25 | long | Every Gear Of Luffy Explained: From Gear 2 To Gear 6 | 587 | 16.9 | 2 | 1 | 0.3% | 4:25 | 17.1% |
+| 2026-10-19 | short | Only Rubber Could Touch the Sky God Enel | 1,205 | 16.8 | 45 | 1 | 3.7% | 0:27 | 66.0% |
+| 2026-12-21 | long | Luffy vs Nika: Whose Heartbeat Is Playing the Drums? | 140 | 16.7 | 2 | 1 | 1.4% | - | - |
+| 2026-10-11 | long | Mihawk Has Had Conqueror's Haki This Whole Time | 1,287 | 16.1 | 14 | 7 | 1.1% | 3:41 | 26.2% |
+| 2026-10-27 | short | Shanks Stopped Marineford One Day Before It Started | 1,025 | 16.1 | 32 | 1 | 3.1% | 0:27 | 53.8% |
+| 2026-10-09 | long | What If Zoro Lost Against Mihawk? | 1,297 | 15.9 | 4 | 2 | 0.3% | 1:06 | 10.1% |
+| 2026-10-23 | short | Luffy Burned That Flag For One Sentence | 1,071 | 15.8 | 34 | 2 | 3.2% | 0:28 | 58.3% |
+| 2026-10-27 | short | Shanks Let Blackbeard Walk Away From Marineford | 998 | 15.7 | 29 | 3 | 2.9% | 0:26 | 46.6% |
+| 2026-11-30 | long | Why Rayleigh Left Luffy Alone On Rusukaina | 458 | 15.6 | 2 | 1 | 0.4% | 2:49 | 23.7% |
+| 2026-10-16 | long | Blackbeard Raided Drum Island For Chopper (1177) | 1,156 | 15.5 | 1 | 1 | 0.1% | 2:37 | 20.3% |
+| 2026-10-17 | short | Blackbeard Raided Drum For Chopper's Fruit | 1,134 | 15.4 | 24 | 1 | 2.1% | 0:32 | 56.1% |
+| 2026-10-25 | long | Who Taught Luffy Haki? Garp Built The Body First | 998 | 15.2 | 8 | 2 | 0.8% | 5:24 | 20.3% |
+| 2026-10-07 | short | The Brothers' Cup In Chapter 585 Was A Prophecy | 1,217 | 14.5 | 35 | 2 | 2.9% | 0:36 | 61.5% |
+| 2026-10-21 | long | Why Buggy's Clown Fruit Was Underrated in the Final Saga | 990 | 14.2 | 3 | 1 | 0.3% | 2:29 | 19.8% |
+| 2026-11-29 | long | Haki Explained: A Promise, Not A Power | 435 | 14.1 | 4 | 2 | 0.9% | 5:25 | 20.2% |
+| 2026-11-15 | long | Sabo Explained: Why His Oath Outlived Every Pirate Crew | 566 | 12.6 | 1 | 1 | 0.2% | 2:53 | 11.1% |
+| 2026-10-08 | short | Sukuna Saw Yuji's Black Flash Coming And Still Lost | 1,026 | 12.3 | 38 | 2 | 3.7% | 0:31 | 63.9% |
+| 2026-12-07 | long | Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap | 258 | 11.5 | 1 | 1 | 0.4% | - | - |
+| 2026-11-07 | long | Big Mom Never Recovered From Losing Mother Carmel | 599 | 11.3 | 3 | 1 | 0.5% | 3:09 | 24.4% |
+| 2026-10-14 | long | One Piece Ends With Brook's Promise, Not The Treasure | 863 | 11.2 | 0 | 1 | 0.0% | 2:25 | 19.7% |
+| 2026-10-07 | long | What If Luffy Joined The Marines? | 933 | 11.1 | 4 | 3 | 0.4% | 1:17 | 14.3% |
+| 2026-12-02 | long | Boa Hancock Kept Her Vow To Luffy For Years | 295 | 10.6 | 4 | 1 | 1.4% | 2:13 | 24.8% |
+| 2026-10-19 | long | Why Bartolomeo Idolizes Luffy More Than Anyone | 723 | 10.1 | 9 | 4 | 1.2% | 2:20 | 19.0% |
+| 2026-11-16 | long | Toji Was The Only Sorcerer Who Could Have Ended Gojo | 438 | 10.0 | 4 | 3 | 0.9% | 1:20 | 11.0% |
+| 2026-10-26 | long | Why Shanks Stopped The War At Marineford | 644 | 9.9 | 0 | 2 | 0.0% | 2:03 | 16.1% |
+| 2026-11-04 | long | Jiraiya Chose Nagato Before He Ever Chose Naruto | 552 | 9.9 | 1 | 1 | 0.2% | 2:15 | 16.6% |
+| 2026-10-20 | long | Shirahoshi's Tears Were The Plot's Hidden Trigger | 685 | 9.7 | 3 | 1 | 0.4% | 1:21 | 11.4% |
+| 2026-10-28 | long | Why Kuma Gave Up His Mind For Bonney | 540 | 8.6 | 0 | 3 | 0.0% | 2:18 | 17.8% |
+| 2026-11-12 | long | Why Hashirama Never Stopped Trusting Madara | 392 | 8.2 | 5 | 1 | 1.3% | 2:52 | 21.7% |
+| 2026-10-11 | long | Sanji Lost To Judge, Then Won Where It Mattered | 645 | 8.1 | 2 | 1 | 0.3% | 1:55 | 15.7% |
+| 2026-11-23 | long | Sabo Let The World Believe He Was Gone | 295 | 8.1 | 4 | 1 | 1.4% | 3:27 | 28.2% |
+| 2026-10-18 | long | Why Enel Had to Fight Luffy in the Sky Island | 583 | 8.0 | 1 | 1 | 0.2% | 1:34 | 14.2% |
+| 2026-11-05 | long | Garling Led God Valley, Then Got Promoted For It | 420 | 7.7 | 0 | 1 | 0.0% | 2:21 | 23.9% |
+| 2026-11-10 | long | Blackbeard Is Quietly Rebuilding His Father's Crew | 369 | 7.4 | 7 | 1 | 1.9% | 4:09 | 32.8% |
+| 2026-12-09 | long | The Void Century's Real Villain Was Its Silence | 151 | 7.3 | 2 | 2 | 1.3% | - | - |
+| 2026-12-28 | long | Every Knight Of God's Weakness Explained, And Who Pays For It | 10 | 7.2 | 0 | 1 | 0.0% | - | - |
+| 2026-10-23 | long | Yuji Itadori: Why Yuji Had To Lose Before Sukuna Could Win | 488 | 7.2 | 3 | 1 | 0.6% | 1:50 | 15.9% |
+| 2026-11-09 | long | Kizaru's Calm Finally Cracked At Egghead | 350 | 6.9 | 0 | 1 | 0.0% | 2:01 | 16.0% |
+| 2026-10-16 | long | Why Megumi Was Always Going to Lose Sukuna's Shikigami Trap | 504 | 6.8 | 4 | 1 | 0.8% | 1:31 | 12.3% |
+| 2026-11-22 | long | Ohara Explained: Why Its Books Were Never Just History | 247 | 6.5 | 0 | 1 | 0.0% | - | - |
+| 2026-10-14 | long | What If Itachi Never Put The Crow In Naruto? | 491 | 6.4 | 4 | 1 | 0.8% | 1:32 | 12.0% |
+| 2026-11-14 | long | Scopper Gaban Really Was Roger's Second Strongest Pirate | 292 | 6.4 | 0 | 1 | 0.0% | 2:55 | 27.9% |
+| 2026-10-13 | long | What If Nami Paid Arlong The Full 100 Million? | 436 | 5.6 | 6 | 1 | 1.4% | 1:29 | 11.9% |
+| 2026-10-29 | long | Doflamingo Lost Dressrosa The Moment Law Showed Up | 317 | 5.1 | 4 | 5 | 1.3% | 2:19 | 18.8% |
+| 2026-11-11 | long | Eustass Kid's Pride Beat Kaido, Then Cost Him Everything | 246 | 5.0 | 4 | 1 | 1.6% | - | - |
+| 2026-10-27 | long | Minato Sealed The Nine-Tails Inside Naruto On Purpose | 317 | 5.0 | 0 | 1 | 0.0% | 1:03 | 8.4% |
 | 2026-10-30 | long | What If Oden Never Opened Wano's Borders? | 272 | 4.5 | 4 | 1 | 1.5% | - | - |
-| 2026-11-20 | long | Crocodile Lost Alabasta Because He Needed Vivi Alive | 175 | 4.5 | 1 | 1 | 0.6% | - | - |
+| 2026-11-20 | long | Crocodile Lost Alabasta Because He Needed Vivi Alive | 175 | 4.4 | 1 | 1 | 0.6% | - | - |
 | 2026-10-19 | long | Why Smoker Chased Luffy Harder Than Anyone | 271 | 3.8 | 2 | 2 | 0.7% | - | - |
-| 2026-10-10 | long | Shisui Stopped The Massacre. Obito Still Won. | 302 | 3.8 | 3 | 1 | 1.0% | 2:14 | 16.6% |
+| 2026-10-10 | long | Shisui Stopped The Massacre. Obito Still Won. | 302 | 3.7 | 3 | 1 | 1.0% | 2:14 | 16.6% |
 | 2026-10-31 | long | Nanami Was Never Supposed To Survive Shibuya | 201 | 3.4 | 0 | 1 | 0.0% | - | - |
 | 2026-10-13 | long | What If Corazon Never Gave Law The Ope Ope Fruit? | 191 | 2.5 | 2 | 1 | 1.0% | - | - |
-| 2026-11-06 | long | What If Usopp Never Left Syrup Village? | 130 | 2.5 | 0 | 1 | 0.0% | - | - |
-| 2026-11-16 | short | Fujitora Held Back Against Sabo For A Reason | 103 | 2.4 | 0 | 1 | 0.0% | - | - |
-| 2026-10-12 | long | What If Gojo Cremated Geto's Body? | 135 | 1.7 | 0 | 1 | 0.0% | - | - |
+| 2026-11-06 | long | What If Usopp Never Left Syrup Village? | 130 | 2.4 | 0 | 1 | 0.0% | - | - |
+| 2026-11-16 | short | Fujitora Held Back Against Sabo For A Reason | 104 | 2.4 | 0 | 1 | 0.0% | - | - |
+| 2026-10-12 | long | What If Gojo Cremated Geto's Body? | 136 | 1.7 | 0 | 1 | 0.0% | - | - |
 | 2026-11-17 | long | Jinbe Joining The Straw Hats So Late: The Real Reason | 71 | 1.7 | 0 | 1 | 0.0% | - | - |
 | 2026-10-20 | long | Choso Was The Best Brother Yuji Never Knew | 103 | 1.5 | 0 | 1 | 0.0% | - | - |
 | 2026-11-13 | long | Dragon's Wind At Loguetown: Who Really Made It? | 64 | 1.4 | 0 | 1 | 0.0% | - | - |
@@ -204,7 +205,6 @@ Updated 2026-12-29 08:41:09 UTC
 | 2026-12-29 | short | Franky Was Shown A Lab Older Than The Void Century | 0 | 0.0 | 0 | 0 | 0.0% | - | - |
 | 2026-12-29 | short | Loki Failed Imu's History Test Twice | 0 | 0.0 | 0 | 0 | 0.0% | - | - |
 | 2026-12-29 | long | Imu's Ancient Technology Is The Giants' Half Of Pluton | 0 | 0.0 | 0 | 0 | 0.0% | - | - |
-| 2026-12-28 | short | Garling Was Immortal For Decades And Still Got Old | 0 | 0.0 | 0 | 0 | 0.0% | - | - |
 
 ## Long video retention (what openings hold viewers)
 
@@ -213,43 +213,43 @@ Updated 2026-12-29 08:41:09 UTC
 | 2026-10-09 | Why Imu Never Leaves That Throne | 45 | 75.0% | 53.6% | 35.7% | 32.1% | - |
 | 2026-11-01 | The Void Century: Everything Joy Boy Left Behind | 2,353 | 72.6% | 58.8% | 33.8% | 25.0% | 7:29 |
 | 2026-11-02 | Why Itachi Never Used Tsukuyomi On Naruto | 1,871 | 71.5% | 44.8% | 17.3% | 11.0% | 2:02 |
-| 2026-11-25 | Every Gear Of Luffy Explained: From Gear 2 To Gear 6 | 586 | 68.8% | 56.7% | 19.1% | 12.4% | 4:25 |
+| 2026-11-25 | Every Gear Of Luffy Explained: From Gear 2 To Gear 6 | 587 | 68.8% | 56.7% | 19.1% | 12.4% | 4:25 |
 | 2026-10-25 | Who Taught Luffy Haki? Garp Built The Body First | 998 | 68.6% | 45.9% | 23.6% | 18.4% | 5:24 |
-| 2026-11-08 | Sukuna Explained: The King of Curses' Full Story | 1,522 | 67.8% | 55.6% | 33.1% | 25.9% | 7:46 |
-| 2026-11-10 | Blackbeard Is Quietly Rebuilding His Father's Crew | 369 | 66.1% | 53.4% | 39.7% | 33.3% | 4:10 |
+| 2026-11-08 | Sukuna Explained: The King of Curses' Full Story | 1,523 | 67.8% | 55.6% | 33.1% | 25.9% | 7:46 |
+| 2026-11-10 | Blackbeard Is Quietly Rebuilding His Father's Crew | 369 | 65.7% | 53.1% | 39.4% | 33.1% | 4:09 |
 | 2026-11-29 | Haki Explained: A Promise, Not A Power | 435 | 65.0% | 46.1% | 24.3% | 18.9% | 5:25 |
 | 2026-10-19 | Why Bartolomeo Idolizes Luffy More Than Anyone | 723 | 63.5% | 47.4% | 24.5% | 13.0% | 2:20 |
+| 2026-12-06 | Danzo Explained: The Reason Hiruzen Let Him Live | 619 | 63.1% | 43.6% | 20.8% | 12.3% | 4:17 |
 | 2026-10-11 | Mihawk Has Had Conqueror's Haki This Whole Time | 1,287 | 62.8% | 50.4% | 35.8% | 24.6% | 3:41 |
-| 2026-12-06 | Danzo Explained: The Reason Hiruzen Let Him Live | 618 | 62.7% | 43.4% | 20.6% | 12.4% | 4:17 |
 | 2026-11-03 | Why Katakuri Respected Luffy More Than His Own Family | 1,800 | 62.4% | 50.1% | 28.9% | 22.1% | 2:58 |
 | 2026-11-14 | Scopper Gaban Really Was Roger's Second Strongest Pirate | 292 | 60.8% | 46.0% | 35.1% | 24.3% | 2:55 |
 | 2026-11-23 | Sabo Let The World Believe He Was Gone | 295 | 60.5% | 38.4% | 34.9% | 25.6% | 3:27 |
 | 2026-10-14 | One Piece Ends With Brook's Promise, Not The Treasure | 863 | 60.1% | 42.6% | 22.4% | 15.8% | 2:25 |
-| 2026-10-10 | Dragon Baited The Knights Of God Out Of Mary Geoise | 1,430 | 59.0% | 42.0% | 25.7% | 18.1% | 2:44 |
-| 2026-11-30 | Why Rayleigh Left Luffy Alone On Rusukaina | 456 | 58.1% | 47.3% | 28.1% | 19.8% | 2:49 |
+| 2026-10-10 | Dragon Baited The Knights Of God Out Of Mary Geoise | 1,431 | 59.0% | 42.0% | 25.7% | 18.1% | 2:44 |
+| 2026-11-30 | Why Rayleigh Left Luffy Alone On Rusukaina | 458 | 58.1% | 47.3% | 28.1% | 19.8% | 2:49 |
 | 2026-11-07 | Big Mom Never Recovered From Losing Mother Carmel | 599 | 57.9% | 48.8% | 31.7% | 23.2% | 3:09 |
 | 2026-11-05 | Garling Led God Valley, Then Got Promoted For It | 420 | 57.1% | 41.3% | 31.8% | 20.6% | 2:21 |
-| 2026-10-21 | Why Buggy's Clown Fruit Was Underrated in the Final Saga | 990 | 56.3% | 44.3% | 25.4% | 16.5% | 2:29 |
 | 2026-10-19 | Why Smoker Chased Luffy Harder Than Anyone | 271 | 56.2% | 41.5% | 17.9% | 12.5% | - |
 | 2026-12-07 | Doflamingo's Holy Knight Rumor Hides Mary Geoise's Real Trap | 258 | 56.1% | 45.6% | 22.8% | 22.8% | - |
+| 2026-10-21 | Why Buggy's Clown Fruit Was Underrated in the Final Saga | 990 | 56.1% | 44.2% | 25.3% | 16.5% | 2:29 |
 | 2026-11-11 | Eustass Kid's Pride Beat Kaido, Then Cost Him Everything | 246 | 55.8% | 41.5% | 34.0% | 22.4% | - |
+| 2026-12-23 | Imu Has Never Won Without A Hostage | 487 | 55.5% | 40.3% | 20.2% | 16.0% | 2:13 |
 | 2026-10-16 | Blackbeard Raided Drum Island For Chopper (1177) | 1,156 | 55.4% | 36.4% | 23.6% | 18.6% | 2:37 |
 | 2026-10-23 | Yuji Itadori: Why Yuji Had To Lose Before Sukuna Could Win | 488 | 54.2% | 34.1% | 18.8% | 12.0% | 1:50 |
-| 2026-12-02 | Boa Hancock Kept Her Vow To Luffy For Years | 294 | 54.0% | 42.5% | 30.1% | 18.6% | 2:13 |
-| 2026-12-23 | Imu Has Never Won Without A Hostage | 486 | 53.8% | 38.5% | 18.8% | 14.5% | 2:09 |
+| 2026-12-02 | Boa Hancock Kept Her Vow To Luffy For Years | 295 | 54.0% | 42.5% | 30.1% | 18.6% | 2:13 |
 | 2026-10-30 | What If Oden Never Opened Wano's Borders? | 272 | 53.8% | 33.3% | 19.2% | 16.7% | - |
+| 2026-12-25 | Every Straw Hat's Answer To Imu, Ranked By What Worked | 167 | 53.1% | 31.2% | 9.4% | 6.2% | - |
 | 2026-10-17 | Why Zoro Never Learned Haki Like Luffy | 1,453 | 53.1% | 38.4% | 21.7% | 16.3% | 2:12 |
-| 2026-11-12 | Why Hashirama Never Stopped Trusting Madara | 391 | 53.0% | 39.3% | 26.5% | 18.7% | 2:52 |
+| 2026-11-12 | Why Hashirama Never Stopped Trusting Madara | 392 | 53.0% | 39.3% | 26.5% | 18.7% | 2:52 |
 | 2026-10-26 | Why Shanks Stopped The War At Marineford | 644 | 53.0% | 38.3% | 25.3% | 11.9% | 2:03 |
 | 2026-12-09 | The Void Century's Real Villain Was Its Silence | 151 | 52.8% | 42.6% | 30.6% | 21.3% | - |
 | 2026-10-10 | Shisui Stopped The Massacre. Obito Still Won. | 302 | 52.4% | 37.2% | 20.8% | 13.6% | 2:14 |
 | 2026-11-17 | Jinbe Joining The Straw Hats So Late: The Real Reason | 71 | 51.8% | 27.8% | 16.7% | 11.1% | - |
-| 2026-11-04 | Jiraiya Chose Nagato Before He Ever Chose Naruto | 552 | 50.4% | 38.4% | 20.3% | 14.3% | 2:16 |
-| 2026-12-25 | Every Straw Hat's Answer To Imu, Ranked By What Worked | 167 | 50.0% | 30.0% | 10.0% | 10.0% | - |
-| 2026-10-15 | What If Franky Kept The Pluton Blueprints? | 1,349 | 50.0% | 33.6% | 21.2% | 12.4% | 1:57 |
+| 2026-11-04 | Jiraiya Chose Nagato Before He Ever Chose Naruto | 552 | 50.7% | 38.1% | 20.1% | 14.2% | 2:15 |
 | 2026-10-28 | Why Kuma Gave Up His Mind For Bonney | 540 | 50.0% | 33.7% | 22.4% | 14.3% | 2:18 |
 | 2026-11-20 | Crocodile Lost Alabasta Because He Needed Vivi Alive | 175 | 50.0% | 26.0% | 14.6% | 12.5% | - |
 | 2026-10-31 | Nanami Was Never Supposed To Survive Shibuya | 201 | 50.0% | 33.3% | 7.8% | 4.4% | - |
+| 2026-10-15 | What If Franky Kept The Pluton Blueprints? | 1,352 | 49.8% | 33.5% | 21.1% | 12.4% | 1:56 |
 | 2026-10-29 | Doflamingo Lost Dressrosa The Moment Law Showed Up | 317 | 49.6% | 34.6% | 23.3% | 18.1% | 2:19 |
 | 2026-10-16 | Why Megumi Was Always Going to Lose Sukuna's Shikigami Trap | 504 | 49.5% | 30.4% | 12.7% | 9.6% | 1:31 |
 | 2026-11-09 | Kizaru's Calm Finally Cracked At Egghead | 350 | 49.4% | 31.0% | 14.9% | 14.9% | 2:01 |
@@ -258,7 +258,7 @@ Updated 2026-12-29 08:41:09 UTC
 | 2026-10-14 | What If Itachi Never Put The Crow In Naruto? | 491 | 48.7% | 28.6% | 14.3% | 8.5% | 1:32 |
 | 2026-10-20 | Choso Was The Best Brother Yuji Never Knew | 103 | 47.8% | 28.4% | 14.9% | 7.5% | - |
 | 2026-10-20 | Shirahoshi's Tears Were The Plot's Hidden Trigger | 685 | 46.6% | 30.8% | 14.4% | 7.5% | 1:21 |
-| 2026-10-12 | What If Gojo Cremated Geto's Body? | 135 | 45.0% | 28.0% | 15.0% | 6.0% | - |
+| 2026-10-12 | What If Gojo Cremated Geto's Body? | 136 | 45.0% | 28.0% | 15.0% | 6.0% | - |
 | 2026-11-22 | Ohara Explained: Why Its Books Were Never Just History | 247 | 44.6% | 31.5% | 19.6% | 19.6% | - |
 | 2026-11-13 | Dragon's Wind At Loguetown: Who Really Made It? | 64 | 44.4% | 38.9% | 19.4% | 5.6% | - |
 | 2026-10-07 | What If Luffy Joined The Marines? | 933 | 43.1% | 28.4% | 16.6% | 10.0% | 1:17 |
@@ -267,12 +267,13 @@ Updated 2026-12-29 08:41:09 UTC
 | 2026-10-24 | Nagato's Rinne Rebirth: Why Pain Undid His Own Plan | 82 | 41.5% | 24.4% | 12.2% | 4.9% | - |
 | 2026-10-09 | What If Zoro Lost Against Mihawk? | 1,297 | 41.2% | 22.5% | 10.5% | 5.9% | 1:06 |
 | 2026-10-15 | Shirahoshi And Jinbe Finish Joy Boy's Broken Promise | 90 | 40.9% | 29.5% | 15.9% | 13.6% | - |
-| 2026-11-15 | Sabo Explained: Why His Oath Outlived Every Pirate Crew | 560 | 40.1% | 25.4% | 15.1% | 10.3% | 2:53 |
-| 2026-10-27 | Minato Sealed The Nine-Tails Inside Naruto On Purpose | 316 | 40.0% | 25.6% | 6.7% | 4.4% | 1:03 |
+| 2026-10-27 | Minato Sealed The Nine-Tails Inside Naruto On Purpose | 317 | 40.0% | 25.6% | 6.7% | 4.4% | 1:03 |
+| 2026-11-15 | Sabo Explained: Why His Oath Outlived Every Pirate Crew | 566 | 39.9% | 25.3% | 15.0% | 10.3% | 2:53 |
 | 2026-11-06 | What If Usopp Never Left Syrup Village? | 130 | 39.5% | 26.3% | 18.4% | 13.2% | - |
 | 2026-10-13 | What If Nami Paid Arlong The Full 100 Million? | 436 | 38.3% | 23.4% | 11.9% | 10.6% | 1:29 |
-| 2026-12-21 | Luffy vs Nika: Whose Heartbeat Is Playing the Drums? | 140 | 37.5% | 25.0% | 10.0% | 7.5% | - |
+| 2026-12-21 | Luffy vs Nika: Whose Heartbeat Is Playing the Drums? | 140 | 38.1% | 23.8% | 9.5% | 7.1% | - |
 | 2026-10-13 | What If Corazon Never Gave Law The Ope Ope Fruit? | 191 | 36.1% | 22.9% | 18.0% | 11.5% | - |
+| 2026-12-27 | Brook And Shuri Are Oda's Mirror Pair, And Binks' Sake Proves It | 131 | 34.6% | 23.1% | 30.8% | 15.4% | - |
 | 2026-10-22 | Nico Robin Chose Blueno's Door On Purpose | 28 | 33.3% | 20.0% | 6.7% | 6.7% | - |
 | 2026-10-12 | Vegapunk Didn't Lose At Egghead. He Backed Up. | 27 | 21.1% | 15.8% | 10.5% | 10.5% | - |
 
@@ -282,14 +283,14 @@ Target: 50%+ still watching at 30 s. Study the top rows' first 10 lines in scrip
 
 | Source | Views | Watch minutes |
 |---|---|---|
-| SUBSCRIBER | 28,768 | 18,153 |
-| RELATED_VIDEO | 7,605 | 23,502 |
-| YT_SEARCH | 1,695 | 900 |
-| NO_LINK_OTHER | 527 | 1,736 |
+| SUBSCRIBER | 28,854 | 18,194 |
+| RELATED_VIDEO | 7,630 | 23,537 |
+| YT_SEARCH | 1,710 | 935 |
+| NO_LINK_OTHER | 529 | 1,736 |
 | YT_OTHER_PAGE | 209 | 694 |
 | YT_CHANNEL | 138 | 260 |
 | EXT_URL | 83 | 120 |
-| PLAYLIST | 61 | 302 |
+| PLAYLIST | 64 | 312 |
 | NOTIFICATION | 21 | 113 |
 | END_SCREEN | 7 | 0 |
 | SHORTS_CONTENT_LINKS | 3 | 1 |
