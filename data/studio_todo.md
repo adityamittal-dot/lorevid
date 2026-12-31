@@ -211,3 +211,5 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Imu's Ancient Technology Is The Giants' Half Of Pluton (https://youtu.be/edBU0_8Fohk) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Loki Failed Imu's History Test Twice (https://youtu.be/1vBWTns6rwg) -> related video: Imu's Ancient Technology Is The Giants' Half Of Pluton (https://youtu.be/edBU0_8Fohk)
 - [ ] Franky Was Shown A Lab Older Than The Void Century (https://youtu.be/_mBfaeNPwyw) -> related video: Imu's Ancient Technology Is The Giants' Half Of Pluton (https://youtu.be/edBU0_8Fohk)
+- [ ] Every Seraphim Explained: The Borrowed Powers All Came From One Prison (https://youtu.be/bcQ8XbGzwHs) -> thumbnail B saved at output/2027-01-01-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
+- [ ] Every Seraphim Explained: The Borrowed Powers All Came From One Prison (https://youtu.be/bcQ8XbGzwHs) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
