@@ -1,6 +1,6 @@
 # Shepherd Sommers
 
-Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2026-12-31). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
+Source: https://onepiece.fandom.com/wiki/Shepherd_Sommers (fetched 2027-01-01). Bracketed [Ch. N] / [Ep. N] are the wiki's own citations.
 
 Saint Shepherd Sommers is a World Noble and a member of the Knights of God.
 Due to his actions and role, he is one of the two secondary antagonists (alongside Killingham) in the Elbaph Arc.

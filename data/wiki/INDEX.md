@@ -53,7 +53,7 @@ Refreshed daily by the insights workflow (`python research.py packs`). Add pages
 | onepiece | `data/wiki/onepiece/Buggy.md` | 51k | 164 |
 | onepiece | `data/wiki/onepiece/Charlotte_Katakuri.md` | 49k | 166 |
 | onepiece | `data/wiki/onepiece/Charlotte_Linlin.md` | 8k | 64 |
-| onepiece | `data/wiki/onepiece/Crocodile.md` | 45k | 155 |
+| onepiece | `data/wiki/onepiece/Crocodile.md` | 46k | 155 |
 | onepiece | `data/wiki/onepiece/Donquixote_Doflamingo.md` | 6k | 37 |
 | onepiece | `data/wiki/onepiece/Donquixote_Rosinante.md` | 34k | 54 |
 | onepiece | `data/wiki/onepiece/Dracule_Mihawk.md` | 43k | 89 |
