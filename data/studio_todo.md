@@ -218,3 +218,4 @@ Manual YouTube Studio follow-ups the API can't do on its own. Check items off as
 - [ ] Zoro Wasn't Sidelined In Elbaph, The 1197 Cover Proves It (https://youtu.be/gffcNoKt_lM) -> thumbnail B saved at output/2027-01-03-L/thumbnail_b.jpg; run YouTube Studio Test & Compare
 - [ ] Zoro Wasn't Sidelined In Elbaph, The 1197 Cover Proves It (https://youtu.be/gffcNoKt_lM) -> Community post (poll or image) linking it on release day; the Data API can't post to the Community tab
 - [ ] Zoro's Shirt Quotes An Irish Hymn About A Shield (https://youtu.be/TiCw1iySMOY) -> related video: Zoro Wasn't Sidelined In Elbaph, The 1197 Cover Proves It (https://youtu.be/gffcNoKt_lM)
+- [ ] Zoro Thought Supreme King Haki Was Only For Captains (https://youtu.be/wSuua58nwZk) -> related video: Zoro Wasn't Sidelined In Elbaph, The 1197 Cover Proves It (https://youtu.be/gffcNoKt_lM)
